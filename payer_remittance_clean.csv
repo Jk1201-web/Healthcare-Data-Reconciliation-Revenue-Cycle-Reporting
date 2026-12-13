@@ -1,0 +1,1176 @@
+Remittance_ID,Encounter_ID,Payment_Date,Payer_Name,Insurance_Paid_Amount,Patient_Paid_Amount,Total_Paid_Amount,Contractual_Adjustment_Amount,Adjustment_Reason_Code,Posting_Status
+REM-50001,ENC-2026-00002,2026-08-10,UnitedHealthcare,20.95,2.33,23.28,9.97,CO-45 (Contractual Obligation),Posted
+REM-50002,ENC-2026-00003,2026-11-04,Medicare Part B,85.8,21.45,107.25,57.75,CO-45 (Contractual Obligation),Posted
+REM-50003,ENC-2026-00004,2026-11-25,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50005,ENC-2026-00005,2026-11-05,Medicaid,96.1,24.02,120.12,110.88,CO-45 (Contractual Obligation),Posted
+REM-50006,ENC-2026-00006,2026-08-30,UnitedHealthcare,129.67,0.0,129.67,55.58,CO-45 (Contractual Obligation),Posted
+REM-50007,ENC-2026-00007,2026-09-08,BlueCross BlueShield,74.84,8.32,83.16,32.34,CO-45 (Contractual Obligation),Posted
+REM-50008, ENC-2026-00008 ,2026-08-14,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50009,ENC-2026-00009,2026-11-13,Medicare Part B,156.0,0.0,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50010,ENC-2026-00010,2026-09-21,BlueCross BlueShield,140.4,0.0,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50011,ENC-2026-00011,2026-10-07,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50013,ENC-2026-00012,2026-11-17,UnitedHealthcare,25.72,0.0,25.72,11.03,CO-45 (Contractual Obligation),Posted
+REM-50014,ENC-2026-00013,2026-09-25,BlueCross BlueShield,19.15,4.79,23.94,9.31,CO-45 (Contractual Obligation),Posted
+REM-50015,ENC-2026-00014,2026-08-30,Medicare Part B,51.19,0.0,51.19,27.56,CO-45 (Contractual Obligation),Posted
+REM-50016,ENC-2026-00015,2026-11-04,BlueCross BlueShield,234.0,0.0,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50017,ENC-2026-00016,2026-10-05,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-50018,ENC-2026-00017,2026-11-10,Medicare Part B,169.0,42.25,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50019,ENC-2026-00018,2026-09-25,BlueCross BlueShield,21.17,5.29,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50020,ENC-2026-00019,2026-09-10,BlueCross BlueShield,164.0,0.0,164.0,86.45,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50021,ENC-2026-00020,2026-11-10,Self-Pay,1572.5,0.0,1572.5,277.5,CO-45 (Contractual Obligation),Posted
+REM-50022,ENC-2026-00021,2026-08-18,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50023,ENC-2026-00022,2026-09-03,Aetna,19.04,4.76,23.8,11.2,CO-45 (Contractual Obligation),Posted
+REM-50024,ENC-2026-00023,2026-08-12,BlueCross BlueShield,576.72,64.08,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50025,ENC-2026-00024,2026-10-08,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50026,ENC-2026-00025,2026-09-22,BlueCross BlueShield,62.67,0.0,62.67,30.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50027,ENC-2026-00026,2026-11-14,Medicare Part B,101.35,11.26,112.61,60.64,CO-45 (Contractual Obligation),Posted
+REM-50028,ENC-2026-00027,2026-09-05,Aetna,43.6,4.85,48.45,22.8,CO-45 (Contractual Obligation),Posted
+REM-50029,ENC-2026-00028,2026-09-06,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50030,ENC-2026-00029,2026-12-05,Aetna,1132.2,125.8,1258.0,592.0,CO-45 (Contractual Obligation),Posted
+REM-50031,ENC-2026-00030,2026-07-24,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50032,ENC-2026-00031,2026-09-14,BlueCross BlueShield,1258.74,139.86,1398.6,543.9,CO-45 (Contractual Obligation),Posted
+REM-50033,ENC-2026-00032,2026-08-03,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50034,ENC-2026-00033,2026-11-27,BlueCross BlueShield,46.17,5.13,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50035,ENC-2026-00034,2026-11-21,BlueCross BlueShield,135.43,15.05,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50036,ENC-2026-00035,2026-10-11,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50037,ENC-2026-00036,2026-11-07,Medicare Part B,118.56,29.64,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50038,ENC-2026-00037,2026-08-05,BlueCross BlueShield,136.08,0.0,136.08,52.92,CO-45 (Contractual Obligation),Posted
+REM-50039,ENC-2026-00038,2026-07-15,Medicare Part B,156.0,0.0,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50040,ENC-2026-00039,2026-08-01,BlueCross BlueShield,1332.0,0.0,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50041,ENC-2026-00040,2026-09-17,Medicare Part B,221.81,0.0,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-50042,ENC-2026-00041,2026-08-30,Medicare Part B,114.07,12.68,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50043,ENC-2026-00042,2026-11-14,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50045,ENC-2026-00043,2026-11-14,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50046,ENC-2026-00044,2026-08-17,BlueCross BlueShield,112.27,12.47,124.74,48.51,CO-45 (Contractual Obligation),Posted
+REM-50047,ENC-2026-00046,2026-11-05,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50048,ENC-2026-00047,2026-11-04,Medicare Part B,67.92,0.0,67.92,36.58,CO-45 (Contractual Obligation),Posted
+REM-50049,ENC-2026-00048,2026-07-29,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50050,ENC-2026-00049,2026-11-18,BlueCross BlueShield,166.32,0.0,166.32,64.68,CO-45 (Contractual Obligation),Posted
+REM-50051,ENC-2026-00050,2026-07-22,UnitedHealthcare,532.67,59.18,591.85,253.65,CO-45 (Contractual Obligation),Posted
+REM-50052,ENC-2026-00051,2026-11-20,BlueCross BlueShield,192.96,48.24,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50053,ENC-2026-00052,2026-07-29,Aetna,100.78,25.19,125.97,59.28,CO-45 (Contractual Obligation),Posted
+REM-50054,ENC-2026-00054,2026-08-21,UnitedHealthcare,2535.75,0.0,2535.75,1086.75,CO-45 (Contractual Obligation),Posted
+REM-50055,ENC-2026-00055,2026-09-18,Aetna,605.2,0.0,605.2,284.8,CO-45 (Contractual Obligation),Posted
+REM-50056,ENC-2026-00056,2026-08-13,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50057,ENC-2026-00057,2026-12-14,BlueCross BlueShield,83.52,20.88,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50058,ENC-2026-00058,2026-10-03,Medicare Part B,211.25,0.0,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50059,ENC-2026-00059,2026-11-21,UnitedHealthcare,77.35,0.0,77.35,45.68,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50060,ENC-2026-00060,2026-08-23,BlueCross BlueShield,138.24,34.56,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50061,ENC-2026-00061,2026-08-22,Aetna,1258.0,0.0,1258.0,592.0,CO-45 (Contractual Obligation),Posted
+REM-50062,ENC-2026-00062,2026-10-15,BlueCross BlueShield,253.26,0.0,253.26,98.49,CO-45 (Contractual Obligation),Posted
+REM-50063,ENC-2026-00063,2026-12-04,UnitedHealthcare,121.28,0.0,121.28,51.97,CO-45 (Contractual Obligation),Posted
+REM-50064,ENC-2026-00064,2026-09-08,Self-Pay,276.25,0.0,276.25,48.75,CO-45 (Contractual Obligation),Posted
+REM-50065,ENC-2026-00065,2026-08-27,Medicare Part B,211.25,0.0,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50066,ENC-2026-00066,2026-09-19,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50067,ENC-2026-00067,2026-10-05,BlueCross BlueShield,1012.32,253.08,1265.4,492.1,CO-45 (Contractual Obligation),Posted
+REM-50068,ENC-2026-00068,2026-09-25,UnitedHealthcare,92.4,23.1,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50069,ENC-2026-00069,2026-09-14,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50070,ENC-2026-00070,2026-07-19,Medicare Part B,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50071,ENC-2026-00071,2026-08-28,Aetna,484.16,121.04,605.2,284.8,CO-45 (Contractual Obligation),Posted
+REM-50072,ENC-2026-00074,2026-08-23,Self-Pay,93.5,0.0,93.5,16.5,CO-45 (Contractual Obligation),Posted
+REM-50073,ENC-2026-00076,2026-09-03,Medicaid,54.34,0.0,54.34,50.16,CO-45 (Contractual Obligation),Posted
+REM-50074,ENC-2026-00077,2026-11-21,Self-Pay,187.0,0.0,187.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50075,ENC-2026-00078,2026-09-15,BlueCross BlueShield,135.43,15.05,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50076,ENC-2026-00079,2026-10-13,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50077,ENC-2026-00080,2026-10-23,Medicaid,18.2,0.0,18.2,16.8,CO-45 (Contractual Obligation),Posted
+REM-50078,ENC-2026-00081,2026-09-18,BlueCross BlueShield,241.2,0.0,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50079,ENC-2026-00082,2026-11-14,Aetna,98.6,0.0,98.6,46.4,CO-45 (Contractual Obligation),Posted
+REM-50080,ENC-2026-00083,2026-11-26,Medicare Part B,148.2,0.0,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50081,ENC-2026-00084,2026-08-09,UnitedHealthcare,122.85,13.65,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50082,ENC-2026-00085,2026-09-22,UnitedHealthcare,81.2,20.3,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50083,ENC-2026-00086,2026-10-10,Medicaid,19.11,0.0,19.11,17.64,CO-45 (Contractual Obligation),Posted
+REM-50084,ENC-2026-00087,2026-10-12,Medicare Part B,20.47,2.28,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50085, ENC-2026-00088 ,2026-08-26,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-50086,ENC-2026-00089,2026-10-07,Medicaid,462.8,0.0,462.8,427.2,CO-45 (Contractual Obligation),Posted
+REM-50087,ENC-2026-00090,2026-09-24,BlueCross BlueShield,640.8,0.0,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50088,ENC-2026-00091,2026-11-15,BlueCross BlueShield,57.46,14.36,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50089,ENC-2026-00092,2026-12-02,BlueCross BlueShield,67.72,7.52,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50090,ENC-2026-00093,2026-10-12,BlueCross BlueShield,56.7,0.0,56.7,22.05,CO-45 (Contractual Obligation),Posted
+REM-50092,ENC-2026-00095,2026-09-08,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50093,ENC-2026-00096,2026-08-18,Self-Pay,65.5,0.0,65.5,14.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50094,ENC-2026-00097,2026-12-06,UnitedHealthcare,623.0,0.0,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-50095,ENC-2026-00098,2026-08-14,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50096,ENC-2026-00099,2026-11-11,UnitedHealthcare,92.4,23.1,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50097,ENC-2026-00100,2026-09-01,Aetna,71.06,0.0,71.06,33.44,CO-45 (Contractual Obligation),Posted
+REM-50098,ENC-2026-00101,2026-10-25,Medicare Part B,54.34,13.58,67.92,36.58,CO-45 (Contractual Obligation),Posted
+REM-50099,ENC-2026-00102,2026-11-04,Aetna,2346.0,0.0,2346.0,1104.0,CO-45 (Contractual Obligation),Posted
+REM-50100,ENC-2026-00103,2026-11-13,BlueCross BlueShield,245.7,0.0,245.7,95.55,CO-45 (Contractual Obligation),Posted
+REM-50101,ENC-2026-00104,2026-11-28,BlueCross BlueShield,26.46,0.0,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50102,ENC-2026-00105,2026-10-04,Medicare Part B,135.85,0.0,135.85,73.15,CO-45 (Contractual Obligation),Posted
+REM-50103,ENC-2026-00106,2026-08-14,Medicare Part B,206.86,0.0,206.86,111.39,CO-45 (Contractual Obligation),Posted
+REM-50104,ENC-2026-00107,2026-09-15,BlueCross BlueShield,181.44,0.0,181.44,70.56,CO-45 (Contractual Obligation),Posted
+REM-50105,ENC-2026-00108,2026-11-22,Medicare Part B,446.66,0.0,446.66,311.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50106,ENC-2026-00109,2026-08-02,UnitedHealthcare,1835.4,458.85,2294.25,983.25,CO-45 (Contractual Obligation),Posted
+REM-50107,ENC-2026-00110,2026-10-28,BlueCross BlueShield,210.6,23.4,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50108,ENC-2026-00111,2026-09-20,UnitedHealthcare,55.86,13.96,69.82,29.93,CO-45 (Contractual Obligation),Posted
+REM-50109,ENC-2026-00112,2026-08-10,Medicare Part B,578.5,0.0,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50110,ENC-2026-00113,2026-09-12,Medicare Part B,2354.62,0.0,2354.62,1267.88,CO-45 (Contractual Obligation),Posted
+REM-50112,ENC-2026-00114,2026-08-06,BlueCross BlueShield,1065.6,266.4,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50113,ENC-2026-00115,2026-08-17,BlueCross BlueShield,22.68,2.52,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50114,ENC-2026-00116,2026-07-31,UnitedHealthcare,227.5,0.0,227.5,97.5,CO-45 (Contractual Obligation),Posted
+REM-50115,ENC-2026-00117,2026-10-17,Medicare Part B,84.82,9.43,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50116,ENC-2026-00118,2026-08-19,UnitedHealthcare,62.84,6.98,69.82,29.93,CO-45 (Contractual Obligation),Posted
+REM-50117,ENC-2026-00119,2026-10-30,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50118,ENC-2026-00120,2026-08-08,UnitedHealthcare,123.2,30.8,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50119,ENC-2026-00121,2026-09-15,Self-Pay,284.75,0.0,284.75,50.25,CO-45 (Contractual Obligation),Posted
+REM-50120,ENC-2026-00122,2026-09-17,Aetna,64.6,0.0,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50121,ENC-2026-00123,2026-08-14,BlueCross BlueShield,67.72,7.52,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50122,ENC-2026-00124,2026-08-09,BlueCross BlueShield,1332.0,0.0,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50123,ENC-2026-00125,2026-11-09,Aetna,125.31,13.92,139.23,65.52,CO-45 (Contractual Obligation),Posted
+REM-50124,ENC-2026-00126,2026-08-27,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50125,ENC-2026-00127,2026-08-13,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50126,ENC-2026-00128,2026-07-30,UnitedHealthcare,55.12,0.0,55.12,23.63,CO-45 (Contractual Obligation),Posted
+REM-50127,ENC-2026-00129,2026-12-05,Medicare Part B,133.38,14.82,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50128,ENC-2026-00131,2026-12-01,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50129,ENC-2026-00132,2026-09-27,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50130,ENC-2026-00133,2026-11-20,Medicaid,93.6,0.0,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-50131,ENC-2026-00134,2026-08-04,UnitedHealthcare,56.38,0.0,56.38,29.93,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50132,ENC-2026-00135,2026-10-16,BlueCross BlueShield,234.0,0.0,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50133,ENC-2026-00136,2026-07-22,Medicare Part B,34.42,0.0,34.42,26.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50134,ENC-2026-00137,2026-10-04,BlueCross BlueShield,126.36,14.04,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50135,ENC-2026-00139,2026-11-14,UnitedHealthcare,109.2,27.3,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50136,ENC-2026-00140,2026-10-26,Aetna,58.14,6.46,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50137,ENC-2026-00141,2026-10-13,Medicaid,67.86,7.54,75.4,69.6,CO-45 (Contractual Obligation),Posted
+REM-50138,ENC-2026-00142,2026-09-21,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50139,ENC-2026-00143,2026-09-03,BlueCross BlueShield,147.42,0.0,147.42,57.33,CO-45 (Contractual Obligation),Posted
+REM-50140,ENC-2026-00144,2026-09-08,UnitedHealthcare,154.0,0.0,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50141,ENC-2026-00145,2026-11-30,Medicare Part B,97.14,0.0,97.14,66.15,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50142,ENC-2026-00146,2026-09-13,Self-Pay,209.95,52.49,262.44,46.31,CO-45 (Contractual Obligation),Posted
+REM-50143,ENC-2026-00147,2026-09-30,BlueCross BlueShield,80.19,0.0,80.19,43.89,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50144,ENC-2026-00148,2026-11-24,Self-Pay,174.42,19.38,193.8,34.2,CO-45 (Contractual Obligation),Posted
+REM-50145,ENC-2026-00149,2026-11-13,Self-Pay,80.75,0.0,80.75,14.25,CO-45 (Contractual Obligation),Posted
+REM-50146,ENC-2026-00150,2026-11-27,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50147,ENC-2026-00151,2026-08-04,Medicaid,139.36,34.84,174.2,160.8,CO-45 (Contractual Obligation),Posted
+REM-50148,ENC-2026-00152,2026-09-27,Self-Pay,148.66,0.0,148.66,36.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50149,ENC-2026-00153,2026-12-02,BlueCross BlueShield,672.84,0.0,672.84,261.66,CO-45 (Contractual Obligation),Posted
+REM-50150,ENC-2026-00154,2026-10-31,UnitedHealthcare,191.1,47.77,238.87,102.38,CO-45 (Contractual Obligation),Posted
+REM-50151,ENC-2026-00155,2026-08-13,BlueCross BlueShield,63.36,15.84,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50152,ENC-2026-00156,2026-08-19,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50153,ENC-2026-00157,2026-09-13,Aetna,106.59,0.0,106.59,50.16,CO-45 (Contractual Obligation),Posted
+REM-50154,ENC-2026-00158,2026-11-19,Medicaid,113.77,0.0,113.77,148.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50155,ENC-2026-00159,2026-08-20,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50156,ENC-2026-00160,2026-09-08,BlueCross BlueShield,461.68,0.0,461.68,249.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50157,ENC-2026-00161,2026-08-27,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50158,ENC-2026-00162,2026-09-10,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50159,ENC-2026-00163,2026-10-04,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50160,ENC-2026-00164,2026-08-02,Aetna,917.41,0.0,917.41,592.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50161,ENC-2026-00165,2026-08-23,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-50162,ENC-2026-00168,2026-11-16,Aetna,22.61,0.0,22.61,10.64,CO-45 (Contractual Obligation),Posted
+REM-50163,ENC-2026-00169,2026-10-28,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50165,ENC-2026-00170,2026-10-14,BlueCross BlueShield,436.78,0.0,436.78,236.74,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50166,ENC-2026-00171,2026-07-30,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50167,ENC-2026-00174,2026-11-11,UnitedHealthcare,59.84,0.0,59.84,34.65,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50168,ENC-2026-00175,2026-11-05,UnitedHealthcare,1165.5,129.5,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50169,ENC-2026-00176,2026-09-29,UnitedHealthcare,116.7,12.97,129.67,55.58,CO-45 (Contractual Obligation),Posted
+REM-50170,ENC-2026-00177,2026-11-08,Self-Pay,214.2,0.0,214.2,37.8,CO-45 (Contractual Obligation),Posted
+REM-50171,ENC-2026-00180,2026-09-22,Medicare Part B,1262.62,0.0,1262.62,679.88,CO-45 (Contractual Obligation),Posted
+REM-50172,ENC-2026-00181,2026-08-15,Aetna,209.95,0.0,209.95,98.8,CO-45 (Contractual Obligation),Posted
+REM-50173,ENC-2026-00182,2026-07-31,Aetna,221.0,0.0,221.0,104.0,CO-45 (Contractual Obligation),Posted
+REM-50174,ENC-2026-00183,2026-12-02,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-50175,ENC-2026-00184,2026-10-26,UnitedHealthcare,91.35,10.15,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50176,ENC-2026-00185,2026-11-28,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50177,ENC-2026-00186,2026-10-29,BlueCross BlueShield,149.69,16.63,166.32,64.68,CO-45 (Contractual Obligation),Posted
+REM-50178,ENC-2026-00187,2026-10-04,Medicare Part B,578.5,0.0,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50179,ENC-2026-00188,2026-08-17,BlueCross BlueShield,51.3,0.0,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50180,ENC-2026-00189,2026-08-30,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50181,ENC-2026-00190,2026-10-27,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-50182,ENC-2026-00191,2026-09-30,BlueCross BlueShield,93.96,10.44,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50183,ENC-2026-00192,2026-10-17,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50184,ENC-2026-00193,2026-12-03,Medicaid,1794.0,0.0,1794.0,1656.0,CO-45 (Contractual Obligation),Posted
+REM-50185,ENC-2026-00195,2026-11-04,Self-Pay,155.04,38.76,193.8,34.2,CO-45 (Contractual Obligation),Posted
+REM-50186,ENC-2026-00196,2026-08-25,Aetna,132.6,0.0,132.6,62.4,CO-45 (Contractual Obligation),Posted
+REM-50187,ENC-2026-00197,2026-08-09,BlueCross BlueShield,200.07,22.23,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50188,ENC-2026-00198,2026-10-04,Medicaid,35.1,3.9,39.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50189,ENC-2026-00199,2026-09-06,BlueCross BlueShield,227.93,25.33,253.26,98.49,CO-45 (Contractual Obligation),Posted
+REM-50190,ENC-2026-00200,2026-11-24,BlueCross BlueShield,1332.0,0.0,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50191,ENC-2026-00201,2026-09-16,BlueCross BlueShield,64.64,7.18,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50192,ENC-2026-00202,2026-09-26,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50193,ENC-2026-00203,2026-10-22,Medicare Part B,122.85,0.0,122.85,66.15,CO-45 (Contractual Obligation),Posted
+REM-50194,ENC-2026-00204,2026-11-18,Medicare Part B,2130.38,0.0,2130.38,1147.12,CO-45 (Contractual Obligation),Posted
+REM-50195,ENC-2026-00205,2026-08-20,UnitedHealthcare,123.2,30.8,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50196,ENC-2026-00206,2026-10-17,Medicare Part B,101.4,25.35,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50197,ENC-2026-00207,2026-10-14,UnitedHealthcare,103.95,11.55,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50198,ENC-2026-00208,2026-11-24,Medicare Part B,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50199,ENC-2026-00209,2026-09-22,BlueCross BlueShield,110.81,12.31,123.12,47.88,CO-45 (Contractual Obligation),Posted
+REM-50200,ENC-2026-00210,2026-08-07,Aetna,1320.9,0.0,1320.9,621.6,CO-45 (Contractual Obligation),Posted
+REM-50201,ENC-2026-00211,2026-11-25,BlueCross BlueShield,95.04,23.76,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50202,ENC-2026-00212,2026-08-28,Self-Pay,1493.88,0.0,1493.88,263.62,CO-45 (Contractual Obligation),Posted
+REM-50203,ENC-2026-00213,2026-09-06,Self-Pay,146.05,0.0,146.05,34.65,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50204,ENC-2026-00215,2026-11-16,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50205,ENC-2026-00216,2026-10-22,Aetna,163.2,0.0,163.2,76.8,CO-45 (Contractual Obligation),Posted
+REM-50206,ENC-2026-00217,2026-09-05,Medicare Part B,64.84,0.0,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50207,ENC-2026-00218,2026-10-21,BlueCross BlueShield,2086.56,521.64,2608.2,1014.3,CO-45 (Contractual Obligation),Posted
+REM-50208,ENC-2026-00219,2026-11-20,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50209,ENC-2026-00220,2026-11-28,UnitedHealthcare,1230.25,0.0,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-50210,ENC-2026-00221,2026-08-20,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50211,ENC-2026-00222,2026-08-15,UnitedHealthcare,143.64,15.96,159.6,68.4,CO-45 (Contractual Obligation),Posted
+REM-50212,ENC-2026-00223,2026-11-28,BlueCross BlueShield,89.26,9.92,99.18,38.57,CO-45 (Contractual Obligation),Posted
+REM-50213,ENC-2026-00224,2026-11-01,Medicare Part B,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50214,ENC-2026-00225,2026-11-16,Self-Pay,128.52,32.13,160.65,28.35,CO-45 (Contractual Obligation),Posted
+REM-50215,ENC-2026-00226,2026-09-17,Medicaid,44.46,4.94,49.4,45.6,CO-45 (Contractual Obligation),Posted
+REM-50216,ENC-2026-00227,2026-10-16,Aetna,40.8,10.2,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50217,ENC-2026-00229,2026-07-22,BlueCross BlueShield,124.74,0.0,124.74,48.51,CO-45 (Contractual Obligation),Posted
+REM-50218,ENC-2026-00230,2026-09-21,UnitedHealthcare,134.4,33.6,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50219,ENC-2026-00231,2026-09-10,Medicaid,60.32,15.08,75.4,69.6,CO-45 (Contractual Obligation),Posted
+REM-50220,ENC-2026-00232,2026-08-24,UnitedHealthcare,211.05,23.45,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50221,ENC-2026-00233,2026-07-26,BlueCross BlueShield,176.61,0.0,176.61,93.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50222,ENC-2026-00234,2026-09-18,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50223,ENC-2026-00235,2026-08-25,UnitedHealthcare,122.85,13.65,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50224,ENC-2026-00236,2026-12-07,Medicare Part B,105.3,11.7,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50225,ENC-2026-00238,2026-08-02,Aetna,112.2,0.0,112.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-50226,ENC-2026-00241,2026-12-14,Aetna,221.0,0.0,221.0,104.0,CO-45 (Contractual Obligation),Posted
+REM-50227,ENC-2026-00242,2026-08-27,Medicare Part B,67.57,7.51,75.08,40.42,CO-45 (Contractual Obligation),Posted
+REM-50228,ENC-2026-00243,2026-09-19,UnitedHealthcare,473.48,118.37,591.85,253.65,CO-45 (Contractual Obligation),Posted
+REM-50229,ENC-2026-00244,2026-11-09,Aetna,571.91,63.55,635.46,299.04,CO-45 (Contractual Obligation),Posted
+REM-50230,ENC-2026-00245,2026-11-10,UnitedHealthcare,91.35,10.15,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50231,ENC-2026-00246,2026-11-13,Aetna,155.04,0.0,155.04,72.96,CO-45 (Contractual Obligation),Posted
+REM-50233,ENC-2026-00247,2026-08-10,Self-Pay,165.75,0.0,165.75,29.25,CO-45 (Contractual Obligation),Posted
+REM-50234,ENC-2026-00248,2026-08-07,UnitedHealthcare,100.8,25.2,126.0,54.0,CO-45 (Contractual Obligation),Posted
+REM-50235,ENC-2026-00249,2026-11-08,Medicaid,60.32,15.08,75.4,69.6,CO-45 (Contractual Obligation),Posted
+REM-50236,ENC-2026-00250,2026-09-27,Medicaid,88.92,0.0,88.92,82.08,CO-45 (Contractual Obligation),Posted
+REM-50237,ENC-2026-00251,2026-12-04,UnitedHealthcare,154.0,0.0,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50238,ENC-2026-00252,2026-08-12,Aetna,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50239,ENC-2026-00253,2026-09-27,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50240,ENC-2026-00254,2026-07-27,Aetna,122.4,0.0,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-50241,ENC-2026-00255,2026-09-06,Medicaid,135.2,33.8,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50242,ENC-2026-00257,2026-08-20,Aetna,132.6,0.0,132.6,62.4,CO-45 (Contractual Obligation),Posted
+REM-50243,ENC-2026-00258,2026-09-16,Medicare Part B,520.65,57.85,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50244,ENC-2026-00259,2026-11-02,Medicare Part B,190.13,21.12,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50245,ENC-2026-00260,2026-08-08,UnitedHealthcare,1165.5,129.5,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50246,ENC-2026-00261,2026-08-15,BlueCross BlueShield,187.2,46.8,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50247,ENC-2026-00262,2026-11-19,Medicaid,395.69,43.97,439.66,405.84,CO-45 (Contractual Obligation),Posted
+REM-50248,ENC-2026-00263,2026-10-30,UnitedHealthcare,623.0,0.0,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-50249,ENC-2026-00264,2026-11-15,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50251,ENC-2026-00265,2026-10-28,UnitedHealthcare,99.5,0.0,99.5,54.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50252,ENC-2026-00266,2026-08-27,BlueCross BlueShield,60.19,15.05,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50253,ENC-2026-00267,2026-07-19,Medicare Part B,46.93,11.73,58.66,31.59,CO-45 (Contractual Obligation),Posted
+REM-50254,ENC-2026-00268,2026-11-03,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50255,ENC-2026-00269,2026-10-12,Medicare Part B,113.04,0.0,113.04,79.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50256,ENC-2026-00271,2026-11-02,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50257,ENC-2026-00272,2026-11-12,BlueCross BlueShield,118.8,0.0,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50258,ENC-2026-00273,2026-10-20,Medicare Part B,156.0,0.0,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50259,ENC-2026-00274,2026-11-01,Medicare Part B,39.0,9.75,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50260,ENC-2026-00275,2026-09-23,Medicaid,75.4,0.0,75.4,69.6,CO-45 (Contractual Obligation),Posted
+REM-50261,ENC-2026-00276,2026-12-06,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50262,ENC-2026-00277,2026-08-27,Aetna,149.6,0.0,149.6,70.4,CO-45 (Contractual Obligation),Posted
+REM-50263,ENC-2026-00278,2026-09-15,BlueCross BlueShield,108.86,27.22,136.08,52.92,CO-45 (Contractual Obligation),Posted
+REM-50264,ENC-2026-00279,2026-09-10,Self-Pay,93.5,0.0,93.5,16.5,CO-45 (Contractual Obligation),Posted
+REM-50266,ENC-2026-00280,2026-11-24,Medicare Part B,21.61,0.0,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50267,ENC-2026-00281,2026-10-16,BlueCross BlueShield,217.08,24.12,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50268,ENC-2026-00282,2026-09-29,Medicaid,54.34,0.0,54.34,50.16,CO-45 (Contractual Obligation),Posted
+REM-50269,ENC-2026-00283,2026-12-03,Medicaid,112.32,12.48,124.8,115.2,CO-45 (Contractual Obligation),Posted
+REM-50270,ENC-2026-00284,2026-08-16,Aetna,88.74,9.86,98.6,46.4,CO-45 (Contractual Obligation),Posted
+REM-50271,ENC-2026-00285,2026-12-06,Aetna,508.37,127.09,635.46,299.04,CO-45 (Contractual Obligation),Posted
+REM-50272,ENC-2026-00286,2026-11-11,Medicare Part B,962.0,240.5,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50273,ENC-2026-00287,2026-11-25,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50274,ENC-2026-00289,2026-09-30,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50275,ENC-2026-00290,2026-09-03,UnitedHealthcare,101.5,0.0,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50276,ENC-2026-00291,2026-10-27,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50277,ENC-2026-00292,2026-08-19,UnitedHealthcare,96.42,0.0,96.42,41.33,CO-45 (Contractual Obligation),Posted
+REM-50278,ENC-2026-00294,2026-08-13,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50279,ENC-2026-00295,2026-10-23,Aetna,227.8,0.0,227.8,107.2,CO-45 (Contractual Obligation),Posted
+REM-50280,ENC-2026-00296,2026-11-07,BlueCross BlueShield,21.55,2.39,23.94,9.31,CO-45 (Contractual Obligation),Posted
+REM-50281,ENC-2026-00297,2026-08-21,UnitedHealthcare,22.05,2.45,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50282,ENC-2026-00298,2026-07-23,Medicaid,60.32,15.08,75.4,69.6,CO-45 (Contractual Obligation),Posted
+REM-50283,ENC-2026-00299,2026-11-18,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50284,ENC-2026-00300,2026-10-13,BlueCross BlueShield,2235.6,248.4,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50285,ENC-2026-00301,2026-08-10,BlueCross BlueShield,20.76,0.0,20.76,9.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50286,ENC-2026-00302,2026-09-09,Medicare Part B,195.97,21.78,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50287,ENC-2026-00303,2026-11-23,Self-Pay,112.2,28.05,140.25,24.75,CO-45 (Contractual Obligation),Posted
+REM-50288,ENC-2026-00304,2026-11-26,Medicare Part B,100.03,11.12,111.15,59.85,CO-45 (Contractual Obligation),Posted
+REM-50289,ENC-2026-00305,2026-09-25,BlueCross BlueShield,37.94,0.0,37.94,22.05,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50290,ENC-2026-00306,2026-10-29,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50291,ENC-2026-00307,2026-10-23,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50292,ENC-2026-00308,2026-09-06,Medicare Part B,1794.0,448.5,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50293,ENC-2026-00309,2026-11-01,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50294,ENC-2026-00310,2026-10-07,BlueCross BlueShield,164.16,0.0,164.16,63.84,CO-45 (Contractual Obligation),Posted
+REM-50296,ENC-2026-00311,2026-08-26,BlueCross BlueShield,2235.6,248.4,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50297,ENC-2026-00313,2026-11-20,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50298,ENC-2026-00315,2026-09-08,UnitedHealthcare,75.02,0.0,75.02,47.03,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50299,ENC-2026-00316,2026-11-04,Medicaid,84.24,9.36,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-50300,ENC-2026-00317,2026-09-29,BlueCross BlueShield,1987.2,496.8,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50301,ENC-2026-00319,2026-10-11,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50302,ENC-2026-00320,2026-08-27,Aetna,1782.96,445.74,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-50303,ENC-2026-00322,2026-11-06,Aetna,117.81,0.0,117.81,55.44,CO-45 (Contractual Obligation),Posted
+REM-50304,ENC-2026-00323,2026-10-29,UnitedHealthcare,187.6,46.9,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50305,ENC-2026-00324,2026-10-29,Medicare Part B,113.47,0.0,113.47,88.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50306,ENC-2026-00327,2026-09-15,Aetna,139.23,0.0,139.23,65.52,CO-45 (Contractual Obligation),Posted
+REM-50307,ENC-2026-00328,2026-10-23,Medicaid,174.2,0.0,174.2,160.8,CO-45 (Contractual Obligation),Posted
+REM-50308,ENC-2026-00329,2026-09-17,BlueCross BlueShield,1873.67,0.0,1873.67,966.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50309,ENC-2026-00330,2026-08-30,Medicaid,99.84,24.96,124.8,115.2,CO-45 (Contractual Obligation),Posted
+REM-50310,ENC-2026-00331,2026-09-27,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-50311,ENC-2026-00332,2026-10-15,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50312,ENC-2026-00334,2026-08-02,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50313,ENC-2026-00335,2026-10-29,BlueCross BlueShield,640.8,0.0,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50314,ENC-2026-00336,2026-10-22,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50315,ENC-2026-00337,2026-12-05,Medicaid,152.1,16.9,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50316,ENC-2026-00338,2026-11-09,Medicare Part B,105.3,11.7,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50317,ENC-2026-00339,2026-08-17,Aetna,130.56,32.64,163.2,76.8,CO-45 (Contractual Obligation),Posted
+REM-50318,ENC-2026-00340,2026-10-21,Medicaid,93.6,0.0,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-50319,ENC-2026-00341,2026-11-23,BlueCross BlueShield,124.74,0.0,124.74,48.51,CO-45 (Contractual Obligation),Posted
+REM-50320,ENC-2026-00342,2026-10-12,Aetna,20.35,2.26,22.61,10.64,CO-45 (Contractual Obligation),Posted
+REM-50321,ENC-2026-00343,2026-10-19,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50322,ENC-2026-00345,2026-09-03,Medicare Part B,156.0,0.0,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50323,ENC-2026-00346,2026-11-01,BlueCross BlueShield,608.76,0.0,608.76,236.74,CO-45 (Contractual Obligation),Posted
+REM-50324,ENC-2026-00348,2026-08-27,BlueCross BlueShield,51.3,0.0,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50325,ENC-2026-00349,2026-09-19,UnitedHealthcare,176.4,0.0,176.4,75.6,CO-45 (Contractual Obligation),Posted
+REM-50326,ENC-2026-00350,2026-11-30,BlueCross BlueShield,576.72,64.08,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50327,ENC-2026-00351,2026-11-26,Aetna,134.64,14.96,149.6,70.4,CO-45 (Contractual Obligation),Posted
+REM-50328,ENC-2026-00352,2026-09-16,UnitedHealthcare,134.4,33.6,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50329,ENC-2026-00353,2026-11-24,Medicare Part B,163.8,0.0,163.8,88.2,CO-45 (Contractual Obligation),Posted
+REM-50330,ENC-2026-00354,2026-08-07,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50332,ENC-2026-00356,2026-09-17,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50333,ENC-2026-00357,2026-10-27,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50334,ENC-2026-00359,2026-11-25,Medicaid,35.1,3.9,39.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50335,ENC-2026-00360,2026-08-02,BlueCross BlueShield,241.2,0.0,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50336,ENC-2026-00361,2026-11-13,Medicaid,16.38,1.82,18.2,16.8,CO-45 (Contractual Obligation),Posted
+REM-50337,ENC-2026-00362,2026-09-13,BlueCross BlueShield,55.54,0.0,55.54,32.34,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50338,ENC-2026-00363,2026-08-18,Medicare Part B,39.86,0.0,39.86,26.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50339,ENC-2026-00364,2026-10-17,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50340,ENC-2026-00365,2026-10-10,Aetna,169.32,0.0,169.32,107.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50341,ENC-2026-00366,2026-08-30,BlueCross BlueShield,123.12,0.0,123.12,47.88,CO-45 (Contractual Obligation),Posted
+REM-50342,ENC-2026-00367,2026-10-07,Self-Pay,2639.25,293.25,2932.5,517.5,CO-45 (Contractual Obligation),Posted
+REM-50343,ENC-2026-00368,2026-08-13,UnitedHealthcare,22.05,2.45,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50344,ENC-2026-00369,2026-11-11,Aetna,97.92,24.48,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-50345,ENC-2026-00370,2026-10-02,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50346,ENC-2026-00371,2026-09-28,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50347,ENC-2026-00372,2026-11-06,BlueCross BlueShield,71.82,0.0,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50348,ENC-2026-00373,2026-09-10,BlueCross BlueShield,109.62,0.0,109.62,42.63,CO-45 (Contractual Obligation),Posted
+REM-50349,ENC-2026-00374,2026-11-09,BlueCross BlueShield,199.9,0.0,199.9,93.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50350,ENC-2026-00375,2026-11-16,Medicare Part B,118.56,29.64,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50351,ENC-2026-00376,2026-08-25,Medicare Part B,101.89,0.0,101.89,54.86,CO-45 (Contractual Obligation),Posted
+REM-50352,ENC-2026-00377,2026-10-02,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50353,ENC-2026-00378,2026-09-15,Self-Pay,93.5,0.0,93.5,16.5,CO-45 (Contractual Obligation),Posted
+REM-50354,ENC-2026-00380,2026-10-27,Medicare Part B,33.96,0.0,33.96,24.94,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50355,ENC-2026-00381,2026-08-14,UnitedHealthcare,238.87,0.0,238.87,102.38,CO-45 (Contractual Obligation),Posted
+REM-50356,ENC-2026-00383,2026-09-30,UnitedHealthcare,129.67,0.0,129.67,55.58,CO-45 (Contractual Obligation),Posted
+REM-50357,ENC-2026-00384,2026-08-10,Self-Pay,574.94,143.74,718.68,126.82,CO-45 (Contractual Obligation),Posted
+REM-50358,ENC-2026-00385,2026-10-25,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50359,ENC-2026-00386,2026-11-24,UnitedHealthcare,72.77,8.08,80.85,34.65,CO-45 (Contractual Obligation),Posted
+REM-50360,ENC-2026-00387,2026-08-24,BlueCross BlueShield,133.98,0.0,133.98,70.56,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50361,ENC-2026-00388,2026-08-30,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50362,ENC-2026-00390,2026-12-08,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50363,ENC-2026-00391,2026-10-25,BlueCross BlueShield,241.2,0.0,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50364,ENC-2026-00392,2026-10-22,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50365,ENC-2026-00393,2026-10-07,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50366,ENC-2026-00394,2026-11-18,UnitedHealthcare,95.76,23.94,119.7,51.3,CO-45 (Contractual Obligation),Posted
+REM-50367,ENC-2026-00395,2026-11-29,BlueCross BlueShield,222.3,0.0,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50368,ENC-2026-00396,2026-09-24,Medicare Part B,101.4,25.35,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50369,ENC-2026-00397,2026-12-06,UnitedHealthcare,20.1,0.0,20.1,10.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50370,ENC-2026-00398,2026-07-27,BlueCross BlueShield,103.68,25.92,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50371, ENC-2026-00399 ,2026-11-15,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50372,ENC-2026-00400,2026-12-11,UnitedHealthcare,64.68,16.17,80.85,34.65,CO-45 (Contractual Obligation),Posted
+REM-50373,ENC-2026-00401,2026-08-27,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50374,ENC-2026-00402,2026-12-08,Medicare Part B,462.8,115.7,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50375,ENC-2026-00403,2026-10-31,Medicare Part B,43.87,4.88,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50376,ENC-2026-00405,2026-10-03,BlueCross BlueShield,63.36,15.84,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50377,ENC-2026-00406,2026-10-25,BlueCross BlueShield,54.4,0.0,54.4,26.6,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50378,ENC-2026-00407,2026-10-22,Medicaid,769.6,192.4,962.0,888.0,CO-45 (Contractual Obligation),Posted
+REM-50379,ENC-2026-00408,2026-08-03,UnitedHealthcare,151.33,0.0,151.33,97.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50380,ENC-2026-00410,2026-10-13,Medicare Part B,174.2,43.55,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50381,ENC-2026-00412,2026-08-17,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50382,ENC-2026-00413,2026-08-24,Aetna,19.04,4.76,23.8,11.2,CO-45 (Contractual Obligation),Posted
+REM-50383,ENC-2026-00414,2026-11-14,Medicare Part B,19.45,2.16,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50384,ENC-2026-00415,2026-09-25,Aetna,69.2,0.0,69.2,48.72,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50385,ENC-2026-00416,2026-09-11,UnitedHealthcare,49.88,0.0,49.88,21.37,CO-45 (Contractual Obligation),Posted
+REM-50386,ENC-2026-00417,2026-11-08,UnitedHealthcare,1036.0,259.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50387,ENC-2026-00418,2026-08-30,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50388,ENC-2026-00419,2026-10-07,BlueCross BlueShield,116.64,12.96,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50389,ENC-2026-00420,2026-11-21,Aetna,23.8,0.0,23.8,11.2,CO-45 (Contractual Obligation),Posted
+REM-50390,ENC-2026-00421,2026-11-22,Aetna,51.68,12.92,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50391, ENC-2026-00422 ,2026-08-31,Medicare Part B,133.09,0.0,133.09,71.66,CO-45 (Contractual Obligation),Posted
+REM-50392,ENC-2026-00423,2026-10-28,Medicaid,45.76,11.44,57.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-50393,ENC-2026-00424,2026-09-08,Aetna,122.4,0.0,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-50394,ENC-2026-00425,2026-10-07,Aetna,146.88,16.32,163.2,76.8,CO-45 (Contractual Obligation),Posted
+REM-50395,ENC-2026-00426,2026-08-17,Medicare Part B,55.57,6.18,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50396,ENC-2026-00427,2026-10-27,Medicare Part B,89.55,0.0,89.55,73.15,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50397,ENC-2026-00428,2026-08-06,BlueCross BlueShield,187.2,46.8,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50398, ENC-2026-00429 ,2026-08-06,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50399,ENC-2026-00430,2026-11-27,Aetna,1195.1,0.0,1195.1,562.4,CO-45 (Contractual Obligation),Posted
+REM-50400,ENC-2026-00431,2026-10-03,Medicare Part B,89.06,9.9,98.96,53.29,CO-45 (Contractual Obligation),Posted
+REM-50401,ENC-2026-00432,2026-12-01,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50402,ENC-2026-00433,2026-11-13,Medicare Part B,114.07,12.68,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50403,ENC-2026-00434,2026-09-30,BlueCross BlueShield,19.15,4.79,23.94,9.31,CO-45 (Contractual Obligation),Posted
+REM-50404,ENC-2026-00435,2026-12-13,Self-Pay,156.64,17.4,174.04,30.71,CO-45 (Contractual Obligation),Posted
+REM-50405,ENC-2026-00436,2026-08-03,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50406,ENC-2026-00437,2026-12-13,Medicare Part B,157.55,0.0,157.55,111.39,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50407,ENC-2026-00438,2026-11-16,Medicare Part B,124.8,31.2,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50408,ENC-2026-00439,2026-09-02,BlueCross BlueShield,43.2,10.8,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50409,ENC-2026-00440,2026-11-08,UnitedHealthcare,19.6,4.9,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50410,ENC-2026-00441,2026-09-22,Aetna,1782.96,445.74,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-50411,ENC-2026-00442,2026-08-22,Medicaid,81.08,9.01,90.09,83.16,CO-45 (Contractual Obligation),Posted
+REM-50412,ENC-2026-00443,2026-07-14,BlueCross BlueShield,1265.4,0.0,1265.4,492.1,CO-45 (Contractual Obligation),Posted
+REM-50413,ENC-2026-00444,2026-09-17,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50414,ENC-2026-00445,2026-10-20,UnitedHealthcare,63.18,0.0,63.18,27.07,CO-45 (Contractual Obligation),Posted
+REM-50415,ENC-2026-00446,2026-08-21,BlueCross BlueShield,21.55,2.39,23.94,9.31,CO-45 (Contractual Obligation),Posted
+REM-50416, ENC-2026-00447 ,2026-10-28,BlueCross BlueShield,56.7,0.0,56.7,22.05,CO-45 (Contractual Obligation),Posted
+REM-50417,ENC-2026-00448,2026-10-14,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50419,ENC-2026-00449,2026-12-10,Self-Pay,605.2,151.3,756.5,133.5,CO-45 (Contractual Obligation),Posted
+REM-50420,ENC-2026-00450,2026-08-24,Medicare Part B,169.0,42.25,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50421,ENC-2026-00451,2026-11-03,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50422,ENC-2026-00452,2026-08-12,UnitedHealthcare,69.82,0.0,69.82,29.93,CO-45 (Contractual Obligation),Posted
+REM-50424,ENC-2026-00453,2026-09-27,Aetna,132.6,0.0,132.6,62.4,CO-45 (Contractual Obligation),Posted
+REM-50425,ENC-2026-00454,2026-09-22,Self-Pay,88.82,0.0,88.82,15.68,CO-45 (Contractual Obligation),Posted
+REM-50426,ENC-2026-00455,2026-09-20,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50427,ENC-2026-00456,2026-10-24,Aetna,111.56,0.0,111.56,70.4,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50428,ENC-2026-00457,2026-10-15,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50429,ENC-2026-00458,2026-12-07,UnitedHealthcare,97.02,24.26,121.28,51.97,CO-45 (Contractual Obligation),Posted
+REM-50430,ENC-2026-00459,2026-12-07,UnitedHealthcare,96.42,0.0,96.42,41.33,CO-45 (Contractual Obligation),Posted
+REM-50431,ENC-2026-00460,2026-10-14,BlueCross BlueShield,605.56,67.28,672.84,261.66,CO-45 (Contractual Obligation),Posted
+REM-50432,ENC-2026-00462,2026-11-21,Aetna,1195.1,0.0,1195.1,562.4,CO-45 (Contractual Obligation),Posted
+REM-50433,ENC-2026-00463,2026-12-03,Medicaid,174.2,0.0,174.2,160.8,CO-45 (Contractual Obligation),Posted
+REM-50434,ENC-2026-00465,2026-12-05,Medicaid,101.4,0.0,101.4,93.6,CO-45 (Contractual Obligation),Posted
+REM-50435,ENC-2026-00466,2026-08-10,Medicare Part B,2018.25,224.25,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50436,ENC-2026-00467,2026-09-15,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50437,ENC-2026-00468,2026-09-08,Medicare Part B,1142.38,0.0,1142.38,615.12,CO-45 (Contractual Obligation),Posted
+REM-50438,ENC-2026-00469,2026-09-19,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50439,ENC-2026-00470,2026-09-21,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50440,ENC-2026-00471,2026-11-18,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50441,ENC-2026-00472,2026-10-16,Self-Pay,43.95,0.0,43.95,11.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50442,ENC-2026-00473,2026-10-12,BlueCross BlueShield,1118.88,279.72,1398.6,543.9,CO-45 (Contractual Obligation),Posted
+REM-50443,ENC-2026-00474,2026-07-28,Medicare Part B,88.92,22.23,111.15,59.85,CO-45 (Contractual Obligation),Posted
+REM-50444,ENC-2026-00476,2026-09-02,UnitedHealthcare,154.0,0.0,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50445,ENC-2026-00477,2026-10-04,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50446,ENC-2026-00478,2026-10-06,UnitedHealthcare,61.6,15.4,77.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50447,ENC-2026-00479,2026-11-12,Medicare Part B,206.86,0.0,206.86,111.39,CO-45 (Contractual Obligation),Posted
+REM-50448,ENC-2026-00480,2026-11-16,UnitedHealthcare,222.77,0.0,222.77,95.48,CO-45 (Contractual Obligation),Posted
+REM-50449,ENC-2026-00481,2026-07-22,Medicaid,1435.2,358.8,1794.0,1656.0,CO-45 (Contractual Obligation),Posted
+REM-50450,ENC-2026-00482,2026-10-28,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50451,ENC-2026-00483,2026-07-26,Medicare Part B,122.27,13.58,135.85,73.15,CO-45 (Contractual Obligation),Posted
+REM-50452,ENC-2026-00484,2026-11-13,BlueCross BlueShield,23.81,2.65,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50453,ENC-2026-00485,2026-11-18,UnitedHealthcare,92.4,23.1,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50454,ENC-2026-00487,2026-08-13,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50455,ENC-2026-00488,2026-09-11,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50456,ENC-2026-00489,2026-11-05,BlueCross BlueShield,181.44,0.0,181.44,70.56,CO-45 (Contractual Obligation),Posted
+REM-50457,ENC-2026-00490,2026-10-04,Medicare Part B,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50458,ENC-2026-00492,2026-07-30,Aetna,90.29,0.0,90.29,62.4,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50459,ENC-2026-00494,2026-12-02,Medicare Part B,190.13,21.12,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50460,ENC-2026-00495,2026-07-27,Aetna,166.88,0.0,166.88,107.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50461,ENC-2026-00496,2026-08-08,BlueCross BlueShield,200.07,22.23,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50462,ENC-2026-00497,2026-11-01,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50463,ENC-2026-00498,2026-08-03,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50464,ENC-2026-00499,2026-11-20,Self-Pay,187.0,0.0,187.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50465,ENC-2026-00500,2026-11-11,Medicare Part B,64.35,7.15,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50466,ENC-2026-00502,2026-11-21,Aetna,239.19,0.0,239.19,112.56,CO-45 (Contractual Obligation),Posted
+REM-50467,ENC-2026-00504,2026-08-25,BlueCross BlueShield,170.32,0.0,170.32,95.55,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50468,ENC-2026-00505,2026-10-22,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50469,ENC-2026-00506,2026-10-07,UnitedHealthcare,53.2,13.3,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50470,ENC-2026-00507,2026-08-29,UnitedHealthcare,134.4,33.6,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50471,ENC-2026-00508,2026-11-23,BlueCross BlueShield,547.88,60.88,608.76,236.74,CO-45 (Contractual Obligation),Posted
+REM-50472,ENC-2026-00509,2026-08-17,Medicare Part B,122.85,0.0,122.85,66.15,CO-45 (Contractual Obligation),Posted
+REM-50473,ENC-2026-00510,2026-09-27,Self-Pay,756.5,0.0,756.5,133.5,CO-45 (Contractual Obligation),Posted
+REM-50474,ENC-2026-00511,2026-10-04,Aetna,97.92,24.48,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-50475,ENC-2026-00512,2026-09-02,BlueCross BlueShield,253.26,0.0,253.26,98.49,CO-45 (Contractual Obligation),Posted
+REM-50477,ENC-2026-00513,2026-08-27,UnitedHealthcare,127.68,31.92,159.6,68.4,CO-45 (Contractual Obligation),Posted
+REM-50478,ENC-2026-00514,2026-10-05,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50479,ENC-2026-00515,2026-11-30,Medicare Part B,98.28,24.57,122.85,66.15,CO-45 (Contractual Obligation),Posted
+REM-50480,ENC-2026-00516,2026-08-26,Medicaid,135.2,33.8,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50481,ENC-2026-00518,2026-09-07,BlueCross BlueShield,196.56,49.14,245.7,95.55,CO-45 (Contractual Obligation),Posted
+REM-50482,ENC-2026-00519,2026-11-22,Aetna,78.06,0.0,78.06,46.4,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50483,ENC-2026-00521,2026-08-29,BlueCross BlueShield,1198.8,133.2,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50484,ENC-2026-00522,2026-09-20,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50485,ENC-2026-00523,2026-09-06,BlueCross BlueShield,61.56,6.84,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50486,ENC-2026-00524,2026-11-24,BlueCross BlueShield,253.26,0.0,253.26,98.49,CO-45 (Contractual Obligation),Posted
+REM-50488,ENC-2026-00525,2026-08-23,Medicare Part B,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50489,ENC-2026-00526,2026-11-28,UnitedHealthcare,100.8,25.2,126.0,54.0,CO-45 (Contractual Obligation),Posted
+REM-50490,ENC-2026-00527,2026-08-08,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50491,ENC-2026-00528,2026-08-24,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50492,ENC-2026-00529,2026-09-11,Aetna,23.8,0.0,23.8,11.2,CO-45 (Contractual Obligation),Posted
+REM-50493,ENC-2026-00530,2026-10-05,BlueCross BlueShield,67.72,7.52,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50494,ENC-2026-00531,2026-10-03,Self-Pay,187.0,0.0,187.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50495,ENC-2026-00532,2026-09-21,UnitedHealthcare,66.5,0.0,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50496,ENC-2026-00533,2026-12-03,UnitedHealthcare,196.98,49.24,246.22,105.53,CO-45 (Contractual Obligation),Posted
+REM-50497,ENC-2026-00534,2026-10-19,Medicare Part B,549.58,0.0,549.58,295.92,CO-45 (Contractual Obligation),Posted
+REM-50499,ENC-2026-00535,2026-10-16,UnitedHealthcare,227.5,0.0,227.5,97.5,CO-45 (Contractual Obligation),Posted
+REM-50500,ENC-2026-00536,2026-11-27,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50501,ENC-2026-00537,2026-10-24,Aetna,137.09,34.27,171.36,80.64,CO-45 (Contractual Obligation),Posted
+REM-50502,ENC-2026-00538,2026-07-21,Medicaid,1217.85,0.0,1217.85,1573.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50503,ENC-2026-00539,2026-09-18,BlueCross BlueShield,51.3,0.0,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50504,ENC-2026-00540,2026-11-19,UnitedHealthcare,59.85,6.65,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50505,ENC-2026-00541,2026-09-10,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50506,ENC-2026-00543,2026-09-27,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50507,ENC-2026-00544,2026-08-19,Aetna,67.32,7.48,74.8,35.2,CO-45 (Contractual Obligation),Posted
+REM-50508,ENC-2026-00545,2026-09-22,UnitedHealthcare,55.86,13.96,69.82,29.93,CO-45 (Contractual Obligation),Posted
+REM-50509,ENC-2026-00546,2026-12-07,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50510,ENC-2026-00547,2026-08-30,UnitedHealthcare,86.91,0.0,86.91,45.68,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50511,ENC-2026-00548,2026-08-06,BlueCross BlueShield,20.22,0.0,20.22,9.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50512,ENC-2026-00549,2026-09-13,Medicare Part B,89.54,0.0,89.54,48.21,CO-45 (Contractual Obligation),Posted
+REM-50513,ENC-2026-00550,2026-11-09,Medicare Part B,111.15,0.0,111.15,59.85,CO-45 (Contractual Obligation),Posted
+REM-50515,ENC-2026-00551,2026-09-20,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50516,ENC-2026-00552,2026-08-29,Aetna,55.23,6.14,61.37,28.88,CO-45 (Contractual Obligation),Posted
+REM-50517,ENC-2026-00553,2026-11-05,BlueCross BlueShield,123.12,0.0,123.12,47.88,CO-45 (Contractual Obligation),Posted
+REM-50518,ENC-2026-00555,2026-11-30,BlueCross BlueShield,608.76,0.0,608.76,236.74,CO-45 (Contractual Obligation),Posted
+REM-50519,ENC-2026-00556,2026-08-10,UnitedHealthcare,105.84,26.46,132.3,56.7,CO-45 (Contractual Obligation),Posted
+REM-50520,ENC-2026-00557,2026-07-30,Medicare Part B,160.55,40.14,200.69,108.06,CO-45 (Contractual Obligation),Posted
+REM-50521,ENC-2026-00559,2026-11-28,Medicare Part B,148.2,0.0,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50522,ENC-2026-00560,2026-11-06,Medicaid,39.0,0.0,39.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50524,ENC-2026-00561,2026-09-26,UnitedHealthcare,623.0,0.0,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-50526,ENC-2026-00562,2026-10-05,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50527,ENC-2026-00563,2026-08-11,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50528,ENC-2026-00564,2026-10-30,Aetna,1782.96,445.74,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-50529,ENC-2026-00565,2026-08-30,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50530,ENC-2026-00566,2026-10-27,Medicare Part B,41.79,0.0,41.79,27.56,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50531,ENC-2026-00567,2026-10-16,Aetna,116.28,0.0,116.28,54.72,CO-45 (Contractual Obligation),Posted
+REM-50532,ENC-2026-00569,2026-08-25,BlueCross BlueShield,126.72,31.68,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-50533,ENC-2026-00572,2026-12-02,Aetna,111.38,27.85,139.23,65.52,CO-45 (Contractual Obligation),Posted
+REM-50534,ENC-2026-00573,2026-12-07,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50535,ENC-2026-00574,2026-11-18,BlueCross BlueShield,20.16,5.04,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50536,ENC-2026-00576,2026-10-06,Self-Pay,110.93,12.32,123.25,21.75,CO-45 (Contractual Obligation),Posted
+REM-50537,ENC-2026-00577,2026-09-05,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50538,ENC-2026-00578,2026-07-24,Self-Pay,183.6,20.4,204.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50539,ENC-2026-00579,2026-09-04,Medicare Part B,55.57,6.18,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50540,ENC-2026-00580,2026-08-20,UnitedHealthcare,1165.5,129.5,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50541,ENC-2026-00581,2026-08-07,BlueCross BlueShield,26.46,0.0,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50542,ENC-2026-00582,2026-09-02,BlueCross BlueShield,106.92,11.88,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50543,ENC-2026-00583,2026-11-02,Medicare Part B,19.11,4.78,23.89,12.86,CO-45 (Contractual Obligation),Posted
+REM-50544,ENC-2026-00584,2026-09-23,BlueCross BlueShield,71.82,0.0,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50545,ENC-2026-00585,2026-11-22,UnitedHealthcare,19.6,4.9,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50546,ENC-2026-00586,2026-08-16,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50547, ENC-2026-00587 ,2026-08-23,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50548,ENC-2026-00588,2026-10-13,BlueCross BlueShield,109.62,0.0,109.62,42.63,CO-45 (Contractual Obligation),Posted
+REM-50549,ENC-2026-00589,2026-08-18,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50550,ENC-2026-00590,2026-08-30,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50551,ENC-2026-00591,2026-11-01,Self-Pay,137.7,15.3,153.0,27.0,CO-45 (Contractual Obligation),Posted
+REM-50552,ENC-2026-00592,2026-08-30,Aetna,239.19,0.0,239.19,112.56,CO-45 (Contractual Obligation),Posted
+REM-50553,ENC-2026-00593,2026-10-17,Medicare Part B,520.65,57.85,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50554,ENC-2026-00594,2026-08-22,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50555,ENC-2026-00595,2026-10-14,BlueCross BlueShield,60.19,15.05,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50556,ENC-2026-00596,2026-09-09,Aetna,35.72,0.0,35.72,24.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50557,ENC-2026-00597,2026-08-07,BlueCross BlueShield,83.16,0.0,83.16,32.34,CO-45 (Contractual Obligation),Posted
+REM-50558,ENC-2026-00598,2026-09-14,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50559,ENC-2026-00599,2026-07-28,BlueCross BlueShield,104.4,0.0,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50560,ENC-2026-00600,2026-11-02,UnitedHealthcare,101.5,0.0,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50561,ENC-2026-00602,2026-09-22,Self-Pay,126.23,14.02,140.25,24.75,CO-45 (Contractual Obligation),Posted
+REM-50562,ENC-2026-00603,2026-12-10,Aetna,67.32,7.48,74.8,35.2,CO-45 (Contractual Obligation),Posted
+REM-50563,ENC-2026-00604,2026-08-22,BlueCross BlueShield,19.15,4.79,23.94,9.31,CO-45 (Contractual Obligation),Posted
+REM-50564,ENC-2026-00605,2026-10-08,Aetna,171.36,0.0,171.36,80.64,CO-45 (Contractual Obligation),Posted
+REM-50565,ENC-2026-00606,2026-09-08,UnitedHealthcare,44.89,4.99,49.88,21.37,CO-45 (Contractual Obligation),Posted
+REM-50566,ENC-2026-00607,2026-10-07,BlueCross BlueShield,106.7,26.68,133.38,51.87,CO-45 (Contractual Obligation),Posted
+REM-50567,ENC-2026-00608,2026-09-27,Medicare Part B,140.4,15.6,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50568,ENC-2026-00610,2026-07-16,UnitedHealthcare,103.74,25.93,129.67,55.58,CO-45 (Contractual Obligation),Posted
+REM-50569,ENC-2026-00611,2026-12-10,UnitedHealthcare,81.2,20.3,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50570,ENC-2026-00612,2026-09-01,Medicare Part B,89.06,9.9,98.96,53.29,CO-45 (Contractual Obligation),Posted
+REM-50571, ENC-2026-00613 ,2026-08-05,Aetna,93.67,0.0,93.67,44.08,CO-45 (Contractual Obligation),Posted
+REM-50572,ENC-2026-00614,2026-08-12,Aetna,49.1,12.27,61.37,28.88,CO-45 (Contractual Obligation),Posted
+REM-50573,ENC-2026-00615,2026-11-28,BlueCross BlueShield,2123.82,235.98,2359.8,917.7,CO-45 (Contractual Obligation),Posted
+REM-50574,ENC-2026-00616,2026-10-07,BlueCross BlueShield,71.28,7.92,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50575,ENC-2026-00618,2026-09-25,Medicare Part B,112.61,0.0,112.61,60.64,CO-45 (Contractual Obligation),Posted
+REM-50576,ENC-2026-00619,2026-09-18,Medicare Part B,1136.36,126.26,1262.62,679.88,CO-45 (Contractual Obligation),Posted
+REM-50577,ENC-2026-00620,2026-10-01,Medicare Part B,79.17,19.79,98.96,53.29,CO-45 (Contractual Obligation),Posted
+REM-50578,ENC-2026-00621,2026-10-01,BlueCross BlueShield,2359.8,0.0,2359.8,917.7,CO-45 (Contractual Obligation),Posted
+REM-50579,ENC-2026-00622,2026-11-25,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50580,ENC-2026-00623,2026-08-02,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50581,ENC-2026-00624,2026-08-15,Self-Pay,63.75,0.0,63.75,11.25,CO-45 (Contractual Obligation),Posted
+REM-50582,ENC-2026-00625,2026-10-14,Medicaid,75.02,0.0,75.02,86.4,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50583,ENC-2026-00626,2026-12-03,Medicare Part B,54.34,13.58,67.92,36.58,CO-45 (Contractual Obligation),Posted
+REM-50584,ENC-2026-00627,2026-08-27,UnitedHealthcare,109.72,0.0,109.72,47.03,CO-45 (Contractual Obligation),Posted
+REM-50585,ENC-2026-00629,2026-10-26,Aetna,1970.64,492.66,2463.3,1159.2,CO-45 (Contractual Obligation),Posted
+REM-50586,ENC-2026-00631,2026-08-19,Self-Pay,132.6,33.15,165.75,29.25,CO-45 (Contractual Obligation),Posted
+REM-50587,ENC-2026-00632,2026-12-07,Medicare Part B,520.65,57.85,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50588, ENC-2026-00633 ,2026-08-18,Aetna,53.55,0.0,53.55,25.2,CO-45 (Contractual Obligation),Posted
+REM-50589,ENC-2026-00634,2026-08-04,Aetna,605.2,0.0,605.2,284.8,CO-45 (Contractual Obligation),Posted
+REM-50590,ENC-2026-00635,2026-10-09,Aetna,2228.7,0.0,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-50591,ENC-2026-00636,2026-10-04,UnitedHealthcare,66.5,0.0,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50592,ENC-2026-00637,2026-08-20,Aetna,67.32,7.48,74.8,35.2,CO-45 (Contractual Obligation),Posted
+REM-50593,ENC-2026-00638,2026-09-06,Aetna,51.68,12.92,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50594,ENC-2026-00639,2026-12-06,BlueCross BlueShield,79.34,19.84,99.18,38.57,CO-45 (Contractual Obligation),Posted
+REM-50595,ENC-2026-00640,2026-09-04,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50596,ENC-2026-00641,2026-07-25,UnitedHealthcare,117.04,29.26,146.3,62.7,CO-45 (Contractual Obligation),Posted
+REM-50597,ENC-2026-00642,2026-09-28,Medicare Part B,578.5,0.0,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50598,ENC-2026-00643,2026-09-12,Medicare Part B,112.61,0.0,112.61,60.64,CO-45 (Contractual Obligation),Posted
+REM-50599,ENC-2026-00644,2026-09-18,BlueCross BlueShield,147.74,16.42,164.16,63.84,CO-45 (Contractual Obligation),Posted
+REM-50600,ENC-2026-00645,2026-07-22,UnitedHealthcare,115.5,0.0,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50601,ENC-2026-00646,2026-10-18,Aetna,24.99,0.0,24.99,11.76,CO-45 (Contractual Obligation),Posted
+REM-50602,ENC-2026-00647,2026-09-19,UnitedHealthcare,1295.0,0.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50603,ENC-2026-00648,2026-11-13,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50604,ENC-2026-00649,2026-08-10,UnitedHealthcare,53.2,13.3,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50605,ENC-2026-00650,2026-11-12,UnitedHealthcare,53.2,13.3,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50606,ENC-2026-00651,2026-08-12,Medicare Part B,98.96,0.0,98.96,53.29,CO-45 (Contractual Obligation),Posted
+REM-50607,ENC-2026-00652,2026-09-08,Aetna,100.98,11.22,112.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-50608,ENC-2026-00653,2026-10-11,BlueCross BlueShield,64.98,0.0,64.98,25.27,CO-45 (Contractual Obligation),Posted
+REM-50609,ENC-2026-00654,2026-08-17,Medicare Part B,221.81,0.0,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-50610,ENC-2026-00655,2026-11-24,Medicaid,120.12,0.0,120.12,110.88,CO-45 (Contractual Obligation),Posted
+REM-50611,ENC-2026-00656,2026-10-23,Aetna,64.6,0.0,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50612,ENC-2026-00657,2026-11-23,BlueCross BlueShield,83.52,20.88,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50613,ENC-2026-00659,2026-11-28,Medicare Part B,46.07,5.12,51.19,27.56,CO-45 (Contractual Obligation),Posted
+REM-50614,ENC-2026-00660,2026-08-29,Medicare Part B,124.8,31.2,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-50615,ENC-2026-00661,2026-12-03,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50616,ENC-2026-00662,2026-10-27,BlueCross BlueShield,109.62,0.0,109.62,42.63,CO-45 (Contractual Obligation),Posted
+REM-50617,ENC-2026-00663,2026-10-13,BlueCross BlueShield,63.36,15.84,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50618,ENC-2026-00664,2026-08-07,Medicare Part B,93.45,0.0,93.45,68.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50619,ENC-2026-00665,2026-09-08,Medicaid,1794.0,0.0,1794.0,1656.0,CO-45 (Contractual Obligation),Posted
+REM-50620,ENC-2026-00666,2026-11-22,UnitedHealthcare,92.4,23.1,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50621,ENC-2026-00667,2026-09-07,Aetna,83.53,0.0,83.53,50.16,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50622,ENC-2026-00668,2026-08-25,Medicare Part B,89.54,0.0,89.54,48.21,CO-45 (Contractual Obligation),Posted
+REM-50623,ENC-2026-00670,2026-11-10,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50624,ENC-2026-00671,2026-08-11,Aetna,74.94,18.73,93.67,44.08,CO-45 (Contractual Obligation),Posted
+REM-50625,ENC-2026-00672,2026-11-21,Medicare Part B,64.35,7.15,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50626,ENC-2026-00673,2026-09-14,UnitedHealthcare,129.67,0.0,129.67,55.58,CO-45 (Contractual Obligation),Posted
+REM-50627,ENC-2026-00674,2026-09-20,Medicaid,19.11,0.0,19.11,17.64,CO-45 (Contractual Obligation),Posted
+REM-50628,ENC-2026-00675,2026-09-26,BlueCross BlueShield,159.25,0.0,159.25,93.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50629,ENC-2026-00676,2026-10-26,Medicaid,1506.96,376.74,1883.7,1738.8,CO-45 (Contractual Obligation),Posted
+REM-50630,ENC-2026-00677,2026-10-22,Self-Pay,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50631,ENC-2026-00678,2026-08-25,Medicare Part B,98.96,0.0,98.96,53.29,CO-45 (Contractual Obligation),Posted
+REM-50632,ENC-2026-00679,2026-10-24,Medicaid,139.36,34.84,174.2,160.8,CO-45 (Contractual Obligation),Posted
+REM-50633,ENC-2026-00680,2026-11-11,BlueCross BlueShield,112.86,0.0,112.86,43.89,CO-45 (Contractual Obligation),Posted
+REM-50634,ENC-2026-00681,2026-10-10,Medicare Part B,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50635,ENC-2026-00683,2026-10-20,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50636,ENC-2026-00684,2026-09-09,Aetna,171.18,0.0,171.18,101.84,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50637,ENC-2026-00685,2026-09-22,UnitedHealthcare,134.4,33.6,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50638,ENC-2026-00686,2026-08-25,Medicare Part B,101.4,25.35,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50639,ENC-2026-00688,2026-11-11,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50640,ENC-2026-00689,2026-09-22,BlueCross BlueShield,608.76,0.0,608.76,236.74,CO-45 (Contractual Obligation),Posted
+REM-50641,ENC-2026-00690,2026-09-25,Medicaid,15.88,0.0,15.88,17.64,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50642,ENC-2026-00691,2026-11-15,Aetna,227.8,0.0,227.8,107.2,CO-45 (Contractual Obligation),Posted
+REM-50643,ENC-2026-00692,2026-08-23,Medicaid,152.1,16.9,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50644,ENC-2026-00693,2026-09-07,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50645,ENC-2026-00694,2026-08-14,Medicare Part B,58.36,6.48,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50646,ENC-2026-00695,2026-11-17,Medicare Part B,962.0,240.5,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50647,ENC-2026-00696,2026-10-31,Self-Pay,284.75,0.0,284.75,50.25,CO-45 (Contractual Obligation),Posted
+REM-50648,ENC-2026-00697,2026-11-18,Self-Pay,111.82,0.0,111.82,24.75,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50649,ENC-2026-00698,2026-07-31,Aetna,205.02,22.78,227.8,107.2,CO-45 (Contractual Obligation),Posted
+REM-50650,ENC-2026-00699,2026-10-27,Medicare Part B,57.52,0.0,57.52,38.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50651,ENC-2026-00700,2026-11-06,UnitedHealthcare,2028.6,507.15,2535.75,1086.75,CO-45 (Contractual Obligation),Posted
+REM-50652,ENC-2026-00701,2026-09-23,UnitedHealthcare,63.18,0.0,63.18,27.07,CO-45 (Contractual Obligation),Posted
+REM-50653,ENC-2026-00702,2026-12-09,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50654,ENC-2026-00703,2026-08-17,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50655,ENC-2026-00704,2026-09-02,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50656,ENC-2026-00705,2026-08-29,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-50657,ENC-2026-00706,2026-08-21,Aetna,459.95,114.99,574.94,270.56,CO-45 (Contractual Obligation),Posted
+REM-50658,ENC-2026-00708,2026-11-14,UnitedHealthcare,178.22,44.55,222.77,95.48,CO-45 (Contractual Obligation),Posted
+REM-50659,ENC-2026-00709,2026-08-10,UnitedHealthcare,1230.25,0.0,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-50660,ENC-2026-00710,2026-12-05,Medicaid,962.0,0.0,962.0,888.0,CO-45 (Contractual Obligation),Posted
+REM-50661,ENC-2026-00711,2026-11-15,Medicaid,93.6,0.0,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-50662,ENC-2026-00712,2026-10-10,Medicaid,437.35,48.59,485.94,448.56,CO-45 (Contractual Obligation),Posted
+REM-50663,ENC-2026-00713,2026-07-29,Medicare Part B,578.5,0.0,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50664,ENC-2026-00714,2026-11-11,UnitedHealthcare,1230.25,0.0,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-50665,ENC-2026-00715,2026-10-20,BlueCross BlueShield,187.2,46.8,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50666,ENC-2026-00716,2026-09-23,Medicare Part B,228.64,0.0,228.64,123.11,CO-45 (Contractual Obligation),Posted
+REM-50667,ENC-2026-00717,2026-10-09,Self-Pay,156.64,17.4,174.04,30.71,CO-45 (Contractual Obligation),Posted
+REM-50668,ENC-2026-00718,2026-09-22,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50669,ENC-2026-00719,2026-12-08,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50670,ENC-2026-00720,2026-08-10,Medicaid,169.0,0.0,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50671,ENC-2026-00721,2026-11-29,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50672,ENC-2026-00722,2026-09-03,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50673,ENC-2026-00723,2026-07-31,UnitedHealthcare,978.3,0.0,978.3,527.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50674,ENC-2026-00724,2026-12-10,BlueCross BlueShield,512.64,128.16,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50675,ENC-2026-00726,2026-11-22,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50676,ENC-2026-00727,2026-09-26,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50677,ENC-2026-00728,2026-10-25,BlueCross BlueShield,106.92,11.88,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50678,ENC-2026-00729,2026-09-28,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50679,ENC-2026-00730,2026-12-06,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50680,ENC-2026-00731,2026-07-24,Medicare Part B,108.68,27.17,135.85,73.15,CO-45 (Contractual Obligation),Posted
+REM-50681,ENC-2026-00732,2026-11-12,UnitedHealthcare,984.2,246.05,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-50682,ENC-2026-00733,2026-09-22,Aetna,64.6,0.0,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50684,ENC-2026-00734,2026-08-19,Aetna,82.77,0.0,82.77,52.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50685,ENC-2026-00735,2026-10-08,Aetna,167.96,41.99,209.95,98.8,CO-45 (Contractual Obligation),Posted
+REM-50686,ENC-2026-00736,2026-10-15,BlueCross BlueShield,234.0,0.0,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-50687,ENC-2026-00737,2026-10-04,Medicare Part B,120.12,30.03,150.15,80.85,CO-45 (Contractual Obligation),Posted
+REM-50688,ENC-2026-00738,2026-10-28,Medicaid,17.2,1.91,19.11,17.64,CO-45 (Contractual Obligation),Posted
+REM-50689,ENC-2026-00739,2026-11-29,Self-Pay,276.25,0.0,276.25,48.75,CO-45 (Contractual Obligation),Posted
+REM-50690,ENC-2026-00740,2026-07-28,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50691,ENC-2026-00741,2026-09-22,BlueCross BlueShield,22.68,2.52,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50692,ENC-2026-00742,2026-12-06,BlueCross BlueShield,245.7,0.0,245.7,95.55,CO-45 (Contractual Obligation),Posted
+REM-50693,ENC-2026-00743,2026-10-19,UnitedHealthcare,134.11,0.0,134.11,72.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50694,ENC-2026-00744,2026-08-30,BlueCross BlueShield,22.68,2.52,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50695,ENC-2026-00745,2026-10-24,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50696,ENC-2026-00746,2026-10-30,BlueCross BlueShield,200.07,22.23,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50697,ENC-2026-00747,2026-11-28,Aetna,89.76,22.44,112.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-50698,ENC-2026-00748,2026-11-13,UnitedHealthcare,1107.23,123.02,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-50699,ENC-2026-00749,2026-11-29,BlueCross BlueShield,222.3,0.0,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50700,ENC-2026-00750,2026-09-16,BlueCross BlueShield,98.66,10.96,109.62,42.63,CO-45 (Contractual Obligation),Posted
+REM-50701,ENC-2026-00752,2026-10-26,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50702,ENC-2026-00753,2026-07-19,Medicare Part B,64.84,0.0,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50703,ENC-2026-00754,2026-09-10,Medicare Part B,51.87,12.97,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50704,ENC-2026-00755,2026-11-11,Medicare Part B,578.5,0.0,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-50705,ENC-2026-00756,2026-08-02,UnitedHealthcare,47.25,5.25,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50706,ENC-2026-00757,2026-10-03,Medicare Part B,71.5,0.0,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50707,ENC-2026-00758,2026-09-23,UnitedHealthcare,120.58,0.0,120.58,62.7,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50708,ENC-2026-00759,2026-11-20,UnitedHealthcare,132.3,0.0,132.3,56.7,CO-45 (Contractual Obligation),Posted
+REM-50709,ENC-2026-00760,2026-10-13,Self-Pay,209.95,52.49,262.44,46.31,CO-45 (Contractual Obligation),Posted
+REM-50710,ENC-2026-00761,2026-11-28,UnitedHealthcare,101.5,0.0,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50711,ENC-2026-00762,2026-11-27,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50712,ENC-2026-00763,2026-10-01,BlueCross BlueShield,126.36,14.04,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50713,ENC-2026-00764,2026-12-11,Medicare Part B,206.86,0.0,206.86,111.39,CO-45 (Contractual Obligation),Posted
+REM-50714,ENC-2026-00765,2026-11-03,BlueCross BlueShield,1332.0,0.0,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50716,ENC-2026-00766,2026-07-25,Medicare Part B,21.61,0.0,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50717,ENC-2026-00767,2026-08-14,UnitedHealthcare,588.73,65.42,654.15,280.35,CO-45 (Contractual Obligation),Posted
+REM-50718, ENC-2026-00768 ,2026-09-21,BlueCross BlueShield,71.82,0.0,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50719,ENC-2026-00769,2026-11-13,Self-Pay,31.24,0.0,31.24,5.51,CO-45 (Contractual Obligation),Posted
+REM-50720,ENC-2026-00770,2026-09-09,BlueCross BlueShield,576.72,64.08,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50721,ENC-2026-00771,2026-09-29,Medicare Part B,113.6,0.0,113.6,84.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50722,ENC-2026-00772,2026-12-06,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50723,ENC-2026-00773,2026-08-29,BlueCross BlueShield,88.86,0.0,88.86,48.51,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50724,ENC-2026-00774,2026-10-26,Medicare Part B,120.12,30.03,150.15,80.85,CO-45 (Contractual Obligation),Posted
+REM-50725,ENC-2026-00775,2026-08-25,Medicare Part B,1917.34,213.04,2130.38,1147.12,CO-45 (Contractual Obligation),Posted
+REM-50726,ENC-2026-00777,2026-09-25,Medicare Part B,19.11,4.78,23.89,12.86,CO-45 (Contractual Obligation),Posted
+REM-50727,ENC-2026-00779,2026-10-26,Aetna,78.54,0.0,78.54,36.96,CO-45 (Contractual Obligation),Posted
+REM-50728,ENC-2026-00780,2026-08-10,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-50729,ENC-2026-00781,2026-10-13,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50730,ENC-2026-00782,2026-10-19,Aetna,2228.7,0.0,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-50731,ENC-2026-00783,2026-11-14,UnitedHealthcare,66.5,0.0,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50732,ENC-2026-00784,2026-11-01,Self-Pay,31.24,0.0,31.24,5.51,CO-45 (Contractual Obligation),Posted
+REM-50734,ENC-2026-00785,2026-09-06,Self-Pay,163.2,40.8,204.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50735,ENC-2026-00786,2026-11-13,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50736,ENC-2026-00787,2026-08-28,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-50737, ENC-2026-00788 ,2026-08-03,Medicaid,124.8,0.0,124.8,115.2,CO-45 (Contractual Obligation),Posted
+REM-50738,ENC-2026-00789,2026-09-24,Medicare Part B,20.47,2.28,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50739,ENC-2026-00790,2026-11-15,Aetna,22.49,2.5,24.99,11.76,CO-45 (Contractual Obligation),Posted
+REM-50740,ENC-2026-00791,2026-10-20,BlueCross BlueShield,241.2,0.0,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50741,ENC-2026-00792,2026-08-27,Medicare Part B,43.87,4.88,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50742,ENC-2026-00793,2026-11-23,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50743,ENC-2026-00794,2026-12-01,Medicaid,86.94,21.74,108.68,100.32,CO-45 (Contractual Obligation),Posted
+REM-50744,ENC-2026-00795,2026-09-29,BlueCross BlueShield,124.82,0.0,124.82,63.84,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50745,ENC-2026-00796,2026-11-27,BlueCross BlueShield,83.52,20.88,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50746,ENC-2026-00797,2026-08-25,Aetna,508.37,127.09,635.46,299.04,CO-45 (Contractual Obligation),Posted
+REM-50747,ENC-2026-00799,2026-12-11,UnitedHealthcare,39.83,0.0,39.83,22.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50748,ENC-2026-00800,2026-10-28,Aetna,1838.34,0.0,1838.34,1104.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50749,ENC-2026-00801,2026-12-03,BlueCross BlueShield,112.32,28.08,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50750,ENC-2026-00803,2026-10-28,Aetna,1876.8,469.2,2346.0,1104.0,CO-45 (Contractual Obligation),Posted
+REM-50751,ENC-2026-00804,2026-10-21,Aetna,106.08,26.52,132.6,62.4,CO-45 (Contractual Obligation),Posted
+REM-50752,ENC-2026-00805,2026-09-09,Medicare Part B,1794.0,448.5,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50753,ENC-2026-00806,2026-08-15,Self-Pay,262.44,0.0,262.44,46.31,CO-45 (Contractual Obligation),Posted
+REM-50754,ENC-2026-00807,2026-11-12,UnitedHealthcare,123.2,30.8,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50755,ENC-2026-00809,2026-11-11,BlueCross BlueShield,21.17,5.29,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50756,ENC-2026-00810,2026-07-31,Medicaid,36.85,4.1,40.95,37.8,CO-45 (Contractual Obligation),Posted
+REM-50757,ENC-2026-00811,2026-11-18,BlueCross BlueShield,1198.8,133.2,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50758,ENC-2026-00812,2026-09-07,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50759,ENC-2026-00813,2026-10-22,BlueCross BlueShield,51.3,0.0,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50760,ENC-2026-00814,2026-10-05,UnitedHealthcare,429.27,0.0,429.27,267.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50761,ENC-2026-00815,2026-11-11,UnitedHealthcare,100.8,25.2,126.0,54.0,CO-45 (Contractual Obligation),Posted
+REM-50762,ENC-2026-00816,2026-10-21,UnitedHealthcare,114.66,28.66,143.32,61.43,CO-45 (Contractual Obligation),Posted
+REM-50763,ENC-2026-00817,2026-09-11,Medicare Part B,150.15,0.0,150.15,80.85,CO-45 (Contractual Obligation),Posted
+REM-50764,ENC-2026-00819,2026-10-29,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50765,ENC-2026-00821,2026-10-19,Aetna,205.02,22.78,227.8,107.2,CO-45 (Contractual Obligation),Posted
+REM-50766,ENC-2026-00822,2026-10-10,Medicare Part B,57.2,14.3,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50767,ENC-2026-00823,2026-08-28,BlueCross BlueShield,2010.05,0.0,2010.05,966.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50768,ENC-2026-00824,2026-08-09,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50770,ENC-2026-00825,2026-09-20,Medicaid,77.3,0.0,77.3,88.92,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50771,ENC-2026-00826,2026-08-07,BlueCross BlueShield,877.33,0.0,877.33,518.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50772,ENC-2026-00827,2026-08-01,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50773,ENC-2026-00828,2026-11-07,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50774,ENC-2026-00829,2026-09-28,UnitedHealthcare,62.84,6.98,69.82,29.93,CO-45 (Contractual Obligation),Posted
+REM-50775,ENC-2026-00830,2026-09-07,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50776,ENC-2026-00831,2026-09-27,UnitedHealthcare,47.25,5.25,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50777,ENC-2026-00832,2026-10-08,UnitedHealthcare,109.72,0.0,109.72,47.03,CO-45 (Contractual Obligation),Posted
+REM-50778,ENC-2026-00833,2026-07-24,BlueCross BlueShield,253.26,0.0,253.26,98.49,CO-45 (Contractual Obligation),Posted
+REM-50779,ENC-2026-00835,2026-10-18,Self-Pay,66.94,0.0,66.94,11.81,CO-45 (Contractual Obligation),Posted
+REM-50780,ENC-2026-00836,2026-12-06,Medicaid,146.33,36.58,182.91,168.84,CO-45 (Contractual Obligation),Posted
+REM-50781,ENC-2026-00839,2026-07-29,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50782,ENC-2026-00840,2026-09-25,UnitedHealthcare,92.4,23.1,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50783,ENC-2026-00842,2026-12-08,Medicare Part B,1917.34,213.04,2130.38,1147.12,CO-45 (Contractual Obligation),Posted
+REM-50784,ENC-2026-00843,2026-11-20,Aetna,94.25,23.56,117.81,55.44,CO-45 (Contractual Obligation),Posted
+REM-50785,ENC-2026-00844,2026-12-08,Medicare Part B,163.8,0.0,163.8,88.2,CO-45 (Contractual Obligation),Posted
+REM-50786,ENC-2026-00845,2026-08-04,Medicaid,16.38,1.82,18.2,16.8,CO-45 (Contractual Obligation),Posted
+REM-50787,ENC-2026-00846,2026-11-15,BlueCross BlueShield,2359.8,0.0,2359.8,917.7,CO-45 (Contractual Obligation),Posted
+REM-50788,ENC-2026-00847,2026-07-31,BlueCross BlueShield,101.12,0.0,101.12,51.87,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50789,ENC-2026-00848,2026-07-27,Medicare Part B,148.2,0.0,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-50790,ENC-2026-00849,2026-08-13,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50791,ENC-2026-00850,2026-11-15,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50792,ENC-2026-00851,2026-10-20,BlueCross BlueShield,21.17,5.29,26.46,10.29,CO-45 (Contractual Obligation),Posted
+REM-50793,ENC-2026-00852,2026-08-09,Medicare Part B,101.4,25.35,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-50794,ENC-2026-00853,2026-10-14,BlueCross BlueShield,66.53,16.63,83.16,32.34,CO-45 (Contractual Obligation),Posted
+REM-50795,ENC-2026-00854,2026-10-05,Aetna,74.8,0.0,74.8,35.2,CO-45 (Contractual Obligation),Posted
+REM-50796,ENC-2026-00855,2026-11-15,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50797,ENC-2026-00857,2026-09-05,UnitedHealthcare,141.12,35.28,176.4,75.6,CO-45 (Contractual Obligation),Posted
+REM-50798,ENC-2026-00858,2026-10-30,UnitedHealthcare,42.0,10.5,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50799,ENC-2026-00859,2026-10-25,BlueCross BlueShield,130.13,0.0,130.13,61.6,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50800,ENC-2026-00860,2026-09-10,UnitedHealthcare,126.0,0.0,126.0,54.0,CO-45 (Contractual Obligation),Posted
+REM-50801,ENC-2026-00861,2026-08-15,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50802,ENC-2026-00862,2026-08-08,BlueCross BlueShield,200.07,22.23,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-50803,ENC-2026-00863,2026-09-11,Medicare Part B,133.09,0.0,133.09,71.66,CO-45 (Contractual Obligation),Posted
+REM-50804,ENC-2026-00864,2026-08-17,BlueCross BlueShield,20.16,5.04,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50805,ENC-2026-00865,2026-08-14,UnitedHealthcare,1295.0,0.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50806,ENC-2026-00867,2026-10-19,Medicaid,48.56,0.0,48.56,52.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50807,ENC-2026-00868,2026-09-20,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50808,ENC-2026-00869,2026-10-23,Medicare Part B,205.78,22.86,228.64,123.11,CO-45 (Contractual Obligation),Posted
+REM-50809,ENC-2026-00870,2026-11-17,Medicare Part B,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50810,ENC-2026-00871,2026-08-11,UnitedHealthcare,246.22,0.0,246.22,105.53,CO-45 (Contractual Obligation),Posted
+REM-50811,ENC-2026-00872,2026-08-25,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50812,ENC-2026-00873,2026-07-17,UnitedHealthcare,2535.75,0.0,2535.75,1086.75,CO-45 (Contractual Obligation),Posted
+REM-50813,ENC-2026-00874,2026-10-25,Self-Pay,84.15,9.35,93.5,16.5,CO-45 (Contractual Obligation),Posted
+REM-50814,ENC-2026-00875,2026-10-07,Self-Pay,60.56,0.0,60.56,10.69,CO-45 (Contractual Obligation),Posted
+REM-50816,ENC-2026-00876,2026-11-01,UnitedHealthcare,560.7,62.3,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-50817,ENC-2026-00877,2026-08-18,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50818,ENC-2026-00878,2026-10-21,BlueCross BlueShield,34.9,0.0,34.9,19.95,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50819,ENC-2026-00879,2026-11-26,Aetna,167.83,0.0,167.83,107.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50820,ENC-2026-00880,2026-08-30,UnitedHealthcare,114.66,28.66,143.32,61.43,CO-45 (Contractual Obligation),Posted
+REM-50821,ENC-2026-00881,2026-09-09,Medicare Part B,64.35,7.15,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50822,ENC-2026-00882,2026-10-21,UnitedHealthcare,154.0,0.0,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50823,ENC-2026-00883,2026-10-14,Medicaid,462.8,0.0,462.8,427.2,CO-45 (Contractual Obligation),Posted
+REM-50824,ENC-2026-00884,2026-10-23,Self-Pay,183.6,20.4,204.0,36.0,CO-45 (Contractual Obligation),Posted
+REM-50825,ENC-2026-00885,2026-09-23,Medicaid,88.92,0.0,88.92,82.08,CO-45 (Contractual Obligation),Posted
+REM-50827,ENC-2026-00886,2026-10-19,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-50829,ENC-2026-00887,2026-09-27,Aetna,484.16,121.04,605.2,284.8,CO-45 (Contractual Obligation),Posted
+REM-50830,ENC-2026-00888,2026-10-09,BlueCross BlueShield,64.64,7.18,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50831,ENC-2026-00889,2026-08-19,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50832,ENC-2026-00890,2026-09-27,Medicare Part B,135.85,0.0,135.85,73.15,CO-45 (Contractual Obligation),Posted
+REM-50833,ENC-2026-00891,2026-08-22,Medicare Part B,0.0,0.0,0.0,0.0,CO-197 (Precertification/Authorization Absent),Denied - Action Required
+REM-50834,ENC-2026-00892,2026-11-17,Aetna,64.6,0.0,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-50835,ENC-2026-00893,2026-08-05,BlueCross BlueShield,133.06,33.26,166.32,64.68,CO-45 (Contractual Obligation),Posted
+REM-50836,ENC-2026-00894,2026-08-24,BlueCross BlueShield,241.2,0.0,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50837,ENC-2026-00895,2026-08-24,Medicaid,68.64,17.16,85.8,79.2,CO-45 (Contractual Obligation),Posted
+REM-50838,ENC-2026-00897,2026-08-18,Self-Pay,187.0,0.0,187.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50839,ENC-2026-00898,2026-08-29,UnitedHealthcare,154.0,0.0,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50840,ENC-2026-00899,2026-09-05,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50841,ENC-2026-00900,2026-10-26,Aetna,1006.4,251.6,1258.0,592.0,CO-45 (Contractual Obligation),Posted
+REM-50842,ENC-2026-00901,2026-09-12,Medicare Part B,549.58,0.0,549.58,295.92,CO-45 (Contractual Obligation),Posted
+REM-50843,ENC-2026-00902,2026-09-15,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50844,ENC-2026-00903,2026-08-25,BlueCross BlueShield,213.29,0.0,213.29,98.49,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50845,ENC-2026-00904,2026-12-03,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50846,ENC-2026-00905,2026-07-26,UnitedHealthcare,1036.0,259.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50847,ENC-2026-00906,2026-11-13,UnitedHealthcare,96.42,0.0,96.42,41.33,CO-45 (Contractual Obligation),Posted
+REM-50848,ENC-2026-00907,2026-09-21,Medicare Part B,55.76,0.0,55.76,38.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50849,ENC-2026-00908,2026-08-22,Medicare Part B,382.96,0.0,382.96,295.92,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50850,ENC-2026-00909,2026-10-01,Medicaid,74.88,18.72,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-50851,ENC-2026-00910,2026-08-01,Medicaid,101.4,0.0,101.4,93.6,CO-45 (Contractual Obligation),Posted
+REM-50852,ENC-2026-00911,2026-09-01,BlueCross BlueShield,41.04,10.26,51.3,19.95,CO-45 (Contractual Obligation),Posted
+REM-50853,ENC-2026-00912,2026-10-05,UnitedHealthcare,654.15,0.0,654.15,280.35,CO-45 (Contractual Obligation),Posted
+REM-50854,ENC-2026-00913,2026-10-03,Medicare Part B,169.0,42.25,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-50855,ENC-2026-00914,2026-09-27,Aetna,23.8,0.0,23.8,11.2,CO-45 (Contractual Obligation),Posted
+REM-50856,ENC-2026-00915,2026-11-30,Aetna,194.77,21.64,216.41,101.84,CO-45 (Contractual Obligation),Posted
+REM-50857,ENC-2026-00916,2026-10-07,Medicaid,135.2,33.8,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50858,ENC-2026-00917,2026-09-09,Medicare Part B,2354.62,0.0,2354.62,1267.88,CO-45 (Contractual Obligation),Posted
+REM-50859,ENC-2026-00918,2026-11-07,Aetna,71.06,0.0,71.06,33.44,CO-45 (Contractual Obligation),Posted
+REM-50860,ENC-2026-00919,2026-12-09,UnitedHealthcare,654.15,0.0,654.15,280.35,CO-45 (Contractual Obligation),Posted
+REM-50861,ENC-2026-00920,2026-08-25,Medicare Part B,494.62,54.96,549.58,295.92,CO-45 (Contractual Obligation),Posted
+REM-50862,ENC-2026-00921,2026-11-12,Self-Pay,1486.01,165.11,1651.12,291.38,CO-45 (Contractual Obligation),Posted
+REM-50863,ENC-2026-00922,2026-10-07,Aetna,132.33,0.0,132.33,73.92,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50864,ENC-2026-00923,2026-11-01,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50865,ENC-2026-00924,2026-08-11,BlueCross BlueShield,63.36,15.84,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50866,ENC-2026-00925,2026-07-24,Self-Pay,149.6,37.4,187.0,33.0,CO-45 (Contractual Obligation),Posted
+REM-50867,ENC-2026-00926,2026-08-06,UnitedHealthcare,58.52,14.63,73.15,31.35,CO-45 (Contractual Obligation),Posted
+REM-50868,ENC-2026-00928,2026-09-03,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-50869,ENC-2026-00929,2026-11-07,UnitedHealthcare,623.0,0.0,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-50870,ENC-2026-00930,2026-08-08,Self-Pay,1486.01,165.11,1651.12,291.38,CO-45 (Contractual Obligation),Posted
+REM-50871,ENC-2026-00932,2026-10-10,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50872,ENC-2026-00933,2026-08-18,UnitedHealthcare,47.25,5.25,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50873,ENC-2026-00934,2026-08-28,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50874,ENC-2026-00936,2026-10-21,BlueCross BlueShield,60.19,15.05,75.24,29.26,CO-45 (Contractual Obligation),Posted
+REM-50875,ENC-2026-00937,2026-07-22,BlueCross BlueShield,71.82,0.0,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-50876,ENC-2026-00938,2026-09-17,UnitedHealthcare,20.58,5.14,25.72,11.03,CO-45 (Contractual Obligation),Posted
+REM-50877,ENC-2026-00939,2026-11-02,Medicare Part B,39.0,9.75,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-50878,ENC-2026-00940,2026-10-05,Medicare Part B,177.45,44.36,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-50879,ENC-2026-00941,2026-08-11,BlueCross BlueShield,54.0,0.0,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50880,ENC-2026-00942,2026-09-11,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-50881,ENC-2026-00943,2026-12-10,Aetna,125.97,0.0,125.97,59.28,CO-45 (Contractual Obligation),Posted
+REM-50882,ENC-2026-00944,2026-09-25,Medicare Part B,114.4,28.6,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50883,ENC-2026-00945,2026-08-23,Self-Pay,79.94,8.88,88.82,15.68,CO-45 (Contractual Obligation),Posted
+REM-50884,ENC-2026-00946,2026-07-29,BlueCross BlueShield,64.51,0.0,64.51,32.34,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50885,ENC-2026-00947,2026-12-01,BlueCross BlueShield,1198.8,133.2,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50886,ENC-2026-00948,2026-12-08,Medicaid,169.0,0.0,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50887, ENC-2026-00949 ,2026-08-12,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50888,ENC-2026-00950,2026-10-14,BlueCross BlueShield,512.64,128.16,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-50889,ENC-2026-00951,2026-08-22,UnitedHealthcare,122.85,13.65,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50890,ENC-2026-00952,2026-08-03,Medicare Part B,21.61,0.0,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50891,ENC-2026-00953,2026-10-09,Aetna,93.67,0.0,93.67,44.08,CO-45 (Contractual Obligation),Posted
+REM-50892,ENC-2026-00954,2026-10-07,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50893,ENC-2026-00955,2026-10-20,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50894,ENC-2026-00957,2026-08-18,Aetna,97.92,24.48,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-50895,ENC-2026-00958,2026-09-17,Medicare Part B,46.31,0.0,46.31,24.94,CO-45 (Contractual Obligation),Posted
+REM-50897,ENC-2026-00959,2026-09-02,Self-Pay,80.75,0.0,80.75,14.25,CO-45 (Contractual Obligation),Posted
+REM-50898,ENC-2026-00960,2026-08-02,BlueCross BlueShield,1332.0,0.0,1332.0,518.0,CO-45 (Contractual Obligation),Posted
+REM-50899,ENC-2026-00961,2026-09-28,Self-Pay,262.44,0.0,262.44,46.31,CO-45 (Contractual Obligation),Posted
+REM-50900,ENC-2026-00962,2026-08-13,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50901,ENC-2026-00963,2026-11-25,BlueCross BlueShield,2608.2,0.0,2608.2,1014.3,CO-45 (Contractual Obligation),Posted
+REM-50902,ENC-2026-00964,2026-10-04,Aetna,78.88,19.72,98.6,46.4,CO-45 (Contractual Obligation),Posted
+REM-50903,ENC-2026-00965,2026-10-20,UnitedHealthcare,103.95,11.55,115.5,49.5,CO-45 (Contractual Obligation),Posted
+REM-50904,ENC-2026-00966,2026-09-21,BlueCross BlueShield,129.6,0.0,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-50906,ENC-2026-00967,2026-09-05,Medicare Part B,64.35,7.15,71.5,38.5,CO-45 (Contractual Obligation),Posted
+REM-50907,ENC-2026-00968,2026-11-16,BlueCross BlueShield,83.16,0.0,83.16,32.34,CO-45 (Contractual Obligation),Posted
+REM-50908,ENC-2026-00969,2026-09-29,UnitedHealthcare,59.85,6.65,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50909,ENC-2026-00970,2026-11-09,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50910,ENC-2026-00971,2026-08-12,UnitedHealthcare,234.5,0.0,234.5,100.5,CO-45 (Contractual Obligation),Posted
+REM-50911,ENC-2026-00972,2026-10-15,BlueCross BlueShield,133.38,0.0,133.38,51.87,CO-45 (Contractual Obligation),Posted
+REM-50912,ENC-2026-00973,2026-10-01,UnitedHealthcare,1165.5,129.5,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50913,ENC-2026-00974,2026-11-28,BlueCross BlueShield,64.98,0.0,64.98,25.27,CO-45 (Contractual Obligation),Posted
+REM-50914,ENC-2026-00975,2026-08-22,BlueCross BlueShield,140.4,0.0,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50915,ENC-2026-00976,2026-09-07,Medicaid,164.62,18.29,182.91,168.84,CO-45 (Contractual Obligation),Posted
+REM-50916,ENC-2026-00978,2026-08-07,Aetna,163.2,0.0,163.2,76.8,CO-45 (Contractual Obligation),Posted
+REM-50917,ENC-2026-00981,2026-10-26,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-50918,ENC-2026-00982,2026-10-12,Aetna,40.8,10.2,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-50919,ENC-2026-00983,2026-09-16,UnitedHealthcare,132.3,0.0,132.3,56.7,CO-45 (Contractual Obligation),Posted
+REM-50920,ENC-2026-00984,2026-11-18,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50921,ENC-2026-00986,2026-10-03,BlueCross BlueShield,83.52,20.88,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50922,ENC-2026-00987,2026-07-19,BlueCross BlueShield,106.92,11.88,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50923,ENC-2026-00988,2026-10-16,UnitedHealthcare,66.5,0.0,66.5,28.5,CO-45 (Contractual Obligation),Posted
+REM-50924,ENC-2026-00989,2026-11-25,Medicaid,135.2,33.8,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50925,ENC-2026-00992,2026-09-04,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50926,ENC-2026-00993,2026-09-27,Medicaid,169.0,0.0,169.0,156.0,CO-45 (Contractual Obligation),Posted
+REM-50927,ENC-2026-00994,2026-12-13,Medicaid,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-50928,ENC-2026-00996,2026-09-17,Medicare Part B,156.99,0.0,156.99,111.39,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50929,ENC-2026-00997,2026-09-26,UnitedHealthcare,109.2,27.3,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50930,ENC-2026-00998,2026-07-17,UnitedHealthcare,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-50931,ENC-2026-00999,2026-10-07,Medicare Part B,177.45,44.36,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-50932,ENC-2026-01000,2026-09-25,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50933,ENC-2026-01001,2026-10-19,Medicare Part B,439.66,109.92,549.58,295.92,CO-45 (Contractual Obligation),Posted
+REM-50934,ENC-2026-01002,2026-07-25,Aetna,98.6,0.0,98.6,46.4,CO-45 (Contractual Obligation),Posted
+REM-50935,ENC-2026-01003,2026-10-06,BlueCross BlueShield,63.36,15.84,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50936,ENC-2026-01004,2026-08-28,BlueCross BlueShield,150.48,0.0,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50937,ENC-2026-01007,2026-10-25,Medicare Part B,18.2,4.55,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50938,ENC-2026-01008,2026-12-13,UnitedHealthcare,151.2,16.8,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50939,ENC-2026-01010,2026-09-11,Medicare Part B,21.61,0.0,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50940,ENC-2026-01011,2026-09-28,Self-Pay,129.78,0.0,129.78,27.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50941,ENC-2026-01012,2026-11-22,Medicaid,96.33,0.0,96.33,88.92,CO-45 (Contractual Obligation),Posted
+REM-50942,ENC-2026-01013,2026-10-05,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50943,ENC-2026-01014,2026-08-01,Medicaid,68.64,17.16,85.8,79.2,CO-45 (Contractual Obligation),Posted
+REM-50944,ENC-2026-01015,2026-08-19,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-50945,ENC-2026-01016,2026-10-15,Medicare Part B,54.34,13.58,67.92,36.58,CO-45 (Contractual Obligation),Posted
+REM-50946,ENC-2026-01017,2026-10-25,BlueCross BlueShield,109.62,0.0,109.62,42.63,CO-45 (Contractual Obligation),Posted
+REM-50947,ENC-2026-01019,2026-12-02,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-50948,ENC-2026-01021,2026-12-03,BlueCross BlueShield,192.96,48.24,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-50949,ENC-2026-01022,2026-11-03,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50950,ENC-2026-01023,2026-11-06,BlueCross BlueShield,140.4,0.0,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-50951,ENC-2026-01025,2026-12-11,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-50952,ENC-2026-01026,2026-10-03,UnitedHealthcare,91.35,10.15,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-50953,ENC-2026-01027,2026-08-07,BlueCross BlueShield,48.6,5.4,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-50954,ENC-2026-01028,2026-08-30,Medicaid,1363.44,340.86,1704.3,1573.2,CO-45 (Contractual Obligation),Posted
+REM-50955,ENC-2026-01029,2026-09-20,UnitedHealthcare,159.6,0.0,159.6,68.4,CO-45 (Contractual Obligation),Posted
+REM-50956,ENC-2026-01030,2026-11-01,Medicare Part B,46.31,0.0,46.31,24.94,CO-45 (Contractual Obligation),Posted
+REM-50957,ENC-2026-01031,2026-10-16,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-50958,ENC-2026-01032,2026-09-18,BlueCross BlueShield,25.2,0.0,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-50959,ENC-2026-01034,2026-09-21,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-50960,ENC-2026-01035,2026-08-04,BlueCross BlueShield,120.38,30.1,150.48,58.52,CO-45 (Contractual Obligation),Posted
+REM-50961,ENC-2026-01036,2026-12-12,Aetna,484.16,121.04,605.2,284.8,CO-45 (Contractual Obligation),Posted
+REM-50962,ENC-2026-01037,2026-09-09,Medicare Part B,34.16,0.0,34.16,26.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50963,ENC-2026-01038,2026-11-02,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50964,ENC-2026-01039,2026-08-20,BlueCross BlueShield,171.64,0.0,171.64,89.11,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50965,ENC-2026-01040,2026-12-06,Medicare Part B,111.15,0.0,111.15,59.85,CO-45 (Contractual Obligation),Posted
+REM-50966,ENC-2026-01041,2026-10-24,Aetna,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-50967,ENC-2026-01042,2026-09-24,BlueCross BlueShield,90.31,0.0,90.31,50.4,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50968,ENC-2026-01044,2026-09-09,UnitedHealthcare,132.3,0.0,132.3,56.7,CO-45 (Contractual Obligation),Posted
+REM-50969,ENC-2026-01046,2026-11-24,Self-Pay,66.94,0.0,66.94,11.81,CO-45 (Contractual Obligation),Posted
+REM-50970,ENC-2026-01047,2026-07-26,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-50971,ENC-2026-01048,2026-10-21,UnitedHealthcare,1036.0,259.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-50972,ENC-2026-01049,2026-10-15,BlueCross BlueShield,145.15,36.29,181.44,70.56,CO-45 (Contractual Obligation),Posted
+REM-50973,ENC-2026-01050,2026-08-06,Medicare Part B,95.36,0.0,95.36,68.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50974,ENC-2026-01051,2026-08-07,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50975,ENC-2026-01052,2026-10-28,BlueCross BlueShield,131.33,32.83,164.16,63.84,CO-45 (Contractual Obligation),Posted
+REM-50976,ENC-2026-01054,2026-07-16,Medicare Part B,17.29,4.32,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-50977,ENC-2026-01055,2026-12-12,BlueCross BlueShield,95.04,23.76,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-50978,ENC-2026-01056,2026-10-08,Medicare Part B,41.68,4.63,46.31,24.94,CO-45 (Contractual Obligation),Posted
+REM-50979,ENC-2026-01057,2026-11-06,Medicare Part B,51.87,12.97,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50980,ENC-2026-01059,2026-10-30,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-50981,ENC-2026-01060,2026-11-08,Medicare Part B,221.81,0.0,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-50982,ENC-2026-01061,2026-09-01,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-50983,ENC-2026-01063,2026-12-02,UnitedHealthcare,138.6,15.4,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-50984,ENC-2026-01064,2026-10-06,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-50986,ENC-2026-01065,2026-11-08,BlueCross BlueShield,93.96,10.44,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-50987,ENC-2026-01066,2026-07-30,Medicaid,57.2,0.0,57.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-50988,ENC-2026-01067,2026-08-25,Aetna,61.37,0.0,61.37,28.88,CO-45 (Contractual Obligation),Posted
+REM-50989,ENC-2026-01068,2026-08-24,UnitedHealthcare,51.36,0.0,51.36,31.35,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50990, ENC-2026-01070 ,2026-10-09,Medicare Part B,64.84,0.0,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-50991,ENC-2026-01072,2026-12-05,Medicare Part B,105.3,11.7,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-50992,ENC-2026-01073,2026-10-18,Medicaid,88.92,0.0,88.92,82.08,CO-45 (Contractual Obligation),Posted
+REM-50993,ENC-2026-01074,2026-09-16,BlueCross BlueShield,124.74,0.0,124.74,48.51,CO-45 (Contractual Obligation),Posted
+REM-50994,ENC-2026-01075,2026-07-28,Medicaid,38.15,0.0,38.15,45.6,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50995,ENC-2026-01076,2026-10-22,Medicare Part B,2130.38,0.0,2130.38,1147.12,CO-45 (Contractual Obligation),Posted
+REM-50996,ENC-2026-01078,2026-11-16,BlueCross BlueShield,1887.84,471.96,2359.8,917.7,CO-45 (Contractual Obligation),Posted
+REM-50997,ENC-2026-01081,2026-11-01,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-50998,ENC-2026-01082,2026-10-27,Self-Pay,23.65,0.0,23.65,5.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-50999,ENC-2026-01083,2026-10-03,Aetna,1075.59,119.51,1195.1,562.4,CO-45 (Contractual Obligation),Posted
+REM-51000,ENC-2026-01084,2026-09-29,UnitedHealthcare,246.22,0.0,246.22,105.53,CO-45 (Contractual Obligation),Posted
+REM-51001,ENC-2026-01085,2026-08-25,UnitedHealthcare,122.85,13.65,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-51002,ENC-2026-01086,2026-11-09,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-51003,ENC-2026-01087,2026-10-11,Medicaid,46.93,0.0,46.93,43.32,CO-45 (Contractual Obligation),Posted
+REM-51004,ENC-2026-01089,2026-08-29,UnitedHealthcare,24.5,0.0,24.5,10.5,CO-45 (Contractual Obligation),Posted
+REM-51005,ENC-2026-01090,2026-12-06,UnitedHealthcare,97.76,0.0,97.76,61.43,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51006,ENC-2026-01091,2026-08-02,Medicaid,57.2,0.0,57.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-51007,ENC-2026-01092,2026-11-11,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-51008,ENC-2026-01093,2026-08-30,Medicaid,131.04,0.0,131.04,120.96,CO-45 (Contractual Obligation),Posted
+REM-51009,ENC-2026-01094,2026-10-01,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-51011,ENC-2026-01095,2026-10-27,UnitedHealthcare,159.6,0.0,159.6,68.4,CO-45 (Contractual Obligation),Posted
+REM-51012,ENC-2026-01096,2026-12-10,BlueCross BlueShield,2484.0,0.0,2484.0,966.0,CO-45 (Contractual Obligation),Posted
+REM-51013,ENC-2026-01097,2026-09-13,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-51014,ENC-2026-01099,2026-10-11,BlueCross BlueShield,640.8,0.0,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-51015,ENC-2026-01100,2026-09-22,UnitedHealthcare,126.34,0.0,126.34,72.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51016,ENC-2026-01102,2026-11-06,UnitedHealthcare,90.39,0.0,90.39,58.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51017,ENC-2026-01103,2026-11-28,Self-Pay,53.55,13.39,66.94,11.81,CO-45 (Contractual Obligation),Posted
+REM-51018,ENC-2026-01104,2026-08-16,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-51019,ENC-2026-01105,2026-12-14,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-4 (Procedure Code Inconsistent with Modifier),Denied - Action Required
+REM-51020,ENC-2026-01106,2026-08-06,Aetna,134.64,14.96,149.6,70.4,CO-45 (Contractual Obligation),Posted
+REM-51021,ENC-2026-01107,2026-10-03,BlueCross BlueShield,71.82,0.0,71.82,27.93,CO-45 (Contractual Obligation),Posted
+REM-51022,ENC-2026-01108,2026-12-12,UnitedHealthcare,983.76,0.0,983.76,555.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51023,ENC-2026-01109,2026-08-27,BlueCross BlueShield,198.49,0.0,198.49,93.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51024,ENC-2026-01110,2026-10-17,Aetna,58.14,6.46,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-51025,ENC-2026-01111,2026-09-10,Self-Pay,1572.5,0.0,1572.5,277.5,CO-45 (Contractual Obligation),Posted
+REM-51026, ENC-2026-01112 ,2026-08-25,UnitedHealthcare,136.5,0.0,136.5,58.5,CO-45 (Contractual Obligation),Posted
+REM-51027,ENC-2026-01113,2026-10-25,BlueCross BlueShield,147.74,16.42,164.16,63.84,CO-45 (Contractual Obligation),Posted
+REM-51028,ENC-2026-01115,2026-10-11,Medicaid,84.24,9.36,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-51029,ENC-2026-01116,2026-09-09,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-51030,ENC-2026-01117,2026-10-20,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-51031,ENC-2026-01118,2026-08-12,Medicare Part B,1262.62,0.0,1262.62,679.88,CO-45 (Contractual Obligation),Posted
+REM-51032,ENC-2026-01119,2026-08-02,Self-Pay,64.6,16.15,80.75,14.25,CO-45 (Contractual Obligation),Posted
+REM-51033,ENC-2026-01120,2026-12-07,Medicare Part B,143.0,0.0,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-51034,ENC-2026-01121,2026-11-25,Aetna,508.37,127.09,635.46,299.04,CO-45 (Contractual Obligation),Posted
+REM-51035, ENC-2026-01122 ,2026-08-02,Medicare Part B,135.85,0.0,135.85,73.15,CO-45 (Contractual Obligation),Posted
+REM-51036,ENC-2026-01123,2026-09-09,Aetna,182.24,45.56,227.8,107.2,CO-45 (Contractual Obligation),Posted
+REM-51037,ENC-2026-01124,2026-09-06,Aetna,2346.0,0.0,2346.0,1104.0,CO-45 (Contractual Obligation),Posted
+REM-51038,ENC-2026-01126,2026-09-15,BlueCross BlueShield,217.08,24.12,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-51039, ENC-2026-01127 ,2026-09-07,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-51040,ENC-2026-01128,2026-09-29,Aetna,78.88,19.72,98.6,46.4,CO-45 (Contractual Obligation),Posted
+REM-51041,ENC-2026-01131,2026-08-16,Medicare Part B,140.4,15.6,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-51042,ENC-2026-01132,2026-08-23,Self-Pay,50.88,0.0,50.88,13.54,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51043,ENC-2026-01133,2026-11-15,BlueCross BlueShield,136.08,0.0,136.08,52.92,CO-45 (Contractual Obligation),Posted
+REM-51044,ENC-2026-01134,2026-10-29,Medicare Part B,1082.25,120.25,1202.5,647.5,CO-45 (Contractual Obligation),Posted
+REM-51045,ENC-2026-01135,2026-12-08,Medicare Part B,91.62,0.0,91.62,71.66,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51046,ENC-2026-01136,2026-09-10,BlueCross BlueShield,126.36,14.04,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-51047,ENC-2026-01137,2026-08-11,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-51048,ENC-2026-01138,2026-11-12,Self-Pay,119.92,13.32,133.24,23.51,CO-45 (Contractual Obligation),Posted
+REM-51049,ENC-2026-01139,2026-07-24,UnitedHealthcare,20.95,2.33,23.28,9.97,CO-45 (Contractual Obligation),Posted
+REM-51050,ENC-2026-01140,2026-08-16,Self-Pay,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-51051,ENC-2026-01141,2026-08-23,UnitedHealthcare,23.28,0.0,23.28,9.97,CO-45 (Contractual Obligation),Posted
+REM-51052,ENC-2026-01142,2026-07-30,BlueCross BlueShield,1782.01,0.0,1782.01,1014.3,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51053,ENC-2026-01143,2026-11-15,BlueCross BlueShield,59.69,0.0,59.69,30.8,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51054,ENC-2026-01144,2026-12-10,UnitedHealthcare,1230.25,0.0,1230.25,527.25,CO-45 (Contractual Obligation),Posted
+REM-51055,ENC-2026-01145,2026-12-14,Aetna,221.0,0.0,221.0,104.0,CO-45 (Contractual Obligation),Posted
+REM-51056,ENC-2026-01146,2026-12-18,Medicaid,77.22,8.58,85.8,79.2,CO-45 (Contractual Obligation),Posted
+REM-51057,ENC-2026-01147,2026-10-11,Aetna,155.04,0.0,155.04,72.96,CO-45 (Contractual Obligation),Posted
+REM-51058,ENC-2026-01148,2026-11-04,BlueCross BlueShield,20.16,5.04,25.2,9.8,CO-45 (Contractual Obligation),Posted
+REM-51059,ENC-2026-01149,2026-10-29,BlueCross BlueShield,179.55,0.0,179.55,98.49,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51060,ENC-2026-01150,2026-08-05,BlueCross BlueShield,234.0,0.0,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-51061,ENC-2026-01151,2026-11-01,Medicare Part B,64.84,0.0,64.84,34.91,CO-45 (Contractual Obligation),Posted
+REM-51062,ENC-2026-01152,2026-09-01,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-51064,ENC-2026-01153,2026-11-19,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-51065,ENC-2026-01155,2026-09-08,Aetna,74.8,0.0,74.8,35.2,CO-45 (Contractual Obligation),Posted
+REM-51066,ENC-2026-01156,2026-09-15,Aetna,125.97,0.0,125.97,59.28,CO-45 (Contractual Obligation),Posted
+REM-51067,ENC-2026-01157,2026-09-01,BlueCross BlueShield,118.8,0.0,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-51068,ENC-2026-01158,2026-08-07,Medicare Part B,94.25,0.0,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-51069,ENC-2026-01159,2026-10-09,Medicare Part B,101.35,11.26,112.61,60.64,CO-45 (Contractual Obligation),Posted
+REM-51070,ENC-2026-01160,2026-10-11,BlueCross BlueShield,123.67,0.0,123.67,64.68,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51071,ENC-2026-01161,2026-08-20,Aetna,198.9,22.1,221.0,104.0,CO-45 (Contractual Obligation),Posted
+REM-51072,ENC-2026-01162,2026-07-19,Medicare Part B,105.3,11.7,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-51073,ENC-2026-01163,2026-10-14,Aetna,53.55,0.0,53.55,25.2,CO-45 (Contractual Obligation),Posted
+REM-51074,ENC-2026-01164,2026-10-02,BlueCross BlueShield,192.96,48.24,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-51075,ENC-2026-01166,2026-08-22,UnitedHealthcare,623.0,0.0,623.0,267.0,CO-45 (Contractual Obligation),Posted
+REM-51076,ENC-2026-01167,2026-09-16,Aetna,86.01,0.0,86.01,59.28,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51077,ENC-2026-01170,2026-10-14,Medicare Part B,22.75,0.0,22.75,12.25,CO-45 (Contractual Obligation),Posted
+REM-51078,ENC-2026-01171,2026-09-18,Medicare Part B,128.7,14.3,143.0,77.0,CO-45 (Contractual Obligation),Posted
+REM-51079,ENC-2026-01172,2026-10-31,UnitedHealthcare,196.98,49.24,246.22,105.53,CO-45 (Contractual Obligation),Posted
+REM-51080,ENC-2026-01173,2026-11-21,Aetna,67.83,0.0,67.83,31.92,CO-45 (Contractual Obligation),Posted
+REM-51082,ENC-2026-01174,2026-10-19,Medicare Part B,61.75,0.0,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-51083,ENC-2026-01175,2026-09-05,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-51084,ENC-2026-01176,2026-10-13,UnitedHealthcare,52.5,0.0,52.5,22.5,CO-45 (Contractual Obligation),Posted
+REM-51085,ENC-2026-01177,2026-11-15,Medicare Part B,462.8,115.7,578.5,311.5,CO-45 (Contractual Obligation),Posted
+REM-51086,ENC-2026-01178,2026-09-01,Aetna,51.68,12.92,64.6,30.4,CO-45 (Contractual Obligation),Posted
+REM-51087,ENC-2026-01179,2026-11-10,Medicaid,45.76,11.44,57.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-51088,ENC-2026-01180,2026-09-13,Medicaid,174.2,0.0,174.2,160.8,CO-45 (Contractual Obligation),Posted
+REM-51089,ENC-2026-01181,2026-11-28,BlueCross BlueShield,181.44,0.0,181.44,70.56,CO-45 (Contractual Obligation),Posted
+REM-51090,ENC-2026-01182,2026-08-15,Medicaid,1435.2,358.8,1794.0,1656.0,CO-45 (Contractual Obligation),Posted
+REM-51091,ENC-2026-01183,2026-08-18,Medicaid,74.88,18.72,93.6,86.4,CO-45 (Contractual Obligation),Posted
+REM-51092,ENC-2026-01184,2026-10-05,BlueCross BlueShield,61.56,6.84,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-51093,ENC-2026-01186,2026-09-01,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-51094,ENC-2026-01187,2026-11-14,Aetna,119.68,29.92,149.6,70.4,CO-45 (Contractual Obligation),Posted
+REM-51095,ENC-2026-01188,2026-10-09,Medicare Part B,1262.62,0.0,1262.62,679.88,CO-45 (Contractual Obligation),Posted
+REM-51096,ENC-2026-01189,2026-07-19,Aetna,122.4,0.0,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-51098,ENC-2026-01190,2026-07-28,Medicare Part B,63.51,0.0,63.51,48.21,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-51099,ENC-2026-01191,2026-08-17,Aetna,2228.7,0.0,2228.7,1048.8,CO-45 (Contractual Obligation),Posted
+REM-51100,ENC-2026-01192,2026-11-02,Medicare Part B,17.29,4.32,21.61,11.64,CO-45 (Contractual Obligation),Posted
+REM-51101,ENC-2026-01193,2026-11-08,BlueCross BlueShield,640.8,0.0,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-51102,ENC-2026-01194,2026-11-23,BlueCross BlueShield,217.08,24.12,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-51103,ENC-2026-01195,2026-10-31,UnitedHealthcare,221.6,24.62,246.22,105.53,CO-45 (Contractual Obligation),Posted
+REM-51104,ENC-2026-01196,2026-07-19,Medicare Part B,124.8,31.2,156.0,84.0,CO-45 (Contractual Obligation),Posted
+REM-51105,ENC-2026-01197,2026-11-21,BlueCross BlueShield,192.96,48.24,241.2,93.8,CO-45 (Contractual Obligation),Posted
+REM-51106,ENC-2026-01198,2026-11-19,BlueCross BlueShield,1265.4,0.0,1265.4,492.1,CO-45 (Contractual Obligation),Posted
+REM-51107,ENC-2026-01199,2026-11-20,Self-Pay,63.75,0.0,63.75,11.25,CO-45 (Contractual Obligation),Posted
+REM-51108,ENC-2026-99001,2026-11-25,BlueCross BlueShield,568.81,0.0,568.81,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51109,ENC-2026-99002,2026-11-26,Aetna,262.7,0.0,262.7,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51110,ENC-2026-99003,2026-10-22,BlueCross BlueShield,137.73,0.0,137.73,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51111,ENC-2026-99004,2026-11-21,BlueCross BlueShield,493.59,0.0,493.59,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51112,ENC-2026-99005,2026-11-21,BlueCross BlueShield,629.72,0.0,629.72,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51113,ENC-2026-99006,2026-08-26,Aetna,507.0,0.0,507.0,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51114,ENC-2026-99007,2026-09-30,BlueCross BlueShield,366.42,0.0,366.42,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51115,ENC-2026-99008,2026-12-01,BlueCross BlueShield,591.66,0.0,591.66,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51116,ENC-2026-99009,2026-09-21,Aetna,370.4,0.0,370.4,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51117,ENC-2026-99010,2026-08-09,Aetna,482.56,0.0,482.56,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51118,ENC-2026-99011,2026-10-08,UnitedHealthcare,444.91,0.0,444.91,0.0,Unmatched Claim ID,Unapplied Cash
+REM-51119,ENC-2026-99012,2026-12-04,UnitedHealthcare,532.62,0.0,532.62,0.0,Unmatched Claim ID,Unapplied Cash
+REM-52001,ENC-2026-01201,2026-12-13,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-52002,ENC-2026-01202,2026-12-13,BlueCross BlueShield,131.33,32.83,164.16,63.84,CO-45 (Contractual Obligation),Posted
+REM-52003,ENC-2026-01203,2026-12-13,Medicare Part B,126.75,0.0,126.75,68.25,CO-45 (Contractual Obligation),Posted
+REM-52004,ENC-2026-01204,2026-12-13,BlueCross BlueShield,123.12,0.0,123.12,47.88,CO-45 (Contractual Obligation),Posted
+REM-52005,ENC-2026-01205,2026-12-13,BlueCross BlueShield,103.68,25.92,129.6,50.4,CO-45 (Contractual Obligation),Posted
+REM-52006,ENC-2026-01208,2026-12-13,Medicaid,131.04,0.0,131.04,120.96,CO-45 (Contractual Obligation),Posted
+REM-52007,ENC-2026-01209,2026-12-13,Medicaid,39.52,9.88,49.4,45.6,CO-45 (Contractual Obligation),Posted
+REM-52008,ENC-2026-01210,2026-12-13,UnitedHealthcare,1295.0,0.0,1295.0,555.0,CO-45 (Contractual Obligation),Posted
+REM-52009,ENC-2026-01211,2026-12-13,Medicaid,86.48,0.0,86.48,115.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52010,ENC-2026-01212,2026-12-13,Medicare Part B,120.41,0.0,120.41,64.84,CO-45 (Contractual Obligation),Posted
+REM-52011,ENC-2026-01213,2026-12-13,Self-Pay,60.56,0.0,60.56,10.69,CO-45 (Contractual Obligation),Posted
+REM-52012,ENC-2026-01214,2026-12-13,Aetna,209.95,0.0,209.95,98.8,CO-45 (Contractual Obligation),Posted
+REM-52013,ENC-2026-01215,2026-12-13,BlueCross BlueShield,118.8,0.0,118.8,46.2,CO-45 (Contractual Obligation),Posted
+REM-52014,ENC-2026-01216,2026-12-13,BlueCross BlueShield,576.72,64.08,640.8,249.2,CO-45 (Contractual Obligation),Posted
+REM-52015,ENC-2026-01217,2026-12-13,Medicaid,96.33,0.0,96.33,88.92,CO-45 (Contractual Obligation),Posted
+REM-52016,ENC-2026-01218,2026-12-13,BlueCross BlueShield,234.0,0.0,234.0,91.0,CO-45 (Contractual Obligation),Posted
+REM-52017,ENC-2026-01219,2026-12-13,BlueCross BlueShield,54.72,13.68,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-52018,ENC-2026-01220,2026-12-13,Medicare Part B,174.2,43.55,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-52019,ENC-2026-01221,2026-12-13,BlueCross BlueShield,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-52020,ENC-2026-01222,2026-12-13,UnitedHealthcare,473.48,118.37,591.85,253.65,CO-45 (Contractual Obligation),Posted
+REM-52021,ENC-2026-01223,2026-12-13,Medicare Part B,107.25,0.0,107.25,57.75,CO-45 (Contractual Obligation),Posted
+REM-52022,ENC-2026-01224,2026-12-13,Medicare Part B,58.66,0.0,58.66,31.59,CO-45 (Contractual Obligation),Posted
+REM-52024,ENC-2026-01225,2026-12-13,UnitedHealthcare,161.7,0.0,161.7,69.3,CO-45 (Contractual Obligation),Posted
+REM-52026,ENC-2026-01226,2026-12-13,Self-Pay,133.24,0.0,133.24,23.51,CO-45 (Contractual Obligation),Posted
+REM-52027,ENC-2026-01228,2026-12-13,Medicare Part B,118.56,29.64,148.2,79.8,CO-45 (Contractual Obligation),Posted
+REM-52028,ENC-2026-01229,2026-12-13,UnitedHealthcare,55.12,0.0,55.12,23.63,CO-45 (Contractual Obligation),Posted
+REM-52029,ENC-2026-01230,2026-12-13,UnitedHealthcare,159.6,0.0,159.6,68.4,CO-45 (Contractual Obligation),Posted
+REM-52030,ENC-2026-01231,2026-12-13,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-52031,ENC-2026-01232,2026-12-13,Aetna,51.0,0.0,51.0,24.0,CO-45 (Contractual Obligation),Posted
+REM-52032,ENC-2026-01233,2026-12-13,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-52033, ENC-2026-01234 ,2026-12-13,BlueCross BlueShield,56.7,0.0,56.7,22.05,CO-45 (Contractual Obligation),Posted
+REM-52034,ENC-2026-01235,2026-12-13,Aetna,190.21,0.0,190.21,109.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52035,ENC-2026-01236,2026-12-13,BlueCross BlueShield,48.6,5.4,54.0,21.0,CO-45 (Contractual Obligation),Posted
+REM-52036,ENC-2026-01237,2026-12-13,BlueCross BlueShield,145.15,36.29,181.44,70.56,CO-45 (Contractual Obligation),Posted
+REM-52037,ENC-2026-01238,2026-12-13,Medicare Part B,48.75,0.0,48.75,26.25,CO-45 (Contractual Obligation),Posted
+REM-52038,ENC-2026-01239,2026-12-13,Self-Pay,756.5,0.0,756.5,133.5,CO-45 (Contractual Obligation),Posted
+REM-52039,ENC-2026-01240,2026-12-13,Self-Pay,1195.1,298.78,1493.88,263.62,CO-45 (Contractual Obligation),Posted
+REM-52040,ENC-2026-01241,2026-12-13,BlueCross BlueShield,222.3,0.0,222.3,86.45,CO-45 (Contractual Obligation),Posted
+REM-52041,ENC-2026-01243,2026-12-13,Medicare Part B,221.81,0.0,221.81,119.44,CO-45 (Contractual Obligation),Posted
+REM-52042, ENC-2026-01244 ,2026-12-13,BlueCross BlueShield,79.2,0.0,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-52043,ENC-2026-01245,2026-12-13,Aetna,55.8,0.0,55.8,35.2,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52044,ENC-2026-01246,2026-12-13,Medicare Part B,217.75,0.0,217.75,117.25,CO-45 (Contractual Obligation),Posted
+REM-52045,ENC-2026-01247,2026-12-13,BlueCross BlueShield,172.8,0.0,172.8,67.2,CO-45 (Contractual Obligation),Posted
+REM-52046,ENC-2026-01248,2026-12-13,Medicaid,416.52,46.28,462.8,427.2,CO-45 (Contractual Obligation),Posted
+REM-52047,ENC-2026-01249,2026-12-13,Medicare Part B,2242.5,0.0,2242.5,1207.5,CO-45 (Contractual Obligation),Posted
+REM-52048,ENC-2026-01251,2026-12-13,Medicare Part B,211.25,0.0,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-52049,ENC-2026-01252,2026-12-13,Aetna,100.98,11.22,112.2,52.8,CO-45 (Contractual Obligation),Posted
+REM-52050,ENC-2026-01253,2026-12-13,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-52051,ENC-2026-01254,2026-12-13,Medicare Part B,75.4,18.85,94.25,50.75,CO-45 (Contractual Obligation),Posted
+REM-52052,ENC-2026-01255,2026-12-13,Medicare Part B,85.8,21.45,107.25,57.75,CO-45 (Contractual Obligation),Posted
+REM-52053,ENC-2026-01256,2026-12-13,Medicare Part B,117.0,0.0,117.0,63.0,CO-45 (Contractual Obligation),Posted
+REM-52054,ENC-2026-01257,2026-12-13,Medicaid,14.56,3.64,18.2,16.8,CO-45 (Contractual Obligation),Posted
+REM-52055,ENC-2026-01259,2026-12-13,BlueCross BlueShield,71.28,7.92,79.2,30.8,CO-45 (Contractual Obligation),Posted
+REM-52056,ENC-2026-01260,2026-12-13,Medicare Part B,91.7,10.19,101.89,54.86,CO-45 (Contractual Obligation),Posted
+REM-52057,ENC-2026-01261,2026-12-13,BlueCross BlueShield,94.85,0.0,94.85,48.51,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52058,ENC-2026-01265,2026-12-13,Medicaid,94.85,23.71,118.56,109.44,CO-45 (Contractual Obligation),Posted
+REM-52059,ENC-2026-01267,2026-12-13,Medicare Part B,0.0,0.0,0.0,0.0,CO-29 (Time Limit for Filing Expired),Denied - Action Required
+REM-52060,ENC-2026-01268,2026-12-13,Self-Pay,93.5,0.0,93.5,16.5,CO-45 (Contractual Obligation),Posted
+REM-52061,ENC-2026-01269,2026-12-13,UnitedHealthcare,59.51,0.0,59.51,33.0,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52062,ENC-2026-01270,2026-12-13,UnitedHealthcare,64.68,16.17,80.85,34.65,CO-45 (Contractual Obligation),Posted
+REM-52063,ENC-2026-01271,2026-12-13,BlueCross BlueShield,68.4,0.0,68.4,26.6,CO-45 (Contractual Obligation),Posted
+REM-52064,ENC-2026-01272,2026-12-13,UnitedHealthcare,168.0,0.0,168.0,72.0,CO-45 (Contractual Obligation),Posted
+REM-52065,ENC-2026-01274,2026-12-13,Medicare Part B,73.19,0.0,73.19,50.75,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52066,ENC-2026-01275,2026-12-13,UnitedHealthcare,58.52,14.63,73.15,31.35,CO-45 (Contractual Obligation),Posted
+REM-52067,ENC-2026-01276,2026-12-13,Medicaid,44.46,4.94,49.4,45.6,CO-45 (Contractual Obligation),Posted
+REM-52068,ENC-2026-01277,2026-12-13,BlueCross BlueShield,245.7,0.0,245.7,95.55,CO-45 (Contractual Obligation),Posted
+REM-52069,ENC-2026-01278,2026-12-13,UnitedHealthcare,2415.0,0.0,2415.0,1035.0,CO-45 (Contractual Obligation),Posted
+REM-52070,ENC-2026-01279,2026-12-13,Medicare Part B,75.08,0.0,75.08,40.42,CO-45 (Contractual Obligation),Posted
+REM-52071,ENC-2026-01280,2026-12-13,Self-Pay,2147.21,0.0,2147.21,517.5,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52072,ENC-2026-01281,2026-12-13,Medicare Part B,19.07,0.0,19.07,12.25,CO-45 (Underpaid vs Fee Schedule),Posted - Exception
+REM-52073,ENC-2026-01282,2026-12-13,UnitedHealthcare,96.42,0.0,96.42,41.33,CO-45 (Contractual Obligation),Posted
+REM-52074,ENC-2026-01283,2026-12-13,Aetna,122.4,0.0,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-52075,ENC-2026-01284,2026-12-13,BlueCross BlueShield,83.52,20.88,104.4,40.6,CO-45 (Contractual Obligation),Posted
+REM-52076,ENC-2026-01285,2026-12-13,UnitedHealthcare,216.12,0.0,216.12,92.63,CO-45 (Contractual Obligation),Posted
+REM-52077,ENC-2026-01286,2026-12-13,Aetna,122.4,0.0,122.4,57.6,CO-45 (Contractual Obligation),Posted
+REM-52078,ENC-2026-01287,2026-12-13,Medicare Part B,0.0,0.0,0.0,0.0,CO-50 (Non-Covered Service / Medical Necessity),Denied - Action Required
+REM-52079,ENC-2026-01288,2026-12-13,Medicare Part B,169.0,42.25,211.25,113.75,CO-45 (Contractual Obligation),Posted
+REM-52080,ENC-2026-01289,2026-12-13,UnitedHealthcare,81.2,20.3,101.5,43.5,CO-45 (Contractual Obligation),Posted
+REM-52081,ENC-2026-01290,2026-12-13,Aetna,24.99,0.0,24.99,11.76,CO-45 (Contractual Obligation),Posted
+REM-52082,ENC-2026-01291,2026-12-13,Aetna,221.0,0.0,221.0,104.0,CO-45 (Contractual Obligation),Posted
+REM-52083,ENC-2026-01292,2026-12-13,Medicaid,46.93,0.0,46.93,43.32,CO-45 (Contractual Obligation),Posted
+REM-52084,ENC-2026-01293,2026-12-13,BlueCross BlueShield,158.4,0.0,158.4,61.6,CO-45 (Contractual Obligation),Posted
+REM-52086,ENC-2026-01294,2026-12-13,Medicare Part B,58.66,0.0,58.66,31.59,CO-45 (Contractual Obligation),Posted
+REM-52087,ENC-2026-01296,2026-12-13,UnitedHealthcare,63.18,0.0,63.18,27.07,CO-45 (Contractual Obligation),Posted
+REM-52088,ENC-2026-01297,2026-12-13,Medicare Part B,49.4,12.35,61.75,33.25,CO-45 (Contractual Obligation),Posted
+REM-52089,ENC-2026-01299,2026-12-13,UnitedHealthcare,123.2,30.8,154.0,66.0,CO-45 (Contractual Obligation),Posted
+REM-52090,ENC-2026-01300,2026-12-13,BlueCross BlueShield,140.4,0.0,140.4,54.6,CO-45 (Contractual Obligation),Posted
+REM-52091,ENC-2026-98001,2026-12-13,BlueCross BlueShield,235.15,0.0,235.15,0.0,Unmatched Claim ID,Unapplied Cash
+REM-52092,ENC-2026-98002,2026-12-13,UnitedHealthcare,514.07,0.0,514.07,0.0,Unmatched Claim ID,Unapplied Cash

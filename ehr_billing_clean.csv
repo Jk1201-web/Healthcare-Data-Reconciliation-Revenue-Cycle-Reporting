@@ -1,0 +1,1301 @@
+Encounter_ID,Patient_Token,Service_Date,Department,Provider_ID,CPT_Code,Procedure_Description,Payer_Name,Billed_Amount,Expected_Allowed_Amount,EHR_Claim_Status
+ENC-2026-00001,PT-11824,2026-07-07,Orthopedics,PRV-108,90834,Psychotherapy 45 Minutes,Self-Pay,204.75,174.04,Billed
+ENC-2026-00002,PT-12286,2026-07-27,Physical Therapy,PRV-118,36415,Routine Venipuncture,UnitedHealthcare,33.25,23.28,Billed
+ENC-2026-00003,PT-19674,2026-10-17,Cardiology,PRV-103,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Billed
+ENC-2026-00004,PT-13811,2026-11-07,Cardiology,PRV-118,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00005,PT-18928,2026-10-16,Gastroenterology,PRV-119,99203,Office/Outpatient Visit New - Low/Mod,Medicaid,231.0,120.12,Billed
+ENC-2026-00006,PT-10106,2026-08-10,Gastroenterology,PRV-111,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Billed
+ENC-2026-00007,PT-12547,2026-08-25,Orthopedics,PRV-104,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00008,PT-16224,2026-07-25,Orthopedics,PRV-120,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00009,PT-17527,2026-11-15,Gastroenterology,PRV-103,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00010,PT-15925,2026-08-19,Cardiology,PRV-102,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-00011,PT-13733,2026-09-13,Internal Medicine,PRV-104,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00012,PT-14554,2026-10-25,Orthopedics,PRV-106,36415,Routine Venipuncture,UnitedHealthcare,36.75,25.72,Billed
+ENC-2026-00013,PT-15820,2026-08-23,Orthopedics,PRV-123,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-00014,PT-11169,2026-08-13,Physical Therapy,PRV-108,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,78.75,51.19,Billed
+ENC-2026-00015,PT-17573,2026-10-06,Physical Therapy,PRV-123,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00016,PT-13598,2026-09-22,Cardiology,PRV-108,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-00017,PT-15168,2026-10-11,Cardiology,PRV-107,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00018,PT-15155,2026-08-24,Gastroenterology,PRV-113,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00019,PT-17517,2026-08-06,Internal Medicine,PRV-108,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00020,PT-14304,2026-10-18,Outpatient Lab,PRV-113,45378,Diagnostic Colonoscopy,Self-Pay,1850.0,1572.5,Billed
+ENC-2026-00021,PT-13593,2026-08-05,Gastroenterology,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00022,PT-11796,2026-08-09,Internal Medicine,PRV-122,36415,Routine Venipuncture,Aetna,35.0,23.8,Billed
+ENC-2026-00023,PT-19771,2026-07-17,Gastroenterology,PRV-120,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00024,PT-18669,2026-09-03,Cardiology,PRV-122,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00025,PT-18797,2026-09-07,Physical Therapy,PRV-111,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00026,PT-12591,2026-10-25,Physical Therapy,PRV-124,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,173.25,112.61,Billed
+ENC-2026-00027,PT-18201,2026-08-15,Cardiology,PRV-121,85025,Complete Blood Count (CBC) w/ Diff,Aetna,71.25,48.45,Billed
+ENC-2026-00028,PT-18317,2026-08-20,Orthopedics,PRV-125,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00029,PT-18837,2026-11-13,Cardiology,PRV-120,45378,Diagnostic Colonoscopy,Aetna,1850.0,1258.0,Billed
+ENC-2026-00030,PT-18005,2026-07-05,Orthopedics,PRV-110,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00031,PT-10949,2026-08-31,Outpatient Lab,PRV-103,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1942.5,1398.6,Billed
+ENC-2026-00032,PT-17962,2026-07-18,Outpatient Lab,PRV-125,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00033,PT-12103,2026-10-30,Internal Medicine,PRV-109,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00034,PT-19938,2026-10-17,Outpatient Lab,PRV-125,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00035,PT-13295,2026-09-18,Physical Therapy,PRV-121,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00036,PT-18479,2026-10-24,Internal Medicine,PRV-108,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00037,PT-15539,2026-07-06,Outpatient Lab,PRV-108,71046,Chest X-Ray 2 Views,BlueCross BlueShield,189.0,136.08,Billed
+ENC-2026-00038,PT-13608,2026-07-02,Physical Therapy,PRV-121,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00039,PT-13750,2026-07-18,Cardiology,PRV-111,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00040,PT-18423,2026-08-30,Physical Therapy,PRV-116,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-00041,PT-18834,2026-08-03,Outpatient Lab,PRV-119,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00042,PT-13981,2026-10-30,Gastroenterology,PRV-107,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00043,PT-11588,2026-10-19,Gastroenterology,PRV-114,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00044,PT-10887,2026-07-26,Gastroenterology,PRV-124,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-00045,PT-11790,2026-09-02,Internal Medicine,PRV-118,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00046,PT-12296,2026-10-17,Orthopedics,PRV-115,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00047,PT-11235,2026-10-22,Outpatient Lab,PRV-104,97110,Therapeutic Exercises (15 min),Medicare Part B,104.5,67.92,Billed
+ENC-2026-00048,PT-18856,2026-07-04,Internal Medicine,PRV-106,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00049,PT-17956,2026-11-01,Gastroenterology,PRV-102,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,231.0,166.32,Billed
+ENC-2026-00050,PT-16209,2026-07-01,Orthopedics,PRV-115,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,845.5,591.85,Billed
+ENC-2026-00051,PT-16930,2026-11-02,Internal Medicine,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00052,PT-10958,2026-07-16,Orthopedics,PRV-102,90834,Psychotherapy 45 Minutes,Aetna,185.25,125.97,Billed
+ENC-2026-00053,PT-19571,2026-10-31,Outpatient Lab,PRV-106,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00054,PT-18320,2026-07-21,Internal Medicine,PRV-103,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3622.5,2535.75,Billed
+ENC-2026-00055,PT-11113,2026-08-30,Cardiology,PRV-119,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-00056,PT-19485,2026-07-11,Cardiology,PRV-114,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00057,PT-19562,2026-11-11,Orthopedics,PRV-107,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00058,PT-15147,2026-08-31,Gastroenterology,PRV-105,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00059,PT-14915,2026-10-26,Cardiology,PRV-101,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,152.25,106.57,Billed
+ENC-2026-00060,PT-19224,2026-07-26,Outpatient Lab,PRV-107,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00061,PT-14345,2026-08-03,Orthopedics,PRV-103,45378,Diagnostic Colonoscopy,Aetna,1850.0,1258.0,Billed
+ENC-2026-00062,PT-16054,2026-09-11,Gastroenterology,PRV-118,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00063,PT-14956,2026-11-13,Physical Therapy,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,173.25,121.28,Billed
+ENC-2026-00064,PT-11697,2026-08-04,Cardiology,PRV-104,99204,Office/Outpatient Visit New - Moderate,Self-Pay,325.0,276.25,Billed
+ENC-2026-00065,PT-19064,2026-08-09,Orthopedics,PRV-120,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00066,PT-15617,2026-08-22,Physical Therapy,PRV-109,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00067,PT-18004,2026-09-03,Cardiology,PRV-103,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1757.5,1265.4,Billed
+ENC-2026-00068,PT-16939,2026-09-09,Cardiology,PRV-111,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00069,PT-14291,2026-08-11,Gastroenterology,PRV-118,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00070,PT-17007,2026-07-03,Cardiology,PRV-123,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00071,PT-16049,2026-08-07,Internal Medicine,PRV-102,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-00072,PT-15974,2026-07-11,Orthopedics,PRV-107,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00073,PT-11684,2026-09-29,Outpatient Lab,PRV-114,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Billed
+ENC-2026-00074,PT-13878,2026-08-11,Internal Medicine,PRV-114,97110,Therapeutic Exercises (15 min),Self-Pay,110.0,93.5,Billed
+ENC-2026-00075,PT-12938,2026-09-24,Gastroenterology,PRV-122,97110,Therapeutic Exercises (15 min),Medicaid,104.5,54.34,Billed
+ENC-2026-00076,PT-14371,2026-08-10,Physical Therapy,PRV-104,97110,Therapeutic Exercises (15 min),Medicaid,104.5,54.34,Billed
+ENC-2026-00077,PT-10634,2026-10-29,Internal Medicine,PRV-115,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,220.0,187.0,Billed
+ENC-2026-00078,PT-15000,2026-08-28,Cardiology,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00079,PT-16528,2026-09-23,Cardiology,PRV-125,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00080,PT-18346,2026-10-11,Outpatient Lab,PRV-111,36415,Routine Venipuncture,Medicaid,35.0,18.2,Billed
+ENC-2026-00081,PT-11889,2026-09-05,Outpatient Lab,PRV-109,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00082,PT-11776,2026-10-20,Physical Therapy,PRV-111,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-00083,PT-19932,2026-11-08,Gastroenterology,PRV-119,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00084,PT-14173,2026-07-12,Gastroenterology,PRV-101,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00085,PT-18821,2026-08-20,Gastroenterology,PRV-103,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00086,PT-15409,2026-09-19,Cardiology,PRV-124,36415,Routine Venipuncture,Medicaid,36.75,19.11,Billed
+ENC-2026-00087,PT-18308,2026-09-18,Gastroenterology,PRV-111,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00088,PT-14844,2026-08-02,Gastroenterology,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00089,PT-19324,2026-09-16,Outpatient Lab,PRV-101,93306,Echocardiography Transthoracic Complete,Medicaid,890.0,462.8,Billed
+ENC-2026-00090,PT-14700,2026-08-23,Outpatient Lab,PRV-120,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00091,PT-15279,2026-10-28,Gastroenterology,PRV-122,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00092,PT-18375,2026-10-30,Physical Therapy,PRV-106,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00093,PT-11389,2026-09-11,Physical Therapy,PRV-121,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Billed
+ENC-2026-00094,PT-15491,2026-07-24,Internal Medicine,PRV-122,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Pending Payer
+ENC-2026-00095,PT-13680,2026-08-20,Cardiology,PRV-102,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00096,PT-17784,2026-07-19,Gastroenterology,PRV-121,80053,Comprehensive Metabolic Panel,Self-Pay,95.0,80.75,Billed
+ENC-2026-00097,PT-16291,2026-11-04,Internal Medicine,PRV-105,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00098,PT-10090,2026-07-28,Gastroenterology,PRV-108,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00099,PT-18486,2026-10-27,Outpatient Lab,PRV-108,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00100,PT-17478,2026-08-04,Gastroenterology,PRV-122,97110,Therapeutic Exercises (15 min),Aetna,104.5,71.06,Billed
+ENC-2026-00101,PT-19157,2026-09-20,Gastroenterology,PRV-120,97110,Therapeutic Exercises (15 min),Medicare Part B,104.5,67.92,Billed
+ENC-2026-00102,PT-18270,2026-10-18,Outpatient Lab,PRV-115,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-00103,PT-17777,2026-10-24,Internal Medicine,PRV-121,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,341.25,245.7,Billed
+ENC-2026-00104,PT-18540,2026-11-02,Internal Medicine,PRV-109,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00105,PT-11269,2026-09-12,Orthopedics,PRV-111,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-00106,PT-18849,2026-07-21,Internal Medicine,PRV-108,99215,Office/Outpatient Visit Est - High,Medicare Part B,318.25,206.86,Billed
+ENC-2026-00107,PT-12503,2026-08-24,Gastroenterology,PRV-114,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-00108,PT-18890,2026-10-28,Cardiology,PRV-107,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00109,PT-19569,2026-07-06,Outpatient Lab,PRV-113,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3277.5,2294.25,Billed
+ENC-2026-00110,PT-10096,2026-09-29,Gastroenterology,PRV-114,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00111,PT-18947,2026-08-26,Internal Medicine,PRV-109,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00112,PT-17956,2026-07-08,Orthopedics,PRV-122,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00113,PT-16624,2026-08-12,Gastroenterology,PRV-105,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3622.5,2354.62,Billed
+ENC-2026-00114,PT-18751,2026-07-07,Gastroenterology,PRV-119,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00115,PT-10444,2026-07-22,Gastroenterology,PRV-105,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00116,PT-12977,2026-07-13,Gastroenterology,PRV-111,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00117,PT-17449,2026-09-22,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00118,PT-14133,2026-07-21,Cardiology,PRV-124,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00119,PT-10853,2026-09-28,Physical Therapy,PRV-103,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00120,PT-10659,2026-07-08,Internal Medicine,PRV-101,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00121,PT-12496,2026-08-31,Gastroenterology,PRV-122,99215,Office/Outpatient Visit Est - High,Self-Pay,335.0,284.75,Billed
+ENC-2026-00122,PT-19240,2026-08-25,Physical Therapy,PRV-109,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00123,PT-12749,2026-07-30,Internal Medicine,PRV-110,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00124,PT-19481,2026-07-07,Orthopedics,PRV-119,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00125,PT-16149,2026-10-10,Internal Medicine,PRV-103,90834,Psychotherapy 45 Minutes,Aetna,204.75,139.23,Billed
+ENC-2026-00126,PT-13978,2026-07-27,Orthopedics,PRV-122,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00127,PT-11983,2026-07-11,Outpatient Lab,PRV-114,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00128,PT-16071,2026-07-18,Physical Therapy,PRV-111,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,78.75,55.12,Billed
+ENC-2026-00129,PT-16882,2026-11-03,Gastroenterology,PRV-112,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00130,PT-17532,2026-08-09,Internal Medicine,PRV-124,93306,Echocardiography Transthoracic Complete,Aetna,845.5,574.94,Pending Payer
+ENC-2026-00131,PT-18817,2026-11-01,Gastroenterology,PRV-124,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00132,PT-15280,2026-09-01,Cardiology,PRV-109,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00133,PT-13995,2026-10-27,Outpatient Lab,PRV-122,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00134,PT-15511,2026-07-08,Orthopedics,PRV-106,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00135,PT-14232,2026-09-26,Outpatient Lab,PRV-123,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00136,PT-19106,2026-07-03,Internal Medicine,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00137,PT-18004,2026-08-31,Gastroenterology,PRV-121,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-00138,PT-18041,2026-10-23,Cardiology,PRV-103,97110,Therapeutic Exercises (15 min),Medicare Part B,104.5,67.92,Pending Payer
+ENC-2026-00139,PT-13630,2026-10-12,Internal Medicine,PRV-110,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00140,PT-19528,2026-10-03,Outpatient Lab,PRV-117,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00141,PT-16971,2026-09-23,Physical Therapy,PRV-115,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-00142,PT-15023,2026-09-03,Cardiology,PRV-124,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00143,PT-15169,2026-07-31,Outpatient Lab,PRV-125,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,204.75,147.42,Billed
+ENC-2026-00144,PT-13033,2026-08-19,Physical Therapy,PRV-116,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00145,PT-19659,2026-11-12,Orthopedics,PRV-104,71046,Chest X-Ray 2 Views,Medicare Part B,189.0,122.85,Billed
+ENC-2026-00146,PT-15912,2026-08-15,Cardiology,PRV-123,99204,Office/Outpatient Visit New - Moderate,Self-Pay,308.75,262.44,Billed
+ENC-2026-00147,PT-12073,2026-09-09,Cardiology,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,156.75,112.86,Billed
+ENC-2026-00148,PT-12068,2026-11-03,Cardiology,PRV-119,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,228.0,193.8,Billed
+ENC-2026-00149,PT-17690,2026-10-31,Orthopedics,PRV-106,80053,Comprehensive Metabolic Panel,Self-Pay,95.0,80.75,Billed
+ENC-2026-00150,PT-14136,2026-10-31,Cardiology,PRV-113,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00151,PT-11213,2026-07-14,Internal Medicine,PRV-119,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-00152,PT-11395,2026-09-02,Outpatient Lab,PRV-125,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,240.0,204.0,Billed
+ENC-2026-00153,PT-13697,2026-11-11,Gastroenterology,PRV-115,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,934.5,672.84,Billed
+ENC-2026-00154,PT-19642,2026-10-18,Outpatient Lab,PRV-120,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,341.25,238.87,Billed
+ENC-2026-00155,PT-19988,2026-07-26,Internal Medicine,PRV-121,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00156,PT-14335,2026-07-21,Internal Medicine,PRV-106,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00157,PT-11229,2026-08-10,Gastroenterology,PRV-115,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,156.75,106.59,Billed
+ENC-2026-00158,PT-19729,2026-10-29,Cardiology,PRV-108,99204,Office/Outpatient Visit New - Moderate,Medicaid,308.75,160.55,Billed
+ENC-2026-00159,PT-17438,2026-07-19,Internal Medicine,PRV-109,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00160,PT-19663,2026-08-20,Cardiology,PRV-118,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00161,PT-14352,2026-08-06,Cardiology,PRV-106,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00162,PT-19749,2026-09-12,Cardiology,PRV-115,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00163,PT-16594,2026-09-08,Outpatient Lab,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00164,PT-11317,2026-07-11,Gastroenterology,PRV-124,45378,Diagnostic Colonoscopy,Aetna,1850.0,1258.0,Billed
+ENC-2026-00165,PT-10423,2026-07-24,Physical Therapy,PRV-119,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00166,PT-10339,2026-09-07,Cardiology,PRV-125,71046,Chest X-Ray 2 Views,Aetna,189.0,128.52,Billed
+ENC-2026-00167,PT-17708,2026-11-10,Gastroenterology,PRV-109,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00168,PT-19590,2026-10-20,Gastroenterology,PRV-103,36415,Routine Venipuncture,Aetna,33.25,22.61,Billed
+ENC-2026-00169,PT-15700,2026-10-13,Orthopedics,PRV-122,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00170,PT-12634,2026-09-23,Physical Therapy,PRV-116,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,845.5,608.76,Billed
+ENC-2026-00171,PT-16561,2026-07-10,Cardiology,PRV-111,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00172,PT-15296,2026-07-30,Gastroenterology,PRV-117,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Billed
+ENC-2026-00173,PT-18889,2026-10-27,Cardiology,PRV-107,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Pending Payer
+ENC-2026-00174,PT-18167,2026-10-22,Cardiology,PRV-107,97110,Therapeutic Exercises (15 min),UnitedHealthcare,115.5,80.85,Billed
+ENC-2026-00175,PT-14719,2026-10-21,Physical Therapy,PRV-116,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00176,PT-10472,2026-08-31,Internal Medicine,PRV-110,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Billed
+ENC-2026-00177,PT-10224,2026-10-13,Internal Medicine,PRV-104,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,252.0,214.2,Billed
+ENC-2026-00178,PT-11924,2026-08-09,Physical Therapy,PRV-110,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Pending Payer
+ENC-2026-00179,PT-16807,2026-11-01,Internal Medicine,PRV-115,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00180,PT-16284,2026-08-18,Outpatient Lab,PRV-117,45378,Diagnostic Colonoscopy,Medicare Part B,1942.5,1262.62,Billed
+ENC-2026-00181,PT-12236,2026-07-18,Gastroenterology,PRV-111,99204,Office/Outpatient Visit New - Moderate,Aetna,308.75,209.95,Billed
+ENC-2026-00182,PT-14377,2026-07-01,Physical Therapy,PRV-110,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-00183,PT-19501,2026-11-03,Internal Medicine,PRV-115,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-00184,PT-17935,2026-09-27,Outpatient Lab,PRV-125,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00185,PT-16180,2026-10-25,Orthopedics,PRV-107,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00186,PT-13912,2026-10-07,Gastroenterology,PRV-102,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,231.0,166.32,Billed
+ENC-2026-00187,PT-17749,2026-10-06,Physical Therapy,PRV-121,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00188,PT-10606,2026-08-02,Outpatient Lab,PRV-111,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00189,PT-17213,2026-07-26,Gastroenterology,PRV-101,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00190,PT-12361,2026-10-13,Physical Therapy,PRV-105,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-00191,PT-17692,2026-09-06,Outpatient Lab,PRV-123,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00192,PT-11315,2026-09-23,Physical Therapy,PRV-118,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00193,PT-15188,2026-11-02,Outpatient Lab,PRV-102,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3450.0,1794.0,Billed
+ENC-2026-00194,PT-11121,2026-08-30,Physical Therapy,PRV-110,36415,Routine Venipuncture,Aetna,36.75,24.99,Billed
+ENC-2026-00195,PT-11480,2026-10-20,Physical Therapy,PRV-123,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,228.0,193.8,Billed
+ENC-2026-00196,PT-17269,2026-08-12,Orthopedics,PRV-101,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Billed
+ENC-2026-00197,PT-15314,2026-07-15,Orthopedics,PRV-112,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00198,PT-12385,2026-09-01,Gastroenterology,PRV-119,85025,Complete Blood Count (CBC) w/ Diff,Medicaid,75.0,39.0,Billed
+ENC-2026-00199,PT-12950,2026-08-13,Cardiology,PRV-120,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00200,PT-13945,2026-11-05,Outpatient Lab,PRV-105,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00201,PT-17555,2026-09-04,Orthopedics,PRV-122,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00202,PT-17622,2026-09-12,Outpatient Lab,PRV-106,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00203,PT-17237,2026-09-27,Orthopedics,PRV-121,71046,Chest X-Ray 2 Views,Medicare Part B,189.0,122.85,Billed
+ENC-2026-00204,PT-14097,2026-10-25,Orthopedics,PRV-107,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3277.5,2130.38,Billed
+ENC-2026-00205,PT-17916,2026-07-28,Gastroenterology,PRV-119,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00206,PT-19417,2026-09-14,Orthopedics,PRV-101,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00207,PT-16484,2026-09-09,Outpatient Lab,PRV-122,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00208,PT-10803,2026-11-05,Orthopedics,PRV-125,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3277.5,2130.38,Billed
+ENC-2026-00209,PT-13588,2026-08-18,Orthopedics,PRV-122,71046,Chest X-Ray 2 Views,BlueCross BlueShield,171.0,123.12,Billed
+ENC-2026-00210,PT-12240,2026-07-25,Physical Therapy,PRV-121,45378,Diagnostic Colonoscopy,Aetna,1942.5,1320.9,Billed
+ENC-2026-00211,PT-15061,2026-10-21,Outpatient Lab,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00212,PT-12153,2026-07-24,Orthopedics,PRV-111,45378,Diagnostic Colonoscopy,Self-Pay,1757.5,1493.88,Billed
+ENC-2026-00213,PT-16807,2026-08-14,Internal Medicine,PRV-118,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,231.0,196.35,Billed
+ENC-2026-00214,PT-14465,2026-08-12,Gastroenterology,PRV-110,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Pending Payer
+ENC-2026-00215,PT-11886,2026-10-28,Internal Medicine,PRV-125,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00216,PT-16511,2026-10-02,Gastroenterology,PRV-101,99214,Office/Outpatient Visit Est - Moderate,Aetna,240.0,163.2,Billed
+ENC-2026-00217,PT-18791,2026-08-01,Orthopedics,PRV-122,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-00218,PT-14295,2026-10-06,Physical Therapy,PRV-112,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3622.5,2608.2,Billed
+ENC-2026-00219,PT-13830,2026-10-29,Outpatient Lab,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Billed
+ENC-2026-00220,PT-11035,2026-10-27,Physical Therapy,PRV-110,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00221,PT-16689,2026-07-30,Cardiology,PRV-102,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00222,PT-18071,2026-07-30,Internal Medicine,PRV-118,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,228.0,159.6,Billed
+ENC-2026-00223,PT-16367,2026-10-25,Physical Therapy,PRV-124,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,137.75,99.18,Billed
+ENC-2026-00224,PT-18850,2026-10-16,Physical Therapy,PRV-124,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00225,PT-11622,2026-11-03,Gastroenterology,PRV-109,71046,Chest X-Ray 2 Views,Self-Pay,189.0,160.65,Billed
+ENC-2026-00226,PT-16070,2026-08-25,Gastroenterology,PRV-108,80053,Comprehensive Metabolic Panel,Medicaid,95.0,49.4,Billed
+ENC-2026-00227,PT-11627,2026-10-03,Physical Therapy,PRV-112,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00228,PT-16523,2026-09-09,Cardiology,PRV-115,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00229,PT-13475,2026-07-06,Orthopedics,PRV-108,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-00230,PT-19250,2026-08-22,Outpatient Lab,PRV-107,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00231,PT-13538,2026-08-29,Internal Medicine,PRV-120,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-00232,PT-14542,2026-08-07,Outpatient Lab,PRV-109,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00233,PT-11801,2026-07-07,Cardiology,PRV-112,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00234,PT-10258,2026-08-14,Cardiology,PRV-105,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00235,PT-18619,2026-07-30,Cardiology,PRV-116,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00236,PT-15931,2026-11-09,Cardiology,PRV-115,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00237,PT-13629,2026-07-12,Physical Therapy,PRV-117,90834,Psychotherapy 45 Minutes,Medicare Part B,185.25,120.41,Pending Payer
+ENC-2026-00238,PT-17504,2026-07-08,Gastroenterology,PRV-113,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Billed
+ENC-2026-00239,PT-11768,2026-11-03,Gastroenterology,PRV-103,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,185.25,133.38,Billed
+ENC-2026-00240,PT-15277,2026-08-07,Internal Medicine,PRV-109,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,252.0,176.4,Pending Payer
+ENC-2026-00241,PT-16240,2026-11-13,Gastroenterology,PRV-117,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-00242,PT-17048,2026-07-26,Physical Therapy,PRV-104,97110,Therapeutic Exercises (15 min),Medicare Part B,115.5,75.08,Billed
+ENC-2026-00243,PT-19033,2026-08-25,Gastroenterology,PRV-108,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,845.5,591.85,Billed
+ENC-2026-00244,PT-15553,2026-10-25,Gastroenterology,PRV-124,93306,Echocardiography Transthoracic Complete,Aetna,934.5,635.46,Billed
+ENC-2026-00245,PT-15120,2026-10-18,Physical Therapy,PRV-109,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00246,PT-12500,2026-10-30,Cardiology,PRV-103,99214,Office/Outpatient Visit Est - Moderate,Aetna,228.0,155.04,Billed
+ENC-2026-00247,PT-17075,2026-07-25,Physical Therapy,PRV-112,90834,Psychotherapy 45 Minutes,Self-Pay,195.0,165.75,Billed
+ENC-2026-00248,PT-19115,2026-07-16,Outpatient Lab,PRV-118,71046,Chest X-Ray 2 Views,UnitedHealthcare,180.0,126.0,Billed
+ENC-2026-00249,PT-12002,2026-10-14,Physical Therapy,PRV-125,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-00250,PT-10842,2026-09-12,Orthopedics,PRV-112,71046,Chest X-Ray 2 Views,Medicaid,171.0,88.92,Billed
+ENC-2026-00251,PT-19468,2026-11-07,Internal Medicine,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00252,PT-13674,2026-07-28,Outpatient Lab,PRV-112,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-00253,PT-19406,2026-08-27,Gastroenterology,PRV-118,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00254,PT-19121,2026-07-07,Physical Therapy,PRV-123,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-00255,PT-10474,2026-08-16,Physical Therapy,PRV-125,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00256,PT-15567,2026-09-28,Internal Medicine,PRV-105,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Pending Payer
+ENC-2026-00257,PT-11140,2026-08-06,Physical Therapy,PRV-101,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Billed
+ENC-2026-00258,PT-18691,2026-08-25,Gastroenterology,PRV-115,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00259,PT-12578,2026-10-03,Physical Therapy,PRV-111,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00260,PT-19768,2026-07-22,Cardiology,PRV-105,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00261,PT-10815,2026-07-21,Gastroenterology,PRV-122,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00262,PT-17957,2026-10-22,Orthopedics,PRV-107,93306,Echocardiography Transthoracic Complete,Medicaid,845.5,439.66,Billed
+ENC-2026-00263,PT-11864,2026-09-27,Cardiology,PRV-110,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00264,PT-19717,2026-11-02,Physical Therapy,PRV-110,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00265,PT-13612,2026-10-10,Cardiology,PRV-101,71046,Chest X-Ray 2 Views,UnitedHealthcare,180.0,126.0,Billed
+ENC-2026-00266,PT-13460,2026-08-05,Orthopedics,PRV-110,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00267,PT-11965,2026-07-02,Physical Therapy,PRV-114,80053,Comprehensive Metabolic Panel,Medicare Part B,90.25,58.66,Billed
+ENC-2026-00268,PT-12116,2026-10-06,Physical Therapy,PRV-108,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00269,PT-19154,2026-09-29,Gastroenterology,PRV-124,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00270,PT-17532,2026-07-20,Orthopedics,PRV-119,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Pending Payer
+ENC-2026-00271,PT-19394,2026-10-12,Physical Therapy,PRV-114,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00272,PT-11887,2026-10-12,Orthopedics,PRV-106,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00273,PT-17538,2026-10-01,Gastroenterology,PRV-104,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00274,PT-17138,2026-10-11,Cardiology,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00275,PT-15562,2026-08-26,Internal Medicine,PRV-103,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-00276,PT-11868,2026-11-13,Internal Medicine,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00277,PT-15752,2026-08-07,Cardiology,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Billed
+ENC-2026-00278,PT-13232,2026-08-14,Internal Medicine,PRV-125,71046,Chest X-Ray 2 Views,BlueCross BlueShield,189.0,136.08,Billed
+ENC-2026-00279,PT-11234,2026-08-15,Physical Therapy,PRV-116,97110,Therapeutic Exercises (15 min),Self-Pay,110.0,93.5,Billed
+ENC-2026-00280,PT-19236,2026-10-23,Outpatient Lab,PRV-121,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-00281,PT-15295,2026-09-19,Gastroenterology,PRV-103,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00282,PT-17245,2026-09-16,Orthopedics,PRV-119,97110,Therapeutic Exercises (15 min),Medicaid,104.5,54.34,Billed
+ENC-2026-00283,PT-15766,2026-11-07,Orthopedics,PRV-115,99214,Office/Outpatient Visit Est - Moderate,Medicaid,240.0,124.8,Billed
+ENC-2026-00284,PT-10616,2026-07-15,Orthopedics,PRV-103,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-00285,PT-11479,2026-11-07,Gastroenterology,PRV-119,93306,Echocardiography Transthoracic Complete,Aetna,934.5,635.46,Billed
+ENC-2026-00286,PT-10672,2026-10-24,Outpatient Lab,PRV-121,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00287,PT-15267,2026-10-30,Internal Medicine,PRV-102,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00288,PT-11695,2026-09-26,Cardiology,PRV-117,90834,Psychotherapy 45 Minutes,Medicaid,195.0,101.4,Billed
+ENC-2026-00289,PT-10641,2026-09-02,Gastroenterology,PRV-115,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00290,PT-18564,2026-08-10,Orthopedics,PRV-110,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00291,PT-16697,2026-09-25,Outpatient Lab,PRV-102,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00292,PT-15482,2026-07-17,Cardiology,PRV-118,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,137.75,96.42,Billed
+ENC-2026-00293,PT-16333,2026-09-11,Physical Therapy,PRV-122,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00294,PT-15461,2026-07-21,Physical Therapy,PRV-105,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00295,PT-15082,2026-10-09,Outpatient Lab,PRV-123,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00296,PT-15072,2026-10-05,Orthopedics,PRV-105,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-00297,PT-18624,2026-07-24,Physical Therapy,PRV-114,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00298,PT-15928,2026-07-05,Orthopedics,PRV-106,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-00299,PT-15598,2026-11-02,Internal Medicine,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-00300,PT-11264,2026-09-14,Cardiology,PRV-117,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00301,PT-18626,2026-07-10,Orthopedics,PRV-125,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00302,PT-16172,2026-08-09,Internal Medicine,PRV-123,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00303,PT-12712,2026-10-21,Gastroenterology,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,Self-Pay,165.0,140.25,Billed
+ENC-2026-00304,PT-13891,2026-10-22,Orthopedics,PRV-125,71046,Chest X-Ray 2 Views,Medicare Part B,171.0,111.15,Billed
+ENC-2026-00305,PT-17355,2026-08-29,Internal Medicine,PRV-110,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Billed
+ENC-2026-00306,PT-13178,2026-10-03,Outpatient Lab,PRV-115,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00307,PT-14616,2026-10-06,Outpatient Lab,PRV-114,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00308,PT-13271,2026-08-05,Orthopedics,PRV-102,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00309,PT-17873,2026-10-04,Cardiology,PRV-123,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00310,PT-12042,2026-09-11,Internal Medicine,PRV-109,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-00311,PT-18410,2026-08-07,Gastroenterology,PRV-103,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00312,PT-17391,2026-09-28,Cardiology,PRV-114,45378,Diagnostic Colonoscopy,Self-Pay,1850.0,1572.5,Billed
+ENC-2026-00313,PT-16495,2026-11-06,Internal Medicine,PRV-113,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00314,PT-16142,2026-08-27,Orthopedics,PRV-104,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Pending Payer
+ENC-2026-00315,PT-12392,2026-08-05,Orthopedics,PRV-116,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,156.75,109.72,Billed
+ENC-2026-00316,PT-17685,2026-10-23,Cardiology,PRV-103,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00317,PT-14193,2026-08-25,Internal Medicine,PRV-118,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00318,PT-19975,2026-11-13,Cardiology,PRV-125,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00319,PT-13893,2026-09-16,Cardiology,PRV-108,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00320,PT-11029,2026-07-29,Gastroenterology,PRV-120,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-00321,PT-10269,2026-11-09,Internal Medicine,PRV-123,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00322,PT-14772,2026-10-18,Outpatient Lab,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,173.25,117.81,Billed
+ENC-2026-00323,PT-19349,2026-10-15,Physical Therapy,PRV-122,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00324,PT-18576,2026-10-01,Outpatient Lab,PRV-118,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,252.0,163.8,Billed
+ENC-2026-00325,PT-18316,2026-07-06,Gastroenterology,PRV-102,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Pending Payer
+ENC-2026-00326,PT-16116,2026-09-03,Cardiology,PRV-112,90834,Psychotherapy 45 Minutes,UnitedHealthcare,204.75,143.32,Billed
+ENC-2026-00327,PT-15649,2026-08-31,Physical Therapy,PRV-121,90834,Psychotherapy 45 Minutes,Aetna,204.75,139.23,Billed
+ENC-2026-00328,PT-19533,2026-09-24,Cardiology,PRV-112,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-00329,PT-15546,2026-08-14,Physical Therapy,PRV-115,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00330,PT-12986,2026-08-04,Physical Therapy,PRV-125,99214,Office/Outpatient Visit Est - Moderate,Medicaid,240.0,124.8,Billed
+ENC-2026-00331,PT-10605,2026-09-14,Cardiology,PRV-107,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00332,PT-15170,2026-09-18,Gastroenterology,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00333,PT-14150,2026-07-10,Physical Therapy,PRV-107,97110,Therapeutic Exercises (15 min),Self-Pay,115.5,98.18,Pending Payer
+ENC-2026-00334,PT-15848,2026-07-13,Physical Therapy,PRV-111,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00335,PT-12039,2026-10-03,Gastroenterology,PRV-124,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00336,PT-16334,2026-09-25,Gastroenterology,PRV-123,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00337,PT-16018,2026-11-10,Cardiology,PRV-124,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00338,PT-11293,2026-10-19,Internal Medicine,PRV-118,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00339,PT-15262,2026-07-27,Orthopedics,PRV-122,99214,Office/Outpatient Visit Est - Moderate,Aetna,240.0,163.2,Billed
+ENC-2026-00340,PT-15021,2026-10-23,Physical Therapy,PRV-114,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00341,PT-15759,2026-10-23,Physical Therapy,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-00342,PT-17126,2026-09-09,Cardiology,PRV-103,36415,Routine Venipuncture,Aetna,33.25,22.61,Billed
+ENC-2026-00343,PT-16655,2026-10-02,Physical Therapy,PRV-122,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00344,PT-10510,2026-08-06,Outpatient Lab,PRV-122,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Pending Payer
+ENC-2026-00345,PT-10570,2026-08-02,Internal Medicine,PRV-125,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00346,PT-16001,2026-10-01,Outpatient Lab,PRV-102,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,845.5,608.76,Billed
+ENC-2026-00347,PT-12513,2026-10-24,Orthopedics,PRV-115,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00348,PT-19403,2026-08-05,Orthopedics,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00349,PT-14566,2026-09-02,Cardiology,PRV-124,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,252.0,176.4,Billed
+ENC-2026-00350,PT-18176,2026-11-10,Outpatient Lab,PRV-104,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00351,PT-14264,2026-10-23,Outpatient Lab,PRV-110,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Billed
+ENC-2026-00352,PT-18047,2026-08-21,Internal Medicine,PRV-103,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00353,PT-12828,2026-10-22,Physical Therapy,PRV-111,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,252.0,163.8,Billed
+ENC-2026-00354,PT-15692,2026-07-17,Outpatient Lab,PRV-110,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00355,PT-12580,2026-08-14,Orthopedics,PRV-117,97110,Therapeutic Exercises (15 min),Medicaid,104.5,54.34,Billed
+ENC-2026-00356,PT-11988,2026-08-21,Internal Medicine,PRV-108,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00357,PT-10430,2026-10-01,Outpatient Lab,PRV-112,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00358,PT-19038,2026-08-03,Cardiology,PRV-103,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Pending Payer
+ENC-2026-00359,PT-16523,2026-10-31,Gastroenterology,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,Medicaid,75.0,39.0,Billed
+ENC-2026-00360,PT-19419,2026-07-19,Orthopedics,PRV-121,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00361,PT-17372,2026-10-28,Outpatient Lab,PRV-112,36415,Routine Venipuncture,Medicaid,35.0,18.2,Billed
+ENC-2026-00362,PT-19032,2026-08-16,Internal Medicine,PRV-114,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00363,PT-10907,2026-08-01,Internal Medicine,PRV-110,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00364,PT-13694,2026-09-27,Orthopedics,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00365,PT-13216,2026-09-09,Physical Therapy,PRV-110,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00366,PT-18234,2026-08-13,Outpatient Lab,PRV-105,71046,Chest X-Ray 2 Views,BlueCross BlueShield,171.0,123.12,Billed
+ENC-2026-00367,PT-19914,2026-09-25,Outpatient Lab,PRV-102,29881,Knee Arthroscopy/Meniscectomy,Self-Pay,3450.0,2932.5,Billed
+ENC-2026-00368,PT-11330,2026-07-12,Outpatient Lab,PRV-109,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00369,PT-13453,2026-10-15,Physical Therapy,PRV-101,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-00370,PT-18938,2026-09-13,Orthopedics,PRV-116,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00371,PT-16653,2026-09-15,Cardiology,PRV-123,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,90.25,64.98,Billed
+ENC-2026-00372,PT-17202,2026-10-15,Gastroenterology,PRV-107,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00373,PT-19939,2026-08-06,Physical Therapy,PRV-111,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,152.25,109.62,Billed
+ENC-2026-00374,PT-15658,2026-10-11,Orthopedics,PRV-117,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00375,PT-13960,2026-10-28,Orthopedics,PRV-115,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00376,PT-12308,2026-07-25,Orthopedics,PRV-113,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Billed
+ENC-2026-00377,PT-16850,2026-09-02,Internal Medicine,PRV-111,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00378,PT-15123,2026-08-18,Internal Medicine,PRV-116,97110,Therapeutic Exercises (15 min),Self-Pay,110.0,93.5,Billed
+ENC-2026-00379,PT-17648,2026-11-05,Orthopedics,PRV-116,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00380,PT-11475,2026-10-09,Gastroenterology,PRV-108,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,71.25,46.31,Billed
+ENC-2026-00381,PT-10797,2026-07-13,Gastroenterology,PRV-120,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,341.25,238.87,Billed
+ENC-2026-00382,PT-17710,2026-09-12,Cardiology,PRV-104,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Pending Payer
+ENC-2026-00383,PT-12194,2026-09-06,Orthopedics,PRV-125,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Billed
+ENC-2026-00384,PT-15995,2026-07-12,Cardiology,PRV-119,93306,Echocardiography Transthoracic Complete,Self-Pay,845.5,718.68,Billed
+ENC-2026-00385,PT-13189,2026-10-01,Orthopedics,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00386,PT-18261,2026-10-24,Outpatient Lab,PRV-109,97110,Therapeutic Exercises (15 min),UnitedHealthcare,115.5,80.85,Billed
+ENC-2026-00387,PT-11946,2026-08-02,Gastroenterology,PRV-112,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-00388,PT-15990,2026-08-06,Outpatient Lab,PRV-117,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00389,PT-18193,2026-07-11,Cardiology,PRV-105,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Pending Payer
+ENC-2026-00390,PT-17761,2026-11-10,Internal Medicine,PRV-120,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00391,PT-15373,2026-09-20,Gastroenterology,PRV-120,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00392,PT-14902,2026-09-25,Outpatient Lab,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00393,PT-19222,2026-09-15,Cardiology,PRV-112,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00394,PT-11795,2026-10-15,Orthopedics,PRV-124,71046,Chest X-Ray 2 Views,UnitedHealthcare,171.0,119.7,Billed
+ENC-2026-00395,PT-10436,2026-10-30,Physical Therapy,PRV-125,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00396,PT-19463,2026-08-28,Cardiology,PRV-119,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00397,PT-12793,2026-11-12,Physical Therapy,PRV-120,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00398,PT-13968,2026-07-09,Physical Therapy,PRV-104,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00399,PT-10310,2026-10-21,Gastroenterology,PRV-105,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00400,PT-16723,2026-11-06,Outpatient Lab,PRV-116,97110,Therapeutic Exercises (15 min),UnitedHealthcare,115.5,80.85,Billed
+ENC-2026-00401,PT-11020,2026-08-05,Internal Medicine,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00402,PT-17837,2026-11-12,Orthopedics,PRV-106,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00403,PT-18734,2026-09-26,Orthopedics,PRV-122,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00404,PT-14331,2026-11-01,Internal Medicine,PRV-109,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Pending Payer
+ENC-2026-00405,PT-13684,2026-09-15,Orthopedics,PRV-123,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00406,PT-18011,2026-09-20,Orthopedics,PRV-118,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00407,PT-11996,2026-10-06,Gastroenterology,PRV-112,45378,Diagnostic Colonoscopy,Medicaid,1850.0,962.0,Billed
+ENC-2026-00408,PT-14758,2026-07-11,Physical Therapy,PRV-103,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00409,PT-14201,2026-10-31,Internal Medicine,PRV-118,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Pending Payer
+ENC-2026-00410,PT-19208,2026-09-08,Cardiology,PRV-120,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00411,PT-19614,2026-08-31,Cardiology,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,231.0,161.7,Billed
+ENC-2026-00412,PT-13814,2026-07-14,Gastroenterology,PRV-111,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00413,PT-17739,2026-07-26,Internal Medicine,PRV-101,36415,Routine Venipuncture,Aetna,35.0,23.8,Billed
+ENC-2026-00414,PT-12587,2026-10-13,Gastroenterology,PRV-116,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-00415,PT-13267,2026-09-12,Orthopedics,PRV-121,93000,Electrocardiogram (ECG) Complete,Aetna,152.25,103.53,Billed
+ENC-2026-00416,PT-11465,2026-08-29,Physical Therapy,PRV-124,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,71.25,49.88,Billed
+ENC-2026-00417,PT-12868,2026-10-15,Internal Medicine,PRV-102,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00418,PT-18116,2026-08-17,Physical Therapy,PRV-110,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00419,PT-10151,2026-09-15,Outpatient Lab,PRV-104,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00420,PT-14662,2026-10-25,Outpatient Lab,PRV-117,36415,Routine Venipuncture,Aetna,35.0,23.8,Billed
+ENC-2026-00421,PT-12198,2026-11-07,Orthopedics,PRV-107,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00422,PT-15417,2026-08-11,Gastroenterology,PRV-121,90834,Psychotherapy 45 Minutes,Medicare Part B,204.75,133.09,Billed
+ENC-2026-00423,PT-10230,2026-09-25,Orthopedics,PRV-119,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-00424,PT-13164,2026-08-14,Physical Therapy,PRV-113,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-00425,PT-18442,2026-09-22,Gastroenterology,PRV-122,99214,Office/Outpatient Visit Est - Moderate,Aetna,240.0,163.2,Billed
+ENC-2026-00426,PT-13027,2026-08-05,Orthopedics,PRV-108,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00427,PT-14272,2026-10-07,Gastroenterology,PRV-125,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-00428,PT-14947,2026-07-03,Physical Therapy,PRV-112,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00429,PT-13871,2026-07-16,Cardiology,PRV-115,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00430,PT-16642,2026-11-06,Physical Therapy,PRV-125,45378,Diagnostic Colonoscopy,Aetna,1757.5,1195.1,Billed
+ENC-2026-00431,PT-11923,2026-09-14,Outpatient Lab,PRV-108,93000,Electrocardiogram (ECG) Complete,Medicare Part B,152.25,98.96,Billed
+ENC-2026-00432,PT-12188,2026-10-31,Gastroenterology,PRV-124,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00433,PT-16121,2026-10-15,Outpatient Lab,PRV-116,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00434,PT-13578,2026-09-02,Outpatient Lab,PRV-103,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-00435,PT-17319,2026-11-13,Orthopedics,PRV-103,90834,Psychotherapy 45 Minutes,Self-Pay,204.75,174.04,Billed
+ENC-2026-00436,PT-11838,2026-07-16,Outpatient Lab,PRV-117,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00437,PT-19383,2026-11-15,Internal Medicine,PRV-111,99215,Office/Outpatient Visit Est - High,Medicare Part B,318.25,206.86,Billed
+ENC-2026-00438,PT-13365,2026-11-03,Outpatient Lab,PRV-115,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00439,PT-17429,2026-08-03,Gastroenterology,PRV-115,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00440,PT-10945,2026-10-27,Orthopedics,PRV-124,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00441,PT-16487,2026-09-04,Cardiology,PRV-124,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-00442,PT-19475,2026-07-19,Gastroenterology,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,Medicaid,173.25,90.09,Billed
+ENC-2026-00443,PT-11044,2026-07-16,Cardiology,PRV-116,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1757.5,1265.4,Billed
+ENC-2026-00444,PT-16698,2026-08-16,Internal Medicine,PRV-125,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Billed
+ENC-2026-00445,PT-16135,2026-10-06,Gastroenterology,PRV-113,80053,Comprehensive Metabolic Panel,UnitedHealthcare,90.25,63.18,Billed
+ENC-2026-00446,PT-18835,2026-08-04,Orthopedics,PRV-104,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-00447,PT-18802,2026-10-09,Internal Medicine,PRV-124,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Billed
+ENC-2026-00448,PT-10372,2026-09-15,Physical Therapy,PRV-124,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00449,PT-16948,2026-11-14,Internal Medicine,PRV-108,93306,Echocardiography Transthoracic Complete,Self-Pay,890.0,756.5,Billed
+ENC-2026-00450,PT-15671,2026-08-09,Internal Medicine,PRV-124,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00451,PT-10527,2026-10-16,Cardiology,PRV-108,71046,Chest X-Ray 2 Views,BlueCross BlueShield,171.0,123.12,Billed
+ENC-2026-00452,PT-11653,2026-07-09,Outpatient Lab,PRV-122,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00453,PT-10797,2026-09-01,Cardiology,PRV-113,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Billed
+ENC-2026-00454,PT-13839,2026-08-25,Cardiology,PRV-105,97110,Therapeutic Exercises (15 min),Self-Pay,104.5,88.82,Billed
+ENC-2026-00455,PT-14739,2026-08-29,Physical Therapy,PRV-119,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00456,PT-19461,2026-09-21,Orthopedics,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Billed
+ENC-2026-00457,PT-16775,2026-09-15,Cardiology,PRV-118,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00458,PT-16999,2026-11-04,Orthopedics,PRV-121,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,173.25,121.28,Billed
+ENC-2026-00459,PT-16244,2026-11-12,Physical Therapy,PRV-114,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,137.75,96.42,Billed
+ENC-2026-00460,PT-12444,2026-09-15,Internal Medicine,PRV-125,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,934.5,672.84,Billed
+ENC-2026-00461,PT-17758,2026-08-31,Internal Medicine,PRV-110,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3450.0,1794.0,Billed
+ENC-2026-00462,PT-12365,2026-10-27,Cardiology,PRV-118,45378,Diagnostic Colonoscopy,Aetna,1757.5,1195.1,Billed
+ENC-2026-00463,PT-16824,2026-11-13,Gastroenterology,PRV-108,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-00464,PT-13331,2026-09-23,Cardiology,PRV-115,36415,Routine Venipuncture,UnitedHealthcare,36.75,25.72,Pending Payer
+ENC-2026-00465,PT-11514,2026-11-15,Internal Medicine,PRV-102,90834,Psychotherapy 45 Minutes,Medicaid,195.0,101.4,Billed
+ENC-2026-00466,PT-16179,2026-07-11,Cardiology,PRV-107,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00467,PT-19156,2026-08-25,Internal Medicine,PRV-111,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00468,PT-10251,2026-08-24,Internal Medicine,PRV-124,45378,Diagnostic Colonoscopy,Medicare Part B,1757.5,1142.38,Billed
+ENC-2026-00469,PT-17846,2026-09-01,Outpatient Lab,PRV-123,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00470,PT-16498,2026-08-31,Orthopedics,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00471,PT-16236,2026-10-28,Physical Therapy,PRV-112,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00472,PT-14285,2026-10-01,Gastroenterology,PRV-115,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,75.0,63.75,Billed
+ENC-2026-00473,PT-17692,2026-09-20,Internal Medicine,PRV-112,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1942.5,1398.6,Billed
+ENC-2026-00474,PT-16781,2026-07-12,Internal Medicine,PRV-124,71046,Chest X-Ray 2 Views,Medicare Part B,171.0,111.15,Billed
+ENC-2026-00475,PT-10265,2026-09-05,Outpatient Lab,PRV-119,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,78.75,55.12,Pending Payer
+ENC-2026-00476,PT-14836,2026-08-09,Orthopedics,PRV-108,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00477,PT-19335,2026-09-01,Outpatient Lab,PRV-121,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00478,PT-15530,2026-09-04,Gastroenterology,PRV-124,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Billed
+ENC-2026-00479,PT-18037,2026-10-26,Physical Therapy,PRV-112,99215,Office/Outpatient Visit Est - High,Medicare Part B,318.25,206.86,Billed
+ENC-2026-00480,PT-12293,2026-11-03,Outpatient Lab,PRV-121,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,318.25,222.77,Billed
+ENC-2026-00481,PT-18584,2026-07-09,Cardiology,PRV-122,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3450.0,1794.0,Billed
+ENC-2026-00482,PT-10104,2026-10-14,Physical Therapy,PRV-108,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00483,PT-12474,2026-07-03,Outpatient Lab,PRV-115,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-00484,PT-10990,2026-11-01,Gastroenterology,PRV-101,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00485,PT-18719,2026-10-14,Cardiology,PRV-117,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00486,PT-14501,2026-11-15,Cardiology,PRV-117,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Pending Payer
+ENC-2026-00487,PT-12937,2026-07-28,Cardiology,PRV-117,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00488,PT-13948,2026-08-19,Outpatient Lab,PRV-109,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00489,PT-14379,2026-10-10,Orthopedics,PRV-113,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-00490,PT-19256,2026-09-01,Internal Medicine,PRV-110,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00491,PT-10519,2026-07-24,Gastroenterology,PRV-113,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Pending Payer
+ENC-2026-00492,PT-10919,2026-07-03,Internal Medicine,PRV-103,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Billed
+ENC-2026-00493,PT-15427,2026-07-25,Outpatient Lab,PRV-102,45378,Diagnostic Colonoscopy,Aetna,1850.0,1258.0,Billed
+ENC-2026-00494,PT-13463,2026-10-30,Cardiology,PRV-103,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00495,PT-14593,2026-07-09,Orthopedics,PRV-101,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00496,PT-16525,2026-07-20,Internal Medicine,PRV-119,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00497,PT-19284,2026-10-08,Outpatient Lab,PRV-111,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00498,PT-12292,2026-07-21,Physical Therapy,PRV-112,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00499,PT-11600,2026-10-20,Cardiology,PRV-111,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,220.0,187.0,Billed
+ENC-2026-00500,PT-19758,2026-10-10,Orthopedics,PRV-101,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00501,PT-14478,2026-10-24,Internal Medicine,PRV-112,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00502,PT-16150,2026-10-19,Physical Therapy,PRV-119,99215,Office/Outpatient Visit Est - High,Aetna,351.75,239.19,Billed
+ENC-2026-00503,PT-16227,2026-07-22,Outpatient Lab,PRV-110,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-00504,PT-11204,2026-07-22,Internal Medicine,PRV-113,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,341.25,245.7,Billed
+ENC-2026-00505,PT-12527,2026-10-08,Orthopedics,PRV-104,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00506,PT-10085,2026-09-17,Orthopedics,PRV-125,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00507,PT-11674,2026-08-03,Internal Medicine,PRV-114,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00508,PT-19125,2026-11-09,Cardiology,PRV-101,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,845.5,608.76,Billed
+ENC-2026-00509,PT-15798,2026-07-24,Outpatient Lab,PRV-111,71046,Chest X-Ray 2 Views,Medicare Part B,189.0,122.85,Billed
+ENC-2026-00510,PT-10202,2026-09-13,Gastroenterology,PRV-125,93306,Echocardiography Transthoracic Complete,Self-Pay,890.0,756.5,Billed
+ENC-2026-00511,PT-19167,2026-09-01,Outpatient Lab,PRV-106,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-00512,PT-16237,2026-08-13,Orthopedics,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00513,PT-18079,2026-08-07,Internal Medicine,PRV-114,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,228.0,159.6,Billed
+ENC-2026-00514,PT-16899,2026-09-15,Cardiology,PRV-112,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00515,PT-14040,2026-11-04,Outpatient Lab,PRV-107,71046,Chest X-Ray 2 Views,Medicare Part B,189.0,122.85,Billed
+ENC-2026-00516,PT-11752,2026-08-04,Cardiology,PRV-113,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00517,PT-16224,2026-09-23,Orthopedics,PRV-114,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00518,PT-19738,2026-08-04,Orthopedics,PRV-120,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,341.25,245.7,Billed
+ENC-2026-00519,PT-13290,2026-10-31,Internal Medicine,PRV-113,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-00520,PT-18044,2026-09-01,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,Aetna,137.75,93.67,Pending Payer
+ENC-2026-00521,PT-15980,2026-07-30,Outpatient Lab,PRV-107,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00522,PT-18939,2026-08-16,Outpatient Lab,PRV-101,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00523,PT-17563,2026-08-23,Orthopedics,PRV-123,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00524,PT-16703,2026-11-05,Physical Therapy,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00525,PT-14139,2026-08-09,Gastroenterology,PRV-113,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00526,PT-19796,2026-10-31,Gastroenterology,PRV-118,71046,Chest X-Ray 2 Views,UnitedHealthcare,180.0,126.0,Billed
+ENC-2026-00527,PT-16853,2026-07-10,Orthopedics,PRV-123,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00528,PT-19729,2026-07-22,Internal Medicine,PRV-122,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00529,PT-15816,2026-08-12,Outpatient Lab,PRV-102,36415,Routine Venipuncture,Aetna,35.0,23.8,Billed
+ENC-2026-00530,PT-16547,2026-09-23,Gastroenterology,PRV-104,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00531,PT-11615,2026-09-05,Outpatient Lab,PRV-124,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,220.0,187.0,Billed
+ENC-2026-00532,PT-19142,2026-08-26,Orthopedics,PRV-113,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00533,PT-19643,2026-11-06,Orthopedics,PRV-101,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-00534,PT-11712,2026-09-14,Cardiology,PRV-104,93306,Echocardiography Transthoracic Complete,Medicare Part B,845.5,549.58,Billed
+ENC-2026-00535,PT-12321,2026-09-28,Orthopedics,PRV-115,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Billed
+ENC-2026-00536,PT-18537,2026-11-01,Gastroenterology,PRV-104,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00537,PT-17412,2026-09-20,Orthopedics,PRV-102,99214,Office/Outpatient Visit Est - Moderate,Aetna,252.0,171.36,Billed
+ENC-2026-00538,PT-11885,2026-07-06,Orthopedics,PRV-121,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3277.5,1704.3,Billed
+ENC-2026-00539,PT-12692,2026-09-01,Internal Medicine,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00540,PT-15422,2026-10-18,Internal Medicine,PRV-113,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00541,PT-13022,2026-08-17,Physical Therapy,PRV-114,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00542,PT-10478,2026-08-20,Outpatient Lab,PRV-114,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Pending Payer
+ENC-2026-00543,PT-10072,2026-08-24,Orthopedics,PRV-125,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-00544,PT-11025,2026-07-27,Outpatient Lab,PRV-106,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-00545,PT-15340,2026-08-20,Cardiology,PRV-109,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00546,PT-18019,2026-11-13,Orthopedics,PRV-120,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00547,PT-16431,2026-07-30,Orthopedics,PRV-115,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,152.25,106.57,Billed
+ENC-2026-00548,PT-14873,2026-07-22,Internal Medicine,PRV-111,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00549,PT-11916,2026-08-16,Physical Therapy,PRV-105,93000,Electrocardiogram (ECG) Complete,Medicare Part B,137.75,89.54,Billed
+ENC-2026-00550,PT-16364,2026-10-16,Internal Medicine,PRV-119,71046,Chest X-Ray 2 Views,Medicare Part B,171.0,111.15,Billed
+ENC-2026-00551,PT-16931,2026-08-17,Physical Therapy,PRV-118,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00552,PT-12838,2026-08-12,Orthopedics,PRV-105,80053,Comprehensive Metabolic Panel,Aetna,90.25,61.37,Billed
+ENC-2026-00553,PT-15154,2026-10-24,Cardiology,PRV-112,71046,Chest X-Ray 2 Views,BlueCross BlueShield,171.0,123.12,Billed
+ENC-2026-00554,PT-17939,2026-08-04,Gastroenterology,PRV-118,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,209.0,177.65,Pending Payer
+ENC-2026-00555,PT-16703,2026-11-03,Physical Therapy,PRV-115,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,845.5,608.76,Billed
+ENC-2026-00556,PT-12740,2026-07-22,Cardiology,PRV-125,71046,Chest X-Ray 2 Views,UnitedHealthcare,189.0,132.3,Billed
+ENC-2026-00557,PT-14785,2026-07-09,Internal Medicine,PRV-118,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,308.75,200.69,Billed
+ENC-2026-00558,PT-12755,2026-10-26,Physical Therapy,PRV-125,71046,Chest X-Ray 2 Views,UnitedHealthcare,189.0,132.3,Pending Payer
+ENC-2026-00559,PT-19006,2026-11-08,Outpatient Lab,PRV-104,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00560,PT-18898,2026-10-02,Cardiology,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,Medicaid,75.0,39.0,Billed
+ENC-2026-00561,PT-17231,2026-08-25,Cardiology,PRV-124,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00562,PT-14055,2026-09-15,Cardiology,PRV-115,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00563,PT-15711,2026-07-23,Cardiology,PRV-125,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00564,PT-19632,2026-09-28,Physical Therapy,PRV-120,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-00565,PT-17015,2026-08-12,Internal Medicine,PRV-107,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00566,PT-10972,2026-09-28,Orthopedics,PRV-120,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,78.75,51.19,Billed
+ENC-2026-00567,PT-14794,2026-09-13,Orthopedics,PRV-117,71046,Chest X-Ray 2 Views,Aetna,171.0,116.28,Billed
+ENC-2026-00568,PT-11560,2026-08-04,Gastroenterology,PRV-102,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Pending Payer
+ENC-2026-00569,PT-12078,2026-08-03,Internal Medicine,PRV-123,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00570,PT-14055,2026-10-09,Internal Medicine,PRV-119,80053,Comprehensive Metabolic Panel,Self-Pay,95.0,80.75,Pending Payer
+ENC-2026-00571,PT-16786,2026-10-05,Cardiology,PRV-121,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00572,PT-16600,2026-11-09,Orthopedics,PRV-123,90834,Psychotherapy 45 Minutes,Aetna,204.75,139.23,Billed
+ENC-2026-00573,PT-17449,2026-11-02,Outpatient Lab,PRV-101,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00574,PT-11526,2026-10-26,Physical Therapy,PRV-123,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00575,PT-11037,2026-11-14,Internal Medicine,PRV-114,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00576,PT-18105,2026-09-07,Orthopedics,PRV-111,93000,Electrocardiogram (ECG) Complete,Self-Pay,145.0,123.25,Billed
+ENC-2026-00577,PT-19468,2026-08-03,Gastroenterology,PRV-111,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00578,PT-10793,2026-07-12,Physical Therapy,PRV-115,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,240.0,204.0,Billed
+ENC-2026-00579,PT-12035,2026-08-10,Gastroenterology,PRV-101,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00580,PT-13314,2026-08-03,Physical Therapy,PRV-110,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00581,PT-14489,2026-07-24,Orthopedics,PRV-109,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00582,PT-16092,2026-08-12,Gastroenterology,PRV-121,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00583,PT-13836,2026-10-18,Cardiology,PRV-123,36415,Routine Venipuncture,Medicare Part B,36.75,23.89,Billed
+ENC-2026-00584,PT-10017,2026-08-24,Cardiology,PRV-105,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00585,PT-13705,2026-11-10,Gastroenterology,PRV-101,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00586,PT-15629,2026-07-31,Gastroenterology,PRV-123,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00587,PT-17826,2026-07-19,Gastroenterology,PRV-103,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00588,PT-11690,2026-09-19,Orthopedics,PRV-105,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,152.25,109.62,Billed
+ENC-2026-00589,PT-12181,2026-08-06,Outpatient Lab,PRV-119,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00590,PT-19999,2026-08-12,Orthopedics,PRV-124,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00591,PT-12480,2026-10-14,Physical Therapy,PRV-115,71046,Chest X-Ray 2 Views,Self-Pay,180.0,153.0,Billed
+ENC-2026-00592,PT-11420,2026-07-26,Cardiology,PRV-119,99215,Office/Outpatient Visit Est - High,Aetna,351.75,239.19,Billed
+ENC-2026-00593,PT-16291,2026-09-28,Orthopedics,PRV-105,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00594,PT-14537,2026-07-22,Outpatient Lab,PRV-120,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00595,PT-19954,2026-09-11,Physical Therapy,PRV-101,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00596,PT-14942,2026-08-22,Outpatient Lab,PRV-117,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00597,PT-14842,2026-07-14,Internal Medicine,PRV-116,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00598,PT-11847,2026-08-31,Physical Therapy,PRV-120,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00599,PT-18655,2026-07-04,Orthopedics,PRV-105,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00600,PT-19312,2026-10-16,Outpatient Lab,PRV-122,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00601,PT-17717,2026-07-19,Outpatient Lab,PRV-103,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00602,PT-14295,2026-08-25,Cardiology,PRV-113,99213,Office/Outpatient Visit Est - Low/Mod,Self-Pay,165.0,140.25,Billed
+ENC-2026-00603,PT-14693,2026-11-06,Gastroenterology,PRV-114,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-00604,PT-16590,2026-07-22,Outpatient Lab,PRV-118,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-00605,PT-12501,2026-09-10,Orthopedics,PRV-103,99214,Office/Outpatient Visit Est - Moderate,Aetna,252.0,171.36,Billed
+ENC-2026-00606,PT-13329,2026-08-09,Orthopedics,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,71.25,49.88,Billed
+ENC-2026-00607,PT-11083,2026-09-18,Gastroenterology,PRV-124,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,185.25,133.38,Billed
+ENC-2026-00608,PT-10948,2026-09-01,Gastroenterology,PRV-104,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00609,PT-19975,2026-07-15,Physical Therapy,PRV-124,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-00610,PT-11956,2026-07-04,Internal Medicine,PRV-123,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Billed
+ENC-2026-00611,PT-12684,2026-11-05,Outpatient Lab,PRV-117,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00612,PT-14247,2026-08-12,Internal Medicine,PRV-124,93000,Electrocardiogram (ECG) Complete,Medicare Part B,152.25,98.96,Billed
+ENC-2026-00613,PT-11934,2026-07-08,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,Aetna,137.75,93.67,Billed
+ENC-2026-00614,PT-14308,2026-07-20,Gastroenterology,PRV-117,80053,Comprehensive Metabolic Panel,Aetna,90.25,61.37,Billed
+ENC-2026-00615,PT-10908,2026-11-05,Outpatient Lab,PRV-106,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3277.5,2359.8,Billed
+ENC-2026-00616,PT-12577,2026-09-04,Cardiology,PRV-119,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00617,PT-11889,2026-08-28,Outpatient Lab,PRV-101,90834,Psychotherapy 45 Minutes,Aetna,204.75,139.23,Billed
+ENC-2026-00618,PT-10201,2026-09-01,Gastroenterology,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,173.25,112.61,Billed
+ENC-2026-00619,PT-12458,2026-08-15,Cardiology,PRV-118,45378,Diagnostic Colonoscopy,Medicare Part B,1942.5,1262.62,Billed
+ENC-2026-00620,PT-16870,2026-08-27,Internal Medicine,PRV-114,93000,Electrocardiogram (ECG) Complete,Medicare Part B,152.25,98.96,Billed
+ENC-2026-00621,PT-15241,2026-09-08,Cardiology,PRV-119,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3277.5,2359.8,Billed
+ENC-2026-00622,PT-11956,2026-11-06,Cardiology,PRV-106,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00623,PT-18450,2026-07-12,Cardiology,PRV-115,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,845.5,591.85,Billed
+ENC-2026-00624,PT-15362,2026-07-23,Gastroenterology,PRV-101,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,75.0,63.75,Billed
+ENC-2026-00625,PT-13287,2026-09-13,Orthopedics,PRV-124,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00626,PT-16033,2026-11-04,Internal Medicine,PRV-124,97110,Therapeutic Exercises (15 min),Medicare Part B,104.5,67.92,Billed
+ENC-2026-00627,PT-14016,2026-08-08,Gastroenterology,PRV-101,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,156.75,109.72,Billed
+ENC-2026-00628,PT-18872,2026-09-27,Physical Therapy,PRV-101,36415,Routine Venipuncture,Medicaid,35.0,18.2,Pending Payer
+ENC-2026-00629,PT-10023,2026-10-05,Physical Therapy,PRV-124,29881,Knee Arthroscopy/Meniscectomy,Aetna,3622.5,2463.3,Billed
+ENC-2026-00630,PT-11703,2026-08-22,Internal Medicine,PRV-114,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Pending Payer
+ENC-2026-00631,PT-10981,2026-08-06,Orthopedics,PRV-103,90834,Psychotherapy 45 Minutes,Self-Pay,195.0,165.75,Billed
+ENC-2026-00632,PT-13792,2026-11-11,Physical Therapy,PRV-112,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00633,PT-11391,2026-07-25,Internal Medicine,PRV-121,85025,Complete Blood Count (CBC) w/ Diff,Aetna,78.75,53.55,Billed
+ENC-2026-00634,PT-19697,2026-07-16,Physical Therapy,PRV-105,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-00635,PT-14778,2026-09-05,Orthopedics,PRV-113,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-00636,PT-15345,2026-09-20,Orthopedics,PRV-108,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00637,PT-13321,2026-08-04,Outpatient Lab,PRV-104,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-00638,PT-11731,2026-08-12,Gastroenterology,PRV-111,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00639,PT-11978,2026-11-15,Internal Medicine,PRV-115,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,137.75,99.18,Billed
+ENC-2026-00640,PT-17591,2026-09-06,Cardiology,PRV-103,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00641,PT-19884,2026-07-11,Orthopedics,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,209.0,146.3,Billed
+ENC-2026-00642,PT-14066,2026-09-30,Outpatient Lab,PRV-102,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00643,PT-14262,2026-08-14,Gastroenterology,PRV-115,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,173.25,112.61,Billed
+ENC-2026-00644,PT-19013,2026-09-02,Gastroenterology,PRV-104,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-00645,PT-11989,2026-07-04,Internal Medicine,PRV-105,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00646,PT-16563,2026-10-04,Physical Therapy,PRV-121,36415,Routine Venipuncture,Aetna,36.75,24.99,Billed
+ENC-2026-00647,PT-19540,2026-09-05,Cardiology,PRV-101,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00648,PT-13239,2026-10-22,Internal Medicine,PRV-103,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00649,PT-12007,2026-07-11,Cardiology,PRV-106,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00650,PT-17096,2026-10-10,Cardiology,PRV-113,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00651,PT-16990,2026-08-14,Internal Medicine,PRV-106,93000,Electrocardiogram (ECG) Complete,Medicare Part B,152.25,98.96,Billed
+ENC-2026-00652,PT-17307,2026-08-08,Outpatient Lab,PRV-120,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Billed
+ENC-2026-00653,PT-14026,2026-09-14,Gastroenterology,PRV-118,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,90.25,64.98,Billed
+ENC-2026-00654,PT-10999,2026-07-23,Gastroenterology,PRV-105,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-00655,PT-13267,2026-11-12,Physical Therapy,PRV-118,99203,Office/Outpatient Visit New - Low/Mod,Medicaid,231.0,120.12,Billed
+ENC-2026-00656,PT-16266,2026-09-30,Outpatient Lab,PRV-116,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00657,PT-19267,2026-11-06,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00658,PT-10427,2026-09-20,Internal Medicine,PRV-101,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Pending Payer
+ENC-2026-00659,PT-10959,2026-10-29,Orthopedics,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,78.75,51.19,Billed
+ENC-2026-00660,PT-13813,2026-08-10,Internal Medicine,PRV-122,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00661,PT-14366,2026-11-14,Physical Therapy,PRV-102,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00662,PT-19432,2026-10-08,Internal Medicine,PRV-106,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,152.25,109.62,Billed
+ENC-2026-00663,PT-19707,2026-09-20,Physical Therapy,PRV-123,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00664,PT-19692,2026-07-08,Physical Therapy,PRV-112,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00665,PT-19225,2026-08-18,Gastroenterology,PRV-118,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3450.0,1794.0,Billed
+ENC-2026-00666,PT-12876,2026-11-03,Cardiology,PRV-102,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00667,PT-19857,2026-08-26,Outpatient Lab,PRV-116,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,156.75,106.59,Billed
+ENC-2026-00668,PT-13300,2026-08-03,Physical Therapy,PRV-106,93000,Electrocardiogram (ECG) Complete,Medicare Part B,137.75,89.54,Billed
+ENC-2026-00669,PT-10975,2026-07-06,Outpatient Lab,PRV-123,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-00670,PT-11817,2026-11-12,Orthopedics,PRV-103,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00671,PT-19601,2026-07-26,Orthopedics,PRV-111,93000,Electrocardiogram (ECG) Complete,Aetna,137.75,93.67,Billed
+ENC-2026-00672,PT-12580,2026-10-20,Physical Therapy,PRV-116,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00673,PT-15198,2026-08-14,Outpatient Lab,PRV-123,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Billed
+ENC-2026-00674,PT-15846,2026-08-27,Outpatient Lab,PRV-106,36415,Routine Venipuncture,Medicaid,36.75,19.11,Billed
+ENC-2026-00675,PT-15026,2026-09-14,Internal Medicine,PRV-124,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00676,PT-19385,2026-10-09,Outpatient Lab,PRV-102,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3622.5,1883.7,Billed
+ENC-2026-00677,PT-19869,2026-09-20,Outpatient Lab,PRV-108,45378,Diagnostic Colonoscopy,Self-Pay,1942.5,1651.12,Billed
+ENC-2026-00678,PT-18129,2026-08-06,Physical Therapy,PRV-103,93000,Electrocardiogram (ECG) Complete,Medicare Part B,152.25,98.96,Billed
+ENC-2026-00679,PT-15682,2026-09-20,Physical Therapy,PRV-103,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-00680,PT-15500,2026-10-23,Orthopedics,PRV-107,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,156.75,112.86,Billed
+ENC-2026-00681,PT-11110,2026-09-28,Cardiology,PRV-124,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,308.75,200.69,Billed
+ENC-2026-00682,PT-16323,2026-10-21,Gastroenterology,PRV-106,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Pending Payer
+ENC-2026-00683,PT-18078,2026-10-05,Outpatient Lab,PRV-113,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00684,PT-17855,2026-08-27,Gastroenterology,PRV-103,99215,Office/Outpatient Visit Est - High,Aetna,318.25,216.41,Billed
+ENC-2026-00685,PT-15221,2026-09-05,Cardiology,PRV-111,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00686,PT-16151,2026-08-11,Cardiology,PRV-118,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00687,PT-15536,2026-11-01,Cardiology,PRV-114,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00688,PT-12703,2026-10-20,Cardiology,PRV-104,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00689,PT-13367,2026-08-18,Physical Therapy,PRV-118,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,845.5,608.76,Billed
+ENC-2026-00690,PT-18849,2026-09-06,Orthopedics,PRV-110,36415,Routine Venipuncture,Medicaid,36.75,19.11,Billed
+ENC-2026-00691,PT-16437,2026-11-03,Cardiology,PRV-112,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00692,PT-17005,2026-07-23,Physical Therapy,PRV-121,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00693,PT-17869,2026-08-21,Cardiology,PRV-107,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00694,PT-14781,2026-07-21,Cardiology,PRV-110,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-00695,PT-17715,2026-11-03,Physical Therapy,PRV-109,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00696,PT-18914,2026-10-08,Orthopedics,PRV-113,99215,Office/Outpatient Visit Est - High,Self-Pay,335.0,284.75,Billed
+ENC-2026-00697,PT-13056,2026-10-23,Orthopedics,PRV-115,99213,Office/Outpatient Visit Est - Low/Mod,Self-Pay,165.0,140.25,Billed
+ENC-2026-00698,PT-14400,2026-07-16,Physical Therapy,PRV-122,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00699,PT-11404,2026-09-27,Outpatient Lab,PRV-114,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00700,PT-10999,2026-10-08,Outpatient Lab,PRV-114,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3622.5,2535.75,Billed
+ENC-2026-00701,PT-17779,2026-08-30,Orthopedics,PRV-103,80053,Comprehensive Metabolic Panel,UnitedHealthcare,90.25,63.18,Billed
+ENC-2026-00702,PT-10568,2026-11-06,Outpatient Lab,PRV-119,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00703,PT-12415,2026-07-31,Gastroenterology,PRV-106,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00704,PT-13471,2026-08-19,Cardiology,PRV-114,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00705,PT-13308,2026-08-07,Outpatient Lab,PRV-109,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-00706,PT-11097,2026-07-23,Outpatient Lab,PRV-113,93306,Echocardiography Transthoracic Complete,Aetna,845.5,574.94,Billed
+ENC-2026-00707,PT-15343,2026-09-09,Gastroenterology,PRV-101,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Pending Payer
+ENC-2026-00708,PT-11843,2026-10-15,Internal Medicine,PRV-119,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,318.25,222.77,Billed
+ENC-2026-00709,PT-19546,2026-07-26,Cardiology,PRV-119,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00710,PT-14687,2026-11-15,Orthopedics,PRV-114,45378,Diagnostic Colonoscopy,Medicaid,1850.0,962.0,Billed
+ENC-2026-00711,PT-16275,2026-11-02,Outpatient Lab,PRV-116,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00712,PT-12821,2026-09-09,Internal Medicine,PRV-120,93306,Echocardiography Transthoracic Complete,Medicaid,934.5,485.94,Billed
+ENC-2026-00713,PT-16581,2026-07-10,Orthopedics,PRV-123,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00714,PT-10807,2026-10-30,Orthopedics,PRV-112,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00715,PT-15535,2026-09-16,Orthopedics,PRV-116,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00716,PT-11609,2026-08-28,Orthopedics,PRV-124,99215,Office/Outpatient Visit Est - High,Medicare Part B,351.75,228.64,Billed
+ENC-2026-00717,PT-15257,2026-09-07,Gastroenterology,PRV-120,90834,Psychotherapy 45 Minutes,Self-Pay,204.75,174.04,Billed
+ENC-2026-00718,PT-11462,2026-08-18,Internal Medicine,PRV-114,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00719,PT-17937,2026-11-10,Orthopedics,PRV-102,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00720,PT-12604,2026-07-17,Physical Therapy,PRV-117,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00721,PT-12222,2026-11-12,Outpatient Lab,PRV-101,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00722,PT-13158,2026-08-21,Cardiology,PRV-108,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00723,PT-17478,2026-07-13,Orthopedics,PRV-123,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00724,PT-17605,2026-11-07,Physical Therapy,PRV-104,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00725,PT-10500,2026-08-31,Gastroenterology,PRV-120,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Pending Payer
+ENC-2026-00726,PT-12909,2026-10-30,Outpatient Lab,PRV-112,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00727,PT-12679,2026-09-05,Physical Therapy,PRV-103,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00728,PT-10449,2026-10-07,Internal Medicine,PRV-119,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00729,PT-13626,2026-08-27,Internal Medicine,PRV-109,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00730,PT-16709,2026-11-09,Physical Therapy,PRV-101,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Billed
+ENC-2026-00731,PT-12837,2026-07-03,Orthopedics,PRV-120,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-00732,PT-14511,2026-10-17,Gastroenterology,PRV-112,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00733,PT-14128,2026-08-25,Orthopedics,PRV-122,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00734,PT-16506,2026-07-27,Outpatient Lab,PRV-122,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Billed
+ENC-2026-00735,PT-19728,2026-09-11,Physical Therapy,PRV-104,99204,Office/Outpatient Visit New - Moderate,Aetna,308.75,209.95,Billed
+ENC-2026-00736,PT-11045,2026-09-25,Physical Therapy,PRV-111,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-00737,PT-14278,2026-09-15,Internal Medicine,PRV-117,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,231.0,150.15,Billed
+ENC-2026-00738,PT-10930,2026-10-12,Orthopedics,PRV-122,36415,Routine Venipuncture,Medicaid,36.75,19.11,Billed
+ENC-2026-00739,PT-10417,2026-11-05,Orthopedics,PRV-114,99204,Office/Outpatient Visit New - Moderate,Self-Pay,325.0,276.25,Billed
+ENC-2026-00740,PT-16361,2026-07-10,Physical Therapy,PRV-119,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00741,PT-15622,2026-08-26,Outpatient Lab,PRV-121,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00742,PT-15873,2026-11-07,Internal Medicine,PRV-122,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,341.25,245.7,Billed
+ENC-2026-00743,PT-12967,2026-09-14,Gastroenterology,PRV-105,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00744,PT-19159,2026-08-16,Orthopedics,PRV-121,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00745,PT-13641,2026-09-29,Physical Therapy,PRV-110,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-00746,PT-15428,2026-10-04,Outpatient Lab,PRV-110,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00747,PT-11929,2026-10-29,Physical Therapy,PRV-119,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Billed
+ENC-2026-00748,PT-11166,2026-10-29,Internal Medicine,PRV-117,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-00749,PT-16253,2026-11-13,Gastroenterology,PRV-102,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00750,PT-12250,2026-08-21,Gastroenterology,PRV-119,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,152.25,109.62,Billed
+ENC-2026-00751,PT-12346,2026-09-19,Physical Therapy,PRV-106,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3622.5,2535.75,Billed
+ENC-2026-00752,PT-17988,2026-09-24,Internal Medicine,PRV-111,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-00753,PT-10950,2026-07-02,Orthopedics,PRV-107,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-00754,PT-19441,2026-08-10,Cardiology,PRV-105,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-00755,PT-17105,2026-10-18,Gastroenterology,PRV-116,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-00756,PT-10076,2026-07-10,Internal Medicine,PRV-124,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00757,PT-10230,2026-09-21,Outpatient Lab,PRV-107,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00758,PT-10067,2026-09-02,Physical Therapy,PRV-112,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,209.0,146.3,Billed
+ENC-2026-00759,PT-16284,2026-11-06,Orthopedics,PRV-106,71046,Chest X-Ray 2 Views,UnitedHealthcare,189.0,132.3,Billed
+ENC-2026-00760,PT-10749,2026-09-15,Gastroenterology,PRV-124,99204,Office/Outpatient Visit New - Moderate,Self-Pay,308.75,262.44,Billed
+ENC-2026-00761,PT-19770,2026-11-12,Gastroenterology,PRV-122,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-00762,PT-15615,2026-11-03,Internal Medicine,PRV-106,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00763,PT-13742,2026-08-27,Internal Medicine,PRV-107,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-00764,PT-10359,2026-11-07,Cardiology,PRV-112,99215,Office/Outpatient Visit Est - High,Medicare Part B,318.25,206.86,Billed
+ENC-2026-00765,PT-10612,2026-10-05,Physical Therapy,PRV-109,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00766,PT-10796,2026-07-13,Cardiology,PRV-121,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-00767,PT-10790,2026-07-30,Gastroenterology,PRV-113,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,934.5,654.15,Billed
+ENC-2026-00768,PT-18966,2026-09-03,Physical Therapy,PRV-105,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00769,PT-14933,2026-10-16,Cardiology,PRV-122,36415,Routine Venipuncture,Self-Pay,36.75,31.24,Billed
+ENC-2026-00770,PT-14423,2026-08-05,Cardiology,PRV-117,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00771,PT-11928,2026-09-11,Cardiology,PRV-116,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-00772,PT-14308,2026-11-11,Orthopedics,PRV-123,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-00773,PT-14839,2026-08-11,Outpatient Lab,PRV-116,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-00774,PT-17875,2026-09-23,Cardiology,PRV-101,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,231.0,150.15,Billed
+ENC-2026-00775,PT-11458,2026-07-29,Outpatient Lab,PRV-122,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3277.5,2130.38,Billed
+ENC-2026-00776,PT-12443,2026-07-24,Outpatient Lab,PRV-103,97110,Therapeutic Exercises (15 min),Medicare Part B,115.5,75.08,Billed
+ENC-2026-00777,PT-11659,2026-09-04,Internal Medicine,PRV-115,36415,Routine Venipuncture,Medicare Part B,36.75,23.89,Billed
+ENC-2026-00778,PT-14327,2026-10-27,Cardiology,PRV-106,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Billed
+ENC-2026-00779,PT-14760,2026-10-01,Physical Therapy,PRV-111,97110,Therapeutic Exercises (15 min),Aetna,115.5,78.54,Billed
+ENC-2026-00780,PT-11898,2026-07-25,Cardiology,PRV-101,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00781,PT-12793,2026-09-23,Gastroenterology,PRV-120,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00782,PT-11522,2026-10-04,Orthopedics,PRV-106,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-00783,PT-16566,2026-10-11,Orthopedics,PRV-113,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00784,PT-17835,2026-10-16,Internal Medicine,PRV-104,36415,Routine Venipuncture,Self-Pay,36.75,31.24,Billed
+ENC-2026-00785,PT-10960,2026-08-10,Gastroenterology,PRV-119,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,240.0,204.0,Billed
+ENC-2026-00786,PT-19321,2026-10-21,Outpatient Lab,PRV-113,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00787,PT-10472,2026-08-03,Gastroenterology,PRV-104,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00788,PT-17220,2026-07-12,Orthopedics,PRV-121,99214,Office/Outpatient Visit Est - Moderate,Medicaid,240.0,124.8,Billed
+ENC-2026-00789,PT-18598,2026-08-27,Orthopedics,PRV-117,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00790,PT-11560,2026-10-19,Physical Therapy,PRV-108,36415,Routine Venipuncture,Aetna,36.75,24.99,Billed
+ENC-2026-00791,PT-15664,2026-10-07,Outpatient Lab,PRV-120,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00792,PT-10190,2026-08-10,Gastroenterology,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00793,PT-11226,2026-11-03,Internal Medicine,PRV-111,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00794,PT-10824,2026-11-07,Outpatient Lab,PRV-121,99203,Office/Outpatient Visit New - Low/Mod,Medicaid,209.0,108.68,Billed
+ENC-2026-00795,PT-16607,2026-08-30,Gastroenterology,PRV-115,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-00796,PT-18166,2026-10-23,Cardiology,PRV-116,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00797,PT-10291,2026-07-27,Gastroenterology,PRV-102,93306,Echocardiography Transthoracic Complete,Aetna,934.5,635.46,Billed
+ENC-2026-00798,PT-18996,2026-07-01,Cardiology,PRV-120,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-00799,PT-14990,2026-11-08,Internal Medicine,PRV-121,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00800,PT-15584,2026-10-02,Cardiology,PRV-108,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-00801,PT-19829,2026-10-30,Physical Therapy,PRV-112,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-00802,PT-17414,2026-07-30,Physical Therapy,PRV-108,99214,Office/Outpatient Visit Est - Moderate,Aetna,228.0,155.04,Billed
+ENC-2026-00803,PT-15592,2026-09-29,Physical Therapy,PRV-110,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-00804,PT-18552,2026-10-04,Cardiology,PRV-102,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Billed
+ENC-2026-00805,PT-18067,2026-08-05,Physical Therapy,PRV-124,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00806,PT-16704,2026-07-28,Outpatient Lab,PRV-107,99204,Office/Outpatient Visit New - Moderate,Self-Pay,308.75,262.44,Billed
+ENC-2026-00807,PT-11978,2026-10-09,Gastroenterology,PRV-107,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00808,PT-15536,2026-07-28,Gastroenterology,PRV-102,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00809,PT-17381,2026-10-26,Outpatient Lab,PRV-117,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00810,PT-18172,2026-07-02,Physical Therapy,PRV-102,85025,Complete Blood Count (CBC) w/ Diff,Medicaid,78.75,40.95,Billed
+ENC-2026-00811,PT-17091,2026-11-01,Outpatient Lab,PRV-125,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00812,PT-19479,2026-08-14,Internal Medicine,PRV-104,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00813,PT-19839,2026-09-21,Gastroenterology,PRV-114,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00814,PT-14067,2026-09-09,Orthopedics,PRV-110,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00815,PT-12263,2026-10-14,Physical Therapy,PRV-124,71046,Chest X-Ray 2 Views,UnitedHealthcare,180.0,126.0,Billed
+ENC-2026-00816,PT-14897,2026-09-19,Physical Therapy,PRV-118,90834,Psychotherapy 45 Minutes,UnitedHealthcare,204.75,143.32,Billed
+ENC-2026-00817,PT-13560,2026-08-21,Outpatient Lab,PRV-123,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,231.0,150.15,Billed
+ENC-2026-00818,PT-15657,2026-08-03,Physical Therapy,PRV-106,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,204.75,147.42,Pending Payer
+ENC-2026-00819,PT-11890,2026-09-29,Gastroenterology,PRV-119,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00820,PT-16839,2026-11-14,Gastroenterology,PRV-101,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-00821,PT-10414,2026-10-06,Cardiology,PRV-122,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00822,PT-13275,2026-09-07,Internal Medicine,PRV-110,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00823,PT-14105,2026-08-07,Cardiology,PRV-123,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-00824,PT-18866,2026-07-09,Gastroenterology,PRV-104,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00825,PT-19205,2026-08-27,Physical Therapy,PRV-118,90834,Psychotherapy 45 Minutes,Medicaid,185.25,96.33,Billed
+ENC-2026-00826,PT-14712,2026-07-13,Gastroenterology,PRV-113,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00827,PT-15122,2026-07-14,Physical Therapy,PRV-109,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,173.25,121.28,Billed
+ENC-2026-00828,PT-13695,2026-10-03,Outpatient Lab,PRV-118,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00829,PT-13170,2026-09-14,Internal Medicine,PRV-122,80053,Comprehensive Metabolic Panel,UnitedHealthcare,99.75,69.82,Billed
+ENC-2026-00830,PT-13063,2026-08-14,Outpatient Lab,PRV-104,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00831,PT-17020,2026-09-10,Orthopedics,PRV-105,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00832,PT-19568,2026-09-04,Orthopedics,PRV-115,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,156.75,109.72,Billed
+ENC-2026-00833,PT-12536,2026-07-11,Orthopedics,PRV-120,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00834,PT-14934,2026-11-03,Outpatient Lab,PRV-118,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Pending Payer
+ENC-2026-00835,PT-11194,2026-09-20,Internal Medicine,PRV-106,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,78.75,66.94,Billed
+ENC-2026-00836,PT-11117,2026-11-07,Gastroenterology,PRV-118,99215,Office/Outpatient Visit Est - High,Medicaid,351.75,182.91,Billed
+ENC-2026-00837,PT-16609,2026-07-24,Internal Medicine,PRV-107,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Pending Payer
+ENC-2026-00838,PT-15424,2026-10-01,Internal Medicine,PRV-125,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Pending Payer
+ENC-2026-00839,PT-19196,2026-07-03,Physical Therapy,PRV-112,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-00840,PT-13937,2026-09-01,Physical Therapy,PRV-111,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00841,PT-11857,2026-10-07,Outpatient Lab,PRV-124,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Pending Payer
+ENC-2026-00842,PT-10404,2026-11-10,Orthopedics,PRV-117,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3277.5,2130.38,Billed
+ENC-2026-00843,PT-17300,2026-11-02,Orthopedics,PRV-121,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,173.25,117.81,Billed
+ENC-2026-00844,PT-15248,2026-11-09,Cardiology,PRV-106,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,252.0,163.8,Billed
+ENC-2026-00845,PT-18736,2026-07-02,Cardiology,PRV-107,36415,Routine Venipuncture,Medicaid,35.0,18.2,Billed
+ENC-2026-00846,PT-13492,2026-10-17,Cardiology,PRV-107,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3277.5,2359.8,Billed
+ENC-2026-00847,PT-17130,2026-07-19,Physical Therapy,PRV-105,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,185.25,133.38,Billed
+ENC-2026-00848,PT-15434,2026-07-10,Cardiology,PRV-102,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-00849,PT-14127,2026-07-19,Internal Medicine,PRV-109,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00850,PT-16357,2026-10-24,Gastroenterology,PRV-114,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00851,PT-10276,2026-10-08,Cardiology,PRV-118,36415,Routine Venipuncture,BlueCross BlueShield,36.75,26.46,Billed
+ENC-2026-00852,PT-11036,2026-07-12,Cardiology,PRV-112,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-00853,PT-11738,2026-09-13,Physical Therapy,PRV-110,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00854,PT-11417,2026-09-11,Gastroenterology,PRV-113,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-00855,PT-10504,2026-10-30,Outpatient Lab,PRV-108,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-00856,PT-16406,2026-09-14,Internal Medicine,PRV-110,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Pending Payer
+ENC-2026-00857,PT-10182,2026-08-06,Cardiology,PRV-101,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,252.0,176.4,Billed
+ENC-2026-00858,PT-19775,2026-10-09,Outpatient Lab,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00859,PT-13441,2026-09-27,Gastroenterology,PRV-121,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-00860,PT-13014,2026-08-26,Orthopedics,PRV-107,71046,Chest X-Ray 2 Views,UnitedHealthcare,180.0,126.0,Billed
+ENC-2026-00861,PT-12971,2026-07-14,Outpatient Lab,PRV-115,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00862,PT-19005,2026-07-19,Physical Therapy,PRV-103,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-00863,PT-11608,2026-08-20,Outpatient Lab,PRV-116,90834,Psychotherapy 45 Minutes,Medicare Part B,204.75,133.09,Billed
+ENC-2026-00864,PT-15851,2026-08-02,Physical Therapy,PRV-108,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-00865,PT-14671,2026-07-18,Internal Medicine,PRV-111,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00866,PT-17383,2026-09-23,Physical Therapy,PRV-110,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00867,PT-19266,2026-10-02,Orthopedics,PRV-114,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-00868,PT-14033,2026-08-26,Physical Therapy,PRV-121,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00869,PT-14533,2026-10-01,Physical Therapy,PRV-124,99215,Office/Outpatient Visit Est - High,Medicare Part B,351.75,228.64,Billed
+ENC-2026-00870,PT-17863,2026-10-27,Orthopedics,PRV-125,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-00871,PT-19038,2026-07-28,Physical Therapy,PRV-120,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-00872,PT-14597,2026-08-05,Outpatient Lab,PRV-107,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00873,PT-11235,2026-07-05,Outpatient Lab,PRV-121,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3622.5,2535.75,Billed
+ENC-2026-00874,PT-19533,2026-10-12,Outpatient Lab,PRV-107,97110,Therapeutic Exercises (15 min),Self-Pay,110.0,93.5,Billed
+ENC-2026-00875,PT-19037,2026-09-05,Outpatient Lab,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,71.25,60.56,Billed
+ENC-2026-00876,PT-12435,2026-10-02,Internal Medicine,PRV-125,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00877,PT-14767,2026-08-04,Outpatient Lab,PRV-117,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00878,PT-16500,2026-10-02,Cardiology,PRV-122,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00879,PT-12717,2026-11-09,Gastroenterology,PRV-106,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-00880,PT-19270,2026-08-07,Physical Therapy,PRV-116,90834,Psychotherapy 45 Minutes,UnitedHealthcare,204.75,143.32,Billed
+ENC-2026-00881,PT-10662,2026-08-26,Gastroenterology,PRV-108,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00882,PT-14331,2026-10-03,Cardiology,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00883,PT-18485,2026-10-01,Gastroenterology,PRV-115,93306,Echocardiography Transthoracic Complete,Medicaid,890.0,462.8,Billed
+ENC-2026-00884,PT-10653,2026-09-21,Physical Therapy,PRV-117,99214,Office/Outpatient Visit Est - Moderate,Self-Pay,240.0,204.0,Billed
+ENC-2026-00885,PT-14480,2026-09-06,Outpatient Lab,PRV-119,71046,Chest X-Ray 2 Views,Medicaid,171.0,88.92,Billed
+ENC-2026-00886,PT-16171,2026-10-05,Outpatient Lab,PRV-121,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-00887,PT-18465,2026-09-03,Internal Medicine,PRV-117,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-00888,PT-15781,2026-09-27,Gastroenterology,PRV-120,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00889,PT-18222,2026-08-05,Internal Medicine,PRV-108,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-00890,PT-18430,2026-09-10,Internal Medicine,PRV-106,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-00891,PT-15934,2026-07-31,Internal Medicine,PRV-114,36415,Routine Venipuncture,Medicare Part B,36.75,23.89,Billed
+ENC-2026-00892,PT-17889,2026-10-31,Internal Medicine,PRV-119,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-00893,PT-16732,2026-07-06,Cardiology,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,231.0,166.32,Billed
+ENC-2026-00894,PT-19705,2026-08-11,Physical Therapy,PRV-117,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00895,PT-19376,2026-08-07,Internal Medicine,PRV-109,99213,Office/Outpatient Visit Est - Low/Mod,Medicaid,165.0,85.8,Billed
+ENC-2026-00896,PT-18464,2026-10-12,Outpatient Lab,PRV-121,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00897,PT-14644,2026-07-22,Gastroenterology,PRV-120,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,220.0,187.0,Billed
+ENC-2026-00898,PT-17891,2026-08-13,Gastroenterology,PRV-120,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-00899,PT-19546,2026-08-16,Physical Therapy,PRV-117,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00900,PT-12747,2026-09-26,Gastroenterology,PRV-120,45378,Diagnostic Colonoscopy,Aetna,1850.0,1258.0,Billed
+ENC-2026-00901,PT-11127,2026-08-28,Gastroenterology,PRV-105,93306,Echocardiography Transthoracic Complete,Medicare Part B,845.5,549.58,Billed
+ENC-2026-00902,PT-10271,2026-08-21,Outpatient Lab,PRV-122,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00903,PT-19920,2026-07-25,Gastroenterology,PRV-120,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-00904,PT-18706,2026-11-06,Cardiology,PRV-103,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00905,PT-12135,2026-07-01,Physical Therapy,PRV-121,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00906,PT-18553,2026-10-16,Cardiology,PRV-123,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,137.75,96.42,Billed
+ENC-2026-00907,PT-17028,2026-08-28,Gastroenterology,PRV-125,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00908,PT-19439,2026-07-26,Internal Medicine,PRV-109,93306,Echocardiography Transthoracic Complete,Medicare Part B,845.5,549.58,Billed
+ENC-2026-00909,PT-11373,2026-09-11,Outpatient Lab,PRV-114,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-00910,PT-13096,2026-07-02,Physical Therapy,PRV-101,90834,Psychotherapy 45 Minutes,Medicaid,195.0,101.4,Billed
+ENC-2026-00911,PT-18561,2026-07-31,Cardiology,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,71.25,51.3,Billed
+ENC-2026-00912,PT-13365,2026-09-19,Orthopedics,PRV-104,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,934.5,654.15,Billed
+ENC-2026-00913,PT-16980,2026-09-03,Outpatient Lab,PRV-114,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-00914,PT-15990,2026-09-09,Gastroenterology,PRV-125,36415,Routine Venipuncture,Aetna,35.0,23.8,Billed
+ENC-2026-00915,PT-16770,2026-11-01,Orthopedics,PRV-118,99215,Office/Outpatient Visit Est - High,Aetna,318.25,216.41,Billed
+ENC-2026-00916,PT-17925,2026-09-03,Outpatient Lab,PRV-112,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00917,PT-16522,2026-08-05,Physical Therapy,PRV-104,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3622.5,2354.62,Billed
+ENC-2026-00918,PT-13764,2026-10-23,Physical Therapy,PRV-106,97110,Therapeutic Exercises (15 min),Aetna,104.5,71.06,Billed
+ENC-2026-00919,PT-13513,2026-11-08,Orthopedics,PRV-118,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,934.5,654.15,Billed
+ENC-2026-00920,PT-10852,2026-08-11,Physical Therapy,PRV-101,93306,Echocardiography Transthoracic Complete,Medicare Part B,845.5,549.58,Billed
+ENC-2026-00921,PT-12381,2026-10-29,Outpatient Lab,PRV-114,45378,Diagnostic Colonoscopy,Self-Pay,1942.5,1651.12,Billed
+ENC-2026-00922,PT-11049,2026-09-06,Orthopedics,PRV-103,99203,Office/Outpatient Visit New - Low/Mod,Aetna,231.0,157.08,Billed
+ENC-2026-00923,PT-16296,2026-10-11,Physical Therapy,PRV-117,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-00924,PT-19788,2026-07-15,Internal Medicine,PRV-121,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00925,PT-17192,2026-07-03,Physical Therapy,PRV-117,99203,Office/Outpatient Visit New - Low/Mod,Self-Pay,220.0,187.0,Billed
+ENC-2026-00926,PT-13190,2026-07-09,Outpatient Lab,PRV-117,97110,Therapeutic Exercises (15 min),UnitedHealthcare,104.5,73.15,Billed
+ENC-2026-00927,PT-13795,2026-08-13,Cardiology,PRV-112,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00928,PT-10004,2026-08-10,Orthopedics,PRV-125,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-00929,PT-15785,2026-10-10,Outpatient Lab,PRV-107,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-00930,PT-10251,2026-07-18,Cardiology,PRV-118,45378,Diagnostic Colonoscopy,Self-Pay,1942.5,1651.12,Billed
+ENC-2026-00931,PT-19160,2026-09-28,Orthopedics,PRV-108,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,137.75,96.42,Billed
+ENC-2026-00932,PT-17450,2026-10-12,Cardiology,PRV-109,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00933,PT-18294,2026-07-28,Cardiology,PRV-117,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00934,PT-15570,2026-07-30,Outpatient Lab,PRV-109,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-00935,PT-19419,2026-09-03,Gastroenterology,PRV-113,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Pending Payer
+ENC-2026-00936,PT-13985,2026-09-25,Gastroenterology,PRV-122,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,104.5,75.24,Billed
+ENC-2026-00937,PT-19614,2026-07-08,Cardiology,PRV-109,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-00938,PT-16269,2026-08-26,Physical Therapy,PRV-108,36415,Routine Venipuncture,UnitedHealthcare,36.75,25.72,Billed
+ENC-2026-00939,PT-16757,2026-09-29,Outpatient Lab,PRV-101,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-00940,PT-14314,2026-09-02,Cardiology,PRV-113,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-00941,PT-15603,2026-07-20,Internal Medicine,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-00942,PT-15792,2026-08-25,Outpatient Lab,PRV-109,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-00943,PT-13115,2026-11-05,Internal Medicine,PRV-108,90834,Psychotherapy 45 Minutes,Aetna,185.25,125.97,Billed
+ENC-2026-00944,PT-13965,2026-09-06,Internal Medicine,PRV-107,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-00945,PT-15833,2026-08-09,Cardiology,PRV-104,97110,Therapeutic Exercises (15 min),Self-Pay,104.5,88.82,Billed
+ENC-2026-00946,PT-18071,2026-07-02,Outpatient Lab,PRV-102,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00947,PT-15167,2026-11-04,Outpatient Lab,PRV-109,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00948,PT-12996,2026-11-08,Gastroenterology,PRV-108,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00949,PT-12101,2026-07-14,Gastroenterology,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00950,PT-18232,2026-09-27,Physical Therapy,PRV-125,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-00951,PT-17490,2026-07-31,Outpatient Lab,PRV-115,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00952,PT-10137,2026-07-04,Internal Medicine,PRV-113,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-00953,PT-11650,2026-09-22,Outpatient Lab,PRV-109,93000,Electrocardiogram (ECG) Complete,Aetna,137.75,93.67,Billed
+ENC-2026-00954,PT-18987,2026-09-06,Orthopedics,PRV-116,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-00955,PT-15621,2026-10-02,Gastroenterology,PRV-114,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00956,PT-16866,2026-10-04,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,Self-Pay,152.25,129.41,Pending Payer
+ENC-2026-00957,PT-12947,2026-08-03,Physical Therapy,PRV-108,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-00958,PT-14422,2026-08-30,Gastroenterology,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,71.25,46.31,Billed
+ENC-2026-00959,PT-12389,2026-08-08,Cardiology,PRV-106,80053,Comprehensive Metabolic Panel,Self-Pay,95.0,80.75,Billed
+ENC-2026-00960,PT-18185,2026-08-04,Physical Therapy,PRV-117,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Billed
+ENC-2026-00961,PT-17972,2026-09-15,Outpatient Lab,PRV-119,99204,Office/Outpatient Visit New - Moderate,Self-Pay,308.75,262.44,Billed
+ENC-2026-00962,PT-16527,2026-07-26,Internal Medicine,PRV-102,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00963,PT-14166,2026-10-30,Physical Therapy,PRV-104,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3622.5,2608.2,Billed
+ENC-2026-00964,PT-15483,2026-09-05,Orthopedics,PRV-118,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-00965,PT-14222,2026-09-27,Gastroenterology,PRV-104,99213,Office/Outpatient Visit Est - Low/Mod,UnitedHealthcare,165.0,115.5,Billed
+ENC-2026-00966,PT-19921,2026-08-20,Outpatient Lab,PRV-121,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-00967,PT-18821,2026-08-14,Orthopedics,PRV-112,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Billed
+ENC-2026-00968,PT-18363,2026-11-02,Physical Therapy,PRV-115,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,115.5,83.16,Billed
+ENC-2026-00969,PT-16243,2026-09-12,Physical Therapy,PRV-105,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00970,PT-15527,2026-10-16,Outpatient Lab,PRV-119,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-00971,PT-11168,2026-07-21,Orthopedics,PRV-108,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00972,PT-15191,2026-09-13,Orthopedics,PRV-120,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,185.25,133.38,Billed
+ENC-2026-00973,PT-16479,2026-09-08,Gastroenterology,PRV-125,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-00974,PT-19616,2026-11-11,Gastroenterology,PRV-106,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,90.25,64.98,Billed
+ENC-2026-00975,PT-10378,2026-08-02,Internal Medicine,PRV-122,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-00976,PT-11311,2026-08-23,Gastroenterology,PRV-104,99215,Office/Outpatient Visit Est - High,Medicaid,351.75,182.91,Billed
+ENC-2026-00977,PT-11045,2026-10-30,Cardiology,PRV-101,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Pending Payer
+ENC-2026-00978,PT-18584,2026-07-22,Orthopedics,PRV-120,99214,Office/Outpatient Visit Est - Moderate,Aetna,240.0,163.2,Billed
+ENC-2026-00979,PT-11381,2026-10-08,Internal Medicine,PRV-108,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Pending Payer
+ENC-2026-00980,PT-17260,2026-08-02,Outpatient Lab,PRV-106,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-00981,PT-10575,2026-09-30,Orthopedics,PRV-116,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-00982,PT-18856,2026-09-08,Gastroenterology,PRV-105,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-00983,PT-18835,2026-08-15,Outpatient Lab,PRV-115,71046,Chest X-Ray 2 Views,UnitedHealthcare,189.0,132.3,Billed
+ENC-2026-00984,PT-19240,2026-10-20,Physical Therapy,PRV-121,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-00985,PT-15073,2026-09-27,Outpatient Lab,PRV-108,80053,Comprehensive Metabolic Panel,Medicaid,90.25,46.93,Billed
+ENC-2026-00986,PT-17239,2026-09-17,Gastroenterology,PRV-109,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-00987,PT-14973,2026-07-03,Outpatient Lab,PRV-125,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-00988,PT-15634,2026-09-12,Outpatient Lab,PRV-101,80053,Comprehensive Metabolic Panel,UnitedHealthcare,95.0,66.5,Billed
+ENC-2026-00989,PT-18059,2026-10-31,Cardiology,PRV-125,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00990,PT-14799,2026-08-29,Cardiology,PRV-118,97110,Therapeutic Exercises (15 min),Medicare Part B,110.0,71.5,Pending Payer
+ENC-2026-00991,PT-13089,2026-10-14,Outpatient Lab,PRV-114,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Pending Payer
+ENC-2026-00992,PT-14094,2026-08-11,Physical Therapy,PRV-121,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00993,PT-16199,2026-08-26,Cardiology,PRV-114,99204,Office/Outpatient Visit New - Moderate,Medicaid,325.0,169.0,Billed
+ENC-2026-00994,PT-13924,2026-11-10,Outpatient Lab,PRV-123,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-00995,PT-14664,2026-11-14,Orthopedics,PRV-114,97110,Therapeutic Exercises (15 min),UnitedHealthcare,104.5,73.15,Billed
+ENC-2026-00996,PT-11121,2026-08-16,Orthopedics,PRV-104,99215,Office/Outpatient Visit Est - High,Medicare Part B,318.25,206.86,Billed
+ENC-2026-00997,PT-17418,2026-09-08,Outpatient Lab,PRV-116,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-00998,PT-15253,2026-07-05,Cardiology,PRV-118,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,335.0,234.5,Billed
+ENC-2026-00999,PT-11675,2026-09-11,Internal Medicine,PRV-123,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-01000,PT-10134,2026-08-29,Internal Medicine,PRV-101,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01001,PT-13558,2026-09-26,Orthopedics,PRV-116,93306,Echocardiography Transthoracic Complete,Medicare Part B,845.5,549.58,Billed
+ENC-2026-01002,PT-17597,2026-07-09,Cardiology,PRV-125,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-01003,PT-10918,2026-09-07,Gastroenterology,PRV-103,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01004,PT-17702,2026-08-16,Orthopedics,PRV-113,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-01005,PT-11998,2026-09-02,Gastroenterology,PRV-108,93306,Echocardiography Transthoracic Complete,Medicaid,890.0,462.8,Billed
+ENC-2026-01006,PT-13263,2026-10-26,Cardiology,PRV-117,90834,Psychotherapy 45 Minutes,Medicare Part B,204.75,133.09,Billed
+ENC-2026-01007,PT-17746,2026-10-08,Orthopedics,PRV-111,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-01008,PT-10691,2026-11-11,Orthopedics,PRV-116,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01009,PT-14895,2026-08-20,Cardiology,PRV-122,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-01010,PT-11850,2026-08-30,Gastroenterology,PRV-111,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-01011,PT-12742,2026-09-09,Cardiology,PRV-113,71046,Chest X-Ray 2 Views,Self-Pay,180.0,153.0,Billed
+ENC-2026-01012,PT-10688,2026-10-30,Outpatient Lab,PRV-105,90834,Psychotherapy 45 Minutes,Medicaid,185.25,96.33,Billed
+ENC-2026-01013,PT-11466,2026-09-02,Gastroenterology,PRV-103,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-01014,PT-15544,2026-07-16,Orthopedics,PRV-121,99213,Office/Outpatient Visit Est - Low/Mod,Medicaid,165.0,85.8,Billed
+ENC-2026-01015,PT-18787,2026-07-28,Gastroenterology,PRV-108,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-01016,PT-19148,2026-09-27,Gastroenterology,PRV-124,97110,Therapeutic Exercises (15 min),Medicare Part B,104.5,67.92,Billed
+ENC-2026-01017,PT-10349,2026-10-05,Physical Therapy,PRV-105,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,152.25,109.62,Billed
+ENC-2026-01018,PT-10646,2026-11-02,Gastroenterology,PRV-118,90834,Psychotherapy 45 Minutes,UnitedHealthcare,185.25,129.67,Pending Payer
+ENC-2026-01019,PT-18892,2026-11-03,Outpatient Lab,PRV-106,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-01020,PT-15696,2026-09-21,Gastroenterology,PRV-109,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-01021,PT-11128,2026-11-13,Gastroenterology,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01022,PT-18873,2026-10-02,Cardiology,PRV-125,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01023,PT-18289,2026-10-06,Internal Medicine,PRV-101,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-01024,PT-15965,2026-08-31,Physical Therapy,PRV-103,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Pending Payer
+ENC-2026-01025,PT-13110,2026-11-12,Gastroenterology,PRV-125,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-01026,PT-12525,2026-09-11,Gastroenterology,PRV-121,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-01027,PT-11809,2026-07-25,Physical Therapy,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-01028,PT-12126,2026-08-15,Cardiology,PRV-107,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3277.5,1704.3,Billed
+ENC-2026-01029,PT-17952,2026-08-19,Cardiology,PRV-119,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,228.0,159.6,Billed
+ENC-2026-01030,PT-16366,2026-11-03,Outpatient Lab,PRV-123,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,71.25,46.31,Billed
+ENC-2026-01031,PT-10804,2026-10-02,Outpatient Lab,PRV-123,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-01032,PT-10214,2026-08-23,Gastroenterology,PRV-103,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-01033,PT-10994,2026-10-01,Physical Therapy,PRV-114,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Pending Payer
+ENC-2026-01034,PT-10955,2026-09-07,Cardiology,PRV-124,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-01035,PT-14979,2026-07-20,Outpatient Lab,PRV-104,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,209.0,150.48,Billed
+ENC-2026-01036,PT-13784,2026-11-14,Internal Medicine,PRV-107,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-01037,PT-14075,2026-08-15,Physical Therapy,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-01038,PT-19446,2026-09-30,Gastroenterology,PRV-123,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-01039,PT-16997,2026-07-27,Internal Medicine,PRV-118,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,318.25,229.14,Billed
+ENC-2026-01040,PT-12591,2026-11-14,Gastroenterology,PRV-112,71046,Chest X-Ray 2 Views,Medicare Part B,171.0,111.15,Billed
+ENC-2026-01041,PT-19012,2026-09-22,Orthopedics,PRV-114,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-01042,PT-15299,2026-08-31,Outpatient Lab,PRV-107,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-01043,PT-14162,2026-10-01,Gastroenterology,PRV-113,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-01044,PT-10567,2026-09-11,Cardiology,PRV-117,71046,Chest X-Ray 2 Views,UnitedHealthcare,189.0,132.3,Billed
+ENC-2026-01045,PT-10107,2026-09-15,Internal Medicine,PRV-111,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-01046,PT-14521,2026-11-08,Outpatient Lab,PRV-119,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,78.75,66.94,Billed
+ENC-2026-01047,PT-11544,2026-07-10,Orthopedics,PRV-105,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01048,PT-14341,2026-10-02,Outpatient Lab,PRV-108,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-01049,PT-14198,2026-09-15,Outpatient Lab,PRV-113,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-01050,PT-13562,2026-07-20,Orthopedics,PRV-116,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-01051,PT-19440,2026-07-25,Physical Therapy,PRV-110,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-01052,PT-19441,2026-10-06,Cardiology,PRV-125,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-01053,PT-15700,2026-10-20,Cardiology,PRV-125,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-01054,PT-19868,2026-07-03,Physical Therapy,PRV-113,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-01055,PT-14993,2026-11-12,Orthopedics,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-01056,PT-12450,2026-09-22,Physical Therapy,PRV-108,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,71.25,46.31,Billed
+ENC-2026-01057,PT-10827,2026-10-09,Outpatient Lab,PRV-119,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-01058,PT-11475,2026-08-26,Orthopedics,PRV-113,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-01059,PT-12165,2026-09-25,Gastroenterology,PRV-119,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01060,PT-10807,2026-10-11,Cardiology,PRV-113,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-01061,PT-17118,2026-08-03,Internal Medicine,PRV-116,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01062,PT-13245,2026-11-02,Physical Therapy,PRV-119,93306,Echocardiography Transthoracic Complete,Aetna,934.5,635.46,Billed
+ENC-2026-01063,PT-19194,2026-11-12,Internal Medicine,PRV-103,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-01064,PT-17046,2026-09-21,Outpatient Lab,PRV-103,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-01065,PT-16776,2026-10-17,Orthopedics,PRV-107,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-01066,PT-15644,2026-07-07,Orthopedics,PRV-106,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-01067,PT-17245,2026-08-07,Cardiology,PRV-108,80053,Comprehensive Metabolic Panel,Aetna,90.25,61.37,Billed
+ENC-2026-01068,PT-16124,2026-08-09,Physical Therapy,PRV-103,97110,Therapeutic Exercises (15 min),UnitedHealthcare,104.5,73.15,Billed
+ENC-2026-01069,PT-13982,2026-08-07,Orthopedics,PRV-101,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Pending Payer
+ENC-2026-01070,PT-11823,2026-09-17,Gastroenterology,PRV-101,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-01071,PT-18814,2026-08-24,Outpatient Lab,PRV-117,99203,Office/Outpatient Visit New - Low/Mod,Aetna,231.0,157.08,Pending Payer
+ENC-2026-01072,PT-18991,2026-11-01,Physical Therapy,PRV-105,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-01073,PT-10301,2026-10-05,Physical Therapy,PRV-117,71046,Chest X-Ray 2 Views,Medicaid,171.0,88.92,Billed
+ENC-2026-01074,PT-14185,2026-08-13,Orthopedics,PRV-107,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-01075,PT-14444,2026-07-14,Physical Therapy,PRV-101,80053,Comprehensive Metabolic Panel,Medicaid,95.0,49.4,Billed
+ENC-2026-01076,PT-14445,2026-10-01,Cardiology,PRV-101,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3277.5,2130.38,Billed
+ENC-2026-01077,PT-16332,2026-08-29,Outpatient Lab,PRV-123,93306,Echocardiography Transthoracic Complete,Aetna,890.0,605.2,Billed
+ENC-2026-01078,PT-15168,2026-11-02,Outpatient Lab,PRV-118,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3277.5,2359.8,Billed
+ENC-2026-01079,PT-13054,2026-08-20,Gastroenterology,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,78.75,51.19,Billed
+ENC-2026-01080,PT-10651,2026-09-02,Outpatient Lab,PRV-110,45378,Diagnostic Colonoscopy,Aetna,1757.5,1195.1,Billed
+ENC-2026-01081,PT-18027,2026-10-09,Internal Medicine,PRV-101,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-01082,PT-15765,2026-09-29,Orthopedics,PRV-108,36415,Routine Venipuncture,Self-Pay,35.0,29.75,Billed
+ENC-2026-01083,PT-11015,2026-09-04,Gastroenterology,PRV-101,45378,Diagnostic Colonoscopy,Aetna,1757.5,1195.1,Billed
+ENC-2026-01084,PT-14590,2026-08-27,Orthopedics,PRV-113,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-01085,PT-12248,2026-07-23,Gastroenterology,PRV-117,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-01086,PT-13726,2026-10-15,Outpatient Lab,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-01087,PT-19918,2026-09-23,Outpatient Lab,PRV-105,80053,Comprehensive Metabolic Panel,Medicaid,90.25,46.93,Billed
+ENC-2026-01088,PT-12270,2026-08-21,Internal Medicine,PRV-110,29881,Knee Arthroscopy/Meniscectomy,Self-Pay,3622.5,3079.12,Billed
+ENC-2026-01089,PT-17046,2026-08-07,Outpatient Lab,PRV-106,36415,Routine Venipuncture,UnitedHealthcare,35.0,24.5,Billed
+ENC-2026-01090,PT-11111,2026-11-14,Cardiology,PRV-106,90834,Psychotherapy 45 Minutes,UnitedHealthcare,204.75,143.32,Billed
+ENC-2026-01091,PT-12384,2026-07-08,Orthopedics,PRV-114,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-01092,PT-14970,2026-10-22,Physical Therapy,PRV-124,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-01093,PT-12489,2026-08-18,Internal Medicine,PRV-106,99214,Office/Outpatient Visit Est - Moderate,Medicaid,252.0,131.04,Billed
+ENC-2026-01094,PT-14372,2026-08-29,Internal Medicine,PRV-108,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-01095,PT-10427,2026-09-30,Physical Therapy,PRV-125,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,228.0,159.6,Billed
+ENC-2026-01096,PT-12196,2026-11-06,Outpatient Lab,PRV-116,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3450.0,2484.0,Billed
+ENC-2026-01097,PT-16126,2026-08-17,Gastroenterology,PRV-116,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-01098,PT-12253,2026-08-11,Internal Medicine,PRV-102,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Pending Payer
+ENC-2026-01099,PT-10245,2026-09-08,Internal Medicine,PRV-124,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-01100,PT-13323,2026-08-22,Internal Medicine,PRV-115,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01101,PT-15323,2026-10-26,Internal Medicine,PRV-114,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1850.0,1332.0,Pending Payer
+ENC-2026-01102,PT-10685,2026-10-06,Orthopedics,PRV-113,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-01103,PT-19370,2026-11-15,Physical Therapy,PRV-123,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,78.75,66.94,Billed
+ENC-2026-01104,PT-18530,2026-07-28,Gastroenterology,PRV-102,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-01105,PT-18498,2026-11-15,Physical Therapy,PRV-102,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-01106,PT-18456,2026-07-13,Orthopedics,PRV-115,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Billed
+ENC-2026-01107,PT-14989,2026-09-12,Internal Medicine,PRV-114,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,99.75,71.82,Billed
+ENC-2026-01108,PT-10893,2026-11-10,Internal Medicine,PRV-115,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-01109,PT-18202,2026-07-29,Outpatient Lab,PRV-123,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01110,PT-16775,2026-09-21,Cardiology,PRV-106,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-01111,PT-19671,2026-08-21,Gastroenterology,PRV-103,45378,Diagnostic Colonoscopy,Self-Pay,1850.0,1572.5,Billed
+ENC-2026-01112,PT-15309,2026-08-11,Physical Therapy,PRV-104,90834,Psychotherapy 45 Minutes,UnitedHealthcare,195.0,136.5,Billed
+ENC-2026-01113,PT-17362,2026-10-01,Outpatient Lab,PRV-123,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-01114,PT-18383,2026-08-10,Outpatient Lab,PRV-113,93306,Echocardiography Transthoracic Complete,Self-Pay,845.5,718.68,Billed
+ENC-2026-01115,PT-12799,2026-09-24,Physical Therapy,PRV-105,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-01116,PT-12369,2026-08-15,Physical Therapy,PRV-102,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01117,PT-15047,2026-09-18,Gastroenterology,PRV-110,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-01118,PT-12960,2026-07-31,Internal Medicine,PRV-107,45378,Diagnostic Colonoscopy,Medicare Part B,1942.5,1262.62,Billed
+ENC-2026-01119,PT-14146,2026-07-04,Gastroenterology,PRV-116,80053,Comprehensive Metabolic Panel,Self-Pay,95.0,80.75,Billed
+ENC-2026-01120,PT-10094,2026-11-04,Internal Medicine,PRV-119,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-01121,PT-17794,2026-10-25,Gastroenterology,PRV-103,93306,Echocardiography Transthoracic Complete,Aetna,934.5,635.46,Billed
+ENC-2026-01122,PT-19832,2026-07-02,Outpatient Lab,PRV-109,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,209.0,135.85,Billed
+ENC-2026-01123,PT-10801,2026-08-17,Cardiology,PRV-121,99215,Office/Outpatient Visit Est - High,Aetna,335.0,227.8,Billed
+ENC-2026-01124,PT-10601,2026-08-07,Cardiology,PRV-122,29881,Knee Arthroscopy/Meniscectomy,Aetna,3450.0,2346.0,Billed
+ENC-2026-01125,PT-19884,2026-09-15,Cardiology,PRV-102,93000,Electrocardiogram (ECG) Complete,Medicare Part B,137.75,89.54,Billed
+ENC-2026-01126,PT-16831,2026-08-15,Physical Therapy,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01127,PT-19747,2026-08-15,Physical Therapy,PRV-119,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-01128,PT-11525,2026-09-15,Orthopedics,PRV-113,93000,Electrocardiogram (ECG) Complete,Aetna,145.0,98.6,Billed
+ENC-2026-01129,PT-17001,2026-07-17,Gastroenterology,PRV-105,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-01130,PT-14496,2026-09-23,Gastroenterology,PRV-117,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-01131,PT-13425,2026-07-15,Outpatient Lab,PRV-124,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-01132,PT-18666,2026-07-23,Physical Therapy,PRV-123,80053,Comprehensive Metabolic Panel,Self-Pay,90.25,76.71,Billed
+ENC-2026-01133,PT-14705,2026-10-18,Orthopedics,PRV-109,71046,Chest X-Ray 2 Views,BlueCross BlueShield,189.0,136.08,Billed
+ENC-2026-01134,PT-19423,2026-09-29,Internal Medicine,PRV-120,45378,Diagnostic Colonoscopy,Medicare Part B,1850.0,1202.5,Billed
+ENC-2026-01135,PT-18132,2026-11-11,Physical Therapy,PRV-116,90834,Psychotherapy 45 Minutes,Medicare Part B,204.75,133.09,Billed
+ENC-2026-01136,PT-19984,2026-08-29,Orthopedics,PRV-107,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-01137,PT-11936,2026-07-07,Physical Therapy,PRV-104,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-01138,PT-16793,2026-10-14,Orthopedics,PRV-112,99213,Office/Outpatient Visit Est - Low/Mod,Self-Pay,156.75,133.24,Billed
+ENC-2026-01139,PT-13478,2026-07-03,Internal Medicine,PRV-123,36415,Routine Venipuncture,UnitedHealthcare,33.25,23.28,Billed
+ENC-2026-01140,PT-14168,2026-07-18,Orthopedics,PRV-117,99204,Office/Outpatient Visit New - Moderate,Self-Pay,341.25,290.06,Billed
+ENC-2026-01141,PT-10100,2026-07-30,Orthopedics,PRV-111,36415,Routine Venipuncture,UnitedHealthcare,33.25,23.28,Billed
+ENC-2026-01142,PT-19321,2026-07-08,Internal Medicine,PRV-107,29881,Knee Arthroscopy/Meniscectomy,BlueCross BlueShield,3622.5,2608.2,Billed
+ENC-2026-01143,PT-17849,2026-10-30,Cardiology,PRV-121,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01144,PT-17546,2026-11-15,Orthopedics,PRV-115,45378,Diagnostic Colonoscopy,UnitedHealthcare,1757.5,1230.25,Billed
+ENC-2026-01145,PT-10917,2026-11-11,Outpatient Lab,PRV-124,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-01146,PT-15169,2026-11-15,Internal Medicine,PRV-119,99213,Office/Outpatient Visit Est - Low/Mod,Medicaid,165.0,85.8,Billed
+ENC-2026-01147,PT-15434,2026-09-29,Internal Medicine,PRV-109,99214,Office/Outpatient Visit Est - Moderate,Aetna,228.0,155.04,Billed
+ENC-2026-01148,PT-15556,2026-10-05,Outpatient Lab,PRV-106,36415,Routine Venipuncture,BlueCross BlueShield,35.0,25.2,Billed
+ENC-2026-01149,PT-19923,2026-10-08,Outpatient Lab,PRV-104,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,351.75,253.26,Billed
+ENC-2026-01150,PT-15152,2026-07-09,Gastroenterology,PRV-103,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-01151,PT-13893,2026-10-04,Orthopedics,PRV-107,80053,Comprehensive Metabolic Panel,Medicare Part B,99.75,64.84,Billed
+ENC-2026-01152,PT-14953,2026-08-14,Orthopedics,PRV-102,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-01153,PT-11517,2026-10-22,Cardiology,PRV-116,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-01154,PT-13116,2026-09-26,Gastroenterology,PRV-124,45378,Diagnostic Colonoscopy,Medicare Part B,1757.5,1142.38,Pending Payer
+ENC-2026-01155,PT-15363,2026-08-06,Cardiology,PRV-117,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-01156,PT-12174,2026-08-22,Cardiology,PRV-115,90834,Psychotherapy 45 Minutes,Aetna,185.25,125.97,Billed
+ENC-2026-01157,PT-18558,2026-07-30,Orthopedics,PRV-102,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-01158,PT-19736,2026-07-23,Gastroenterology,PRV-102,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-01159,PT-18529,2026-09-18,Outpatient Lab,PRV-125,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,173.25,112.61,Billed
+ENC-2026-01160,PT-13438,2026-09-21,Internal Medicine,PRV-110,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,231.0,166.32,Billed
+ENC-2026-01161,PT-17227,2026-07-31,Internal Medicine,PRV-106,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-01162,PT-11875,2026-07-04,Outpatient Lab,PRV-117,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-01163,PT-13384,2026-09-28,Orthopedics,PRV-109,85025,Complete Blood Count (CBC) w/ Diff,Aetna,78.75,53.55,Billed
+ENC-2026-01164,PT-14641,2026-09-01,Cardiology,PRV-110,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01165,PT-15549,2026-10-22,Internal Medicine,PRV-101,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Pending Payer
+ENC-2026-01166,PT-10826,2026-07-28,Cardiology,PRV-103,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,890.0,623.0,Billed
+ENC-2026-01167,PT-16421,2026-08-15,Outpatient Lab,PRV-119,90834,Psychotherapy 45 Minutes,Aetna,185.25,125.97,Billed
+ENC-2026-01168,PT-17304,2026-09-30,Orthopedics,PRV-107,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-01169,PT-17629,2026-08-03,Physical Therapy,PRV-115,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01170,PT-17464,2026-09-18,Physical Therapy,PRV-123,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-01171,PT-17709,2026-08-29,Internal Medicine,PRV-120,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-01172,PT-15954,2026-10-09,Physical Therapy,PRV-122,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-01173,PT-15320,2026-10-25,Cardiology,PRV-103,80053,Comprehensive Metabolic Panel,Aetna,99.75,67.83,Billed
+ENC-2026-01174,PT-11849,2026-09-28,Gastroenterology,PRV-106,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-01175,PT-15711,2026-08-02,Cardiology,PRV-113,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-01176,PT-11752,2026-09-22,Physical Therapy,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Billed
+ENC-2026-01177,PT-18728,2026-10-27,Outpatient Lab,PRV-114,93306,Echocardiography Transthoracic Complete,Medicare Part B,890.0,578.5,Billed
+ENC-2026-01178,PT-13992,2026-08-10,Gastroenterology,PRV-103,80053,Comprehensive Metabolic Panel,Aetna,95.0,64.6,Billed
+ENC-2026-01179,PT-13411,2026-10-19,Gastroenterology,PRV-119,97110,Therapeutic Exercises (15 min),Medicaid,110.0,57.2,Billed
+ENC-2026-01180,PT-18921,2026-08-30,Physical Therapy,PRV-122,99215,Office/Outpatient Visit Est - High,Medicaid,335.0,174.2,Billed
+ENC-2026-01181,PT-19407,2026-11-02,Outpatient Lab,PRV-120,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-01182,PT-15330,2026-07-25,Gastroenterology,PRV-106,29881,Knee Arthroscopy/Meniscectomy,Medicaid,3450.0,1794.0,Billed
+ENC-2026-01183,PT-16648,2026-07-18,Cardiology,PRV-122,71046,Chest X-Ray 2 Views,Medicaid,180.0,93.6,Billed
+ENC-2026-01184,PT-16208,2026-09-22,Physical Therapy,PRV-122,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01185,PT-11483,2026-08-25,Internal Medicine,PRV-119,29881,Knee Arthroscopy/Meniscectomy,Self-Pay,3450.0,2932.5,Billed
+ENC-2026-01186,PT-12403,2026-08-08,Outpatient Lab,PRV-110,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01187,PT-19468,2026-10-23,Internal Medicine,PRV-122,99203,Office/Outpatient Visit New - Low/Mod,Aetna,220.0,149.6,Billed
+ENC-2026-01188,PT-14910,2026-09-16,Gastroenterology,PRV-123,45378,Diagnostic Colonoscopy,Medicare Part B,1942.5,1262.62,Billed
+ENC-2026-01189,PT-11462,2026-07-03,Outpatient Lab,PRV-113,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-01190,PT-14819,2026-07-16,Outpatient Lab,PRV-102,93000,Electrocardiogram (ECG) Complete,Medicare Part B,137.75,89.54,Billed
+ENC-2026-01191,PT-15885,2026-07-29,Orthopedics,PRV-101,29881,Knee Arthroscopy/Meniscectomy,Aetna,3277.5,2228.7,Billed
+ENC-2026-01192,PT-17073,2026-10-09,Orthopedics,PRV-123,36415,Routine Venipuncture,Medicare Part B,33.25,21.61,Billed
+ENC-2026-01193,PT-16652,2026-10-06,Outpatient Lab,PRV-107,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-01194,PT-12841,2026-10-30,Internal Medicine,PRV-118,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01195,PT-15902,2026-10-15,Orthopedics,PRV-122,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-01196,PT-12200,2026-07-03,Physical Therapy,PRV-101,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,240.0,156.0,Billed
+ENC-2026-01197,PT-17974,2026-10-20,Cardiology,PRV-105,99215,Office/Outpatient Visit Est - High,BlueCross BlueShield,335.0,241.2,Billed
+ENC-2026-01198,PT-16813,2026-10-25,Physical Therapy,PRV-120,45378,Diagnostic Colonoscopy,BlueCross BlueShield,1757.5,1265.4,Billed
+ENC-2026-01199,PT-12945,2026-10-25,Gastroenterology,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,75.0,63.75,Billed
+ENC-2026-01200,PT-16303,2026-09-29,Internal Medicine,PRV-114,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-01201,PT-21299,2026-12-13,Internal Medicine,PRV-106,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-01202,PT-23208,2026-12-13,Outpatient Lab,PRV-123,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,228.0,164.16,Billed
+ENC-2026-01203,PT-21170,2026-12-13,Cardiology,PRV-123,90834,Psychotherapy 45 Minutes,Medicare Part B,195.0,126.75,Billed
+ENC-2026-01204,PT-27387,2026-12-13,Cardiology,PRV-117,71046,Chest X-Ray 2 Views,BlueCross BlueShield,171.0,123.12,Billed
+ENC-2026-01205,PT-20035,2026-12-13,Gastroenterology,PRV-121,71046,Chest X-Ray 2 Views,BlueCross BlueShield,180.0,129.6,Billed
+ENC-2026-01206,PT-22033,2026-12-13,Outpatient Lab,PRV-122,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Pending Payer
+ENC-2026-01207,PT-23851,2026-12-13,Internal Medicine,PRV-124,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-01208,PT-23750,2026-12-13,Outpatient Lab,PRV-120,99214,Office/Outpatient Visit Est - Moderate,Medicaid,252.0,131.04,Billed
+ENC-2026-01209,PT-27150,2026-12-13,Physical Therapy,PRV-101,80053,Comprehensive Metabolic Panel,Medicaid,95.0,49.4,Billed
+ENC-2026-01210,PT-24917,2026-12-13,Gastroenterology,PRV-124,45378,Diagnostic Colonoscopy,UnitedHealthcare,1850.0,1295.0,Billed
+ENC-2026-01211,PT-22032,2026-12-13,Orthopedics,PRV-122,99214,Office/Outpatient Visit Est - Moderate,Medicaid,240.0,124.8,Billed
+ENC-2026-01212,PT-27127,2026-12-13,Cardiology,PRV-111,90834,Psychotherapy 45 Minutes,Medicare Part B,185.25,120.41,Billed
+ENC-2026-01213,PT-20266,2026-12-13,Cardiology,PRV-111,85025,Complete Blood Count (CBC) w/ Diff,Self-Pay,71.25,60.56,Billed
+ENC-2026-01214,PT-22527,2026-12-13,Gastroenterology,PRV-112,99204,Office/Outpatient Visit New - Moderate,Aetna,308.75,209.95,Billed
+ENC-2026-01215,PT-23341,2026-12-13,Orthopedics,PRV-117,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,165.0,118.8,Billed
+ENC-2026-01216,PT-28225,2026-11-27,Outpatient Lab,PRV-104,93306,Echocardiography Transthoracic Complete,BlueCross BlueShield,890.0,640.8,Billed
+ENC-2026-01217,PT-26117,2026-11-16,Internal Medicine,PRV-109,90834,Psychotherapy 45 Minutes,Medicaid,185.25,96.33,Billed
+ENC-2026-01218,PT-25987,2026-11-22,Outpatient Lab,PRV-107,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,325.0,234.0,Billed
+ENC-2026-01219,PT-21389,2026-12-11,Outpatient Lab,PRV-113,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01220,PT-22011,2026-12-10,Orthopedics,PRV-109,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-01221,PT-29200,2026-11-18,Orthopedics,PRV-105,36415,Routine Venipuncture,BlueCross BlueShield,33.25,23.94,Billed
+ENC-2026-01222,PT-21419,2026-12-03,Cardiology,PRV-106,93306,Echocardiography Transthoracic Complete,UnitedHealthcare,845.5,591.85,Billed
+ENC-2026-01223,PT-28212,2026-11-16,Gastroenterology,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Billed
+ENC-2026-01224,PT-23115,2026-12-10,Cardiology,PRV-109,80053,Comprehensive Metabolic Panel,Medicare Part B,90.25,58.66,Billed
+ENC-2026-01225,PT-26669,2026-12-02,Gastroenterology,PRV-124,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,231.0,161.7,Billed
+ENC-2026-01226,PT-28217,2026-12-12,Internal Medicine,PRV-116,99213,Office/Outpatient Visit Est - Low/Mod,Self-Pay,156.75,133.24,Billed
+ENC-2026-01227,PT-24012,2026-12-01,Gastroenterology,PRV-103,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Pending Payer
+ENC-2026-01228,PT-24615,2026-12-08,Internal Medicine,PRV-120,99214,Office/Outpatient Visit Est - Moderate,Medicare Part B,228.0,148.2,Billed
+ENC-2026-01229,PT-22196,2026-12-04,Cardiology,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,78.75,55.12,Billed
+ENC-2026-01230,PT-21268,2026-12-09,Physical Therapy,PRV-109,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,228.0,159.6,Billed
+ENC-2026-01231,PT-23108,2026-11-16,Physical Therapy,PRV-102,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01232,PT-26024,2026-11-21,Cardiology,PRV-119,85025,Complete Blood Count (CBC) w/ Diff,Aetna,75.0,51.0,Billed
+ENC-2026-01233,PT-21910,2026-12-10,Orthopedics,PRV-105,99203,Office/Outpatient Visit New - Low/Mod,Medicare Part B,220.0,143.0,Billed
+ENC-2026-01234,PT-29665,2026-11-28,Physical Therapy,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,78.75,56.7,Billed
+ENC-2026-01235,PT-26718,2026-12-07,Internal Medicine,PRV-103,99204,Office/Outpatient Visit New - Moderate,Aetna,341.25,232.05,Billed
+ENC-2026-01236,PT-28525,2026-11-24,Gastroenterology,PRV-103,85025,Complete Blood Count (CBC) w/ Diff,BlueCross BlueShield,75.0,54.0,Billed
+ENC-2026-01237,PT-27107,2026-12-06,Physical Therapy,PRV-125,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,252.0,181.44,Billed
+ENC-2026-01238,PT-24043,2026-11-21,Cardiology,PRV-125,85025,Complete Blood Count (CBC) w/ Diff,Medicare Part B,75.0,48.75,Billed
+ENC-2026-01239,PT-26255,2026-12-09,Outpatient Lab,PRV-105,93306,Echocardiography Transthoracic Complete,Self-Pay,890.0,756.5,Billed
+ENC-2026-01240,PT-25365,2026-12-12,Internal Medicine,PRV-124,45378,Diagnostic Colonoscopy,Self-Pay,1757.5,1493.88,Billed
+ENC-2026-01241,PT-20115,2026-12-08,Outpatient Lab,PRV-111,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,308.75,222.3,Billed
+ENC-2026-01242,PT-27152,2026-12-12,Orthopedics,PRV-104,36415,Routine Venipuncture,Aetna,33.25,22.61,Billed
+ENC-2026-01243,PT-22680,2026-11-26,Physical Therapy,PRV-106,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,341.25,221.81,Billed
+ENC-2026-01244,PT-26181,2026-11-18,Orthopedics,PRV-117,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01245,PT-27056,2026-11-19,Physical Therapy,PRV-116,97110,Therapeutic Exercises (15 min),Aetna,110.0,74.8,Billed
+ENC-2026-01246,PT-20712,2026-11-22,Orthopedics,PRV-122,99215,Office/Outpatient Visit Est - High,Medicare Part B,335.0,217.75,Billed
+ENC-2026-01247,PT-28925,2026-12-10,Orthopedics,PRV-122,99214,Office/Outpatient Visit Est - Moderate,BlueCross BlueShield,240.0,172.8,Billed
+ENC-2026-01248,PT-29537,2026-12-01,Internal Medicine,PRV-120,93306,Echocardiography Transthoracic Complete,Medicaid,890.0,462.8,Billed
+ENC-2026-01249,PT-26222,2026-12-10,Cardiology,PRV-104,29881,Knee Arthroscopy/Meniscectomy,Medicare Part B,3450.0,2242.5,Billed
+ENC-2026-01250,PT-24532,2026-12-10,Orthopedics,PRV-105,90834,Psychotherapy 45 Minutes,Aetna,195.0,132.6,Pending Payer
+ENC-2026-01251,PT-29101,2026-11-16,Outpatient Lab,PRV-115,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-01252,PT-26249,2026-11-29,Gastroenterology,PRV-122,99213,Office/Outpatient Visit Est - Low/Mod,Aetna,165.0,112.2,Billed
+ENC-2026-01253,PT-28818,2026-12-06,Orthopedics,PRV-101,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-01254,PT-29109,2026-11-23,Internal Medicine,PRV-123,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-01255,PT-26152,2026-11-22,Internal Medicine,PRV-118,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,165.0,107.25,Billed
+ENC-2026-01256,PT-27105,2026-12-08,Cardiology,PRV-102,71046,Chest X-Ray 2 Views,Medicare Part B,180.0,117.0,Billed
+ENC-2026-01257,PT-29532,2026-11-28,Internal Medicine,PRV-105,36415,Routine Venipuncture,Medicaid,35.0,18.2,Billed
+ENC-2026-01258,PT-20467,2026-12-07,Gastroenterology,PRV-107,93000,Electrocardiogram (ECG) Complete,Medicaid,145.0,75.4,Billed
+ENC-2026-01259,PT-28144,2026-12-13,Cardiology,PRV-105,97110,Therapeutic Exercises (15 min),BlueCross BlueShield,110.0,79.2,Billed
+ENC-2026-01260,PT-29428,2026-11-19,Internal Medicine,PRV-104,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Billed
+ENC-2026-01261,PT-23183,2026-12-02,Gastroenterology,PRV-107,99213,Office/Outpatient Visit Est - Low/Mod,BlueCross BlueShield,173.25,124.74,Billed
+ENC-2026-01262,PT-27010,2026-12-01,Gastroenterology,PRV-118,85025,Complete Blood Count (CBC) w/ Diff,UnitedHealthcare,75.0,52.5,Pending Payer
+ENC-2026-01263,PT-29156,2026-12-08,Gastroenterology,PRV-107,99215,Office/Outpatient Visit Est - High,UnitedHealthcare,351.75,246.22,Billed
+ENC-2026-01264,PT-21012,2026-11-27,Cardiology,PRV-115,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-01265,PT-28546,2026-11-24,Gastroenterology,PRV-110,99214,Office/Outpatient Visit Est - Moderate,Medicaid,228.0,118.56,Billed
+ENC-2026-01266,PT-26692,2026-12-07,Physical Therapy,PRV-119,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Pending Payer
+ENC-2026-01267,PT-24648,2026-11-28,Gastroenterology,PRV-115,99213,Office/Outpatient Visit Est - Low/Mod,Medicare Part B,156.75,101.89,Billed
+ENC-2026-01268,PT-23567,2026-11-27,Orthopedics,PRV-120,97110,Therapeutic Exercises (15 min),Self-Pay,110.0,93.5,Billed
+ENC-2026-01269,PT-23319,2026-12-01,Cardiology,PRV-114,97110,Therapeutic Exercises (15 min),UnitedHealthcare,110.0,77.0,Billed
+ENC-2026-01270,PT-26318,2026-12-13,Physical Therapy,PRV-121,97110,Therapeutic Exercises (15 min),UnitedHealthcare,115.5,80.85,Billed
+ENC-2026-01271,PT-29224,2026-12-13,Internal Medicine,PRV-122,80053,Comprehensive Metabolic Panel,BlueCross BlueShield,95.0,68.4,Billed
+ENC-2026-01272,PT-21017,2026-12-08,Physical Therapy,PRV-119,99214,Office/Outpatient Visit Est - Moderate,UnitedHealthcare,240.0,168.0,Billed
+ENC-2026-01273,PT-20928,2026-11-26,Cardiology,PRV-121,36415,Routine Venipuncture,UnitedHealthcare,33.25,23.28,Pending Payer
+ENC-2026-01274,PT-24998,2026-12-04,Outpatient Lab,PRV-108,93000,Electrocardiogram (ECG) Complete,Medicare Part B,145.0,94.25,Billed
+ENC-2026-01275,PT-26526,2026-12-10,Gastroenterology,PRV-116,97110,Therapeutic Exercises (15 min),UnitedHealthcare,104.5,73.15,Billed
+ENC-2026-01276,PT-26083,2026-12-09,Cardiology,PRV-124,80053,Comprehensive Metabolic Panel,Medicaid,95.0,49.4,Billed
+ENC-2026-01277,PT-24412,2026-11-26,Physical Therapy,PRV-104,99204,Office/Outpatient Visit New - Moderate,BlueCross BlueShield,341.25,245.7,Billed
+ENC-2026-01278,PT-25191,2026-11-30,Orthopedics,PRV-104,29881,Knee Arthroscopy/Meniscectomy,UnitedHealthcare,3450.0,2415.0,Billed
+ENC-2026-01279,PT-20470,2026-12-12,Orthopedics,PRV-107,97110,Therapeutic Exercises (15 min),Medicare Part B,115.5,75.08,Billed
+ENC-2026-01280,PT-25577,2026-11-19,Cardiology,PRV-109,29881,Knee Arthroscopy/Meniscectomy,Self-Pay,3450.0,2932.5,Billed
+ENC-2026-01281,PT-22921,2026-11-26,Cardiology,PRV-112,36415,Routine Venipuncture,Medicare Part B,35.0,22.75,Billed
+ENC-2026-01282,PT-21121,2026-11-19,Orthopedics,PRV-109,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,137.75,96.42,Billed
+ENC-2026-01283,PT-28343,2026-11-23,Orthopedics,PRV-111,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-01284,PT-21178,2026-11-22,Gastroenterology,PRV-113,93000,Electrocardiogram (ECG) Complete,BlueCross BlueShield,145.0,104.4,Billed
+ENC-2026-01285,PT-24143,2026-12-05,Outpatient Lab,PRV-112,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,308.75,216.12,Billed
+ENC-2026-01286,PT-24836,2026-12-05,Physical Therapy,PRV-114,71046,Chest X-Ray 2 Views,Aetna,180.0,122.4,Billed
+ENC-2026-01287,PT-22512,2026-12-01,Cardiology,PRV-110,71046,Chest X-Ray 2 Views,Medicare Part B,171.0,111.15,Billed
+ENC-2026-01288,PT-26046,2026-12-04,Physical Therapy,PRV-101,99204,Office/Outpatient Visit New - Moderate,Medicare Part B,325.0,211.25,Billed
+ENC-2026-01289,PT-23699,2026-11-27,Orthopedics,PRV-123,93000,Electrocardiogram (ECG) Complete,UnitedHealthcare,145.0,101.5,Billed
+ENC-2026-01290,PT-25374,2026-12-05,Cardiology,PRV-123,36415,Routine Venipuncture,Aetna,36.75,24.99,Billed
+ENC-2026-01291,PT-28499,2026-12-04,Cardiology,PRV-122,99204,Office/Outpatient Visit New - Moderate,Aetna,325.0,221.0,Billed
+ENC-2026-01292,PT-27552,2026-12-12,Cardiology,PRV-120,80053,Comprehensive Metabolic Panel,Medicaid,90.25,46.93,Billed
+ENC-2026-01293,PT-26417,2026-11-17,Cardiology,PRV-102,99203,Office/Outpatient Visit New - Low/Mod,BlueCross BlueShield,220.0,158.4,Billed
+ENC-2026-01294,PT-20641,2026-11-16,Physical Therapy,PRV-124,80053,Comprehensive Metabolic Panel,Medicare Part B,90.25,58.66,Billed
+ENC-2026-01295,PT-20684,2026-11-20,Gastroenterology,PRV-125,99204,Office/Outpatient Visit New - Moderate,UnitedHealthcare,325.0,227.5,Pending Payer
+ENC-2026-01296,PT-20241,2026-11-25,Cardiology,PRV-104,80053,Comprehensive Metabolic Panel,UnitedHealthcare,90.25,63.18,Billed
+ENC-2026-01297,PT-29329,2026-11-24,Orthopedics,PRV-103,80053,Comprehensive Metabolic Panel,Medicare Part B,95.0,61.75,Billed
+ENC-2026-01298,PT-26667,2026-12-05,Gastroenterology,PRV-112,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed
+ENC-2026-01299,PT-20786,2026-11-20,Internal Medicine,PRV-108,99203,Office/Outpatient Visit New - Low/Mod,UnitedHealthcare,220.0,154.0,Billed
+ENC-2026-01300,PT-29473,2026-11-19,Gastroenterology,PRV-113,90834,Psychotherapy 45 Minutes,BlueCross BlueShield,195.0,140.4,Billed

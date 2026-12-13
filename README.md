@@ -220,19 +220,6 @@ These are observations from the cleaned dataset. Your dashboard figures may diff
 - **32 remittance records do not match any EHR encounter**, including 14 flagged as *Unapplied Cash*. These are reconciliation exceptions that need investigation.
 - Collection rates against billed amounts vary across payers and departments, which helps prioritize follow-up.
 
----
-
-## Screenshots
-
-> Add dashboard screenshots to `tableau/dashboard_screenshots/` and link them here.
-
-```markdown
-![Dashboard Overview](tableau/dashboard_screenshots/dashboard_overview.png)
-![Revenue by Department](tableau/dashboard_screenshots/revenue_by_department.png)
-![Payment Variance Analysis](tableau/dashboard_screenshots/payment_variance.png)
-```
-
----
 
 ## Repository Structure
 
@@ -287,5 +274,5 @@ Healthcare-Data-Reconciliation-Analytics/
 Aspiring Data Analyst | Healthcare Data Analytics
 
 - Tableau Public: [Profile](https://public.tableau.com/app/profile/jijau.khandale)
-- GitHub: *add your link*
-- LinkedIn: *add your link*
+- GitHub: https://github.com/Jk1201-web
+- LinkedIn: https://www.linkedin.com/in/jijaukhandale/
